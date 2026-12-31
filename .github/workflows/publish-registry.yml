@@ -10,7 +10,7 @@ on:
         default: true
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: registry-publish
@@ -63,3 +63,10 @@ jobs:
           else
             wp publish plugins/hebekeg.japanese --yes
           fi
+
+  create-release:
+    needs: publish
+    if: ${{ inputs.dry_run == false }}
+    uses: ./.github/workflows/create-release.yml
+    permissions:
+      contents: write

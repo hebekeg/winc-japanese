@@ -124,6 +124,7 @@ Winc にプラグインとして導入すると、インターフェースを日
 - 実行前にリポジトリが public で、変更が default branch に push 済みである必要があります
 - リポジトリの Secrets に `WINC_REGISTRY_TOKEN` を設定してください（`DEEIX-AI/winc-registry` のフォーク作成と Pull Request 作成ができる GitHub の Personal Access Token。classic の `public_repo` など）
 - `dry_run` は既定で有効です。登録内容と PR の内容を確認してから、`dry_run` を無効にして実行すると PR が作成されます
+- `dry_run` を無効にして実行した場合、PR 作成後に GitHub Release も作成されます。現在の `plugin.json` のバージョンに対応する Release が既にある場合は作成せず、タグだけが無い場合は現在のコミットにタグを作成してから ZIP（`hebekeg.japanese-X.Y.Z.zip`）を添付します
 - 公開後、GitHub の Topics に `winc-plugin` を追加すると Winc の Marketplace にも表示されます
 
 ローカルから `npm install -g winc-wp@0.1.5` を入れて `wp publish plugins/hebekeg.japanese` を実行する方法でも構いません。CI では `wp check plugins/hebekeg.japanese --ci` でプラグイン仕様を検査します。

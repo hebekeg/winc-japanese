@@ -1,0 +1,76 @@
+name: Create GitHub Release
+
+on:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  create-release:
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Create release ZIP and notes
+        id: asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(python3 -c "import json; print(json.load(open('plugins/hebekeg.japanese/plugin.json', encoding='utf-8'))['version'])")
+          tag="hebekeg.japanese-v${version}"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release ${tag} は既に存在するため作成しません"
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "skip=false" >> "$GITHUB_OUTPUT"
+          mkdir -p dist
+          zip="dist/hebekeg.japanese-${version}.zip"
+          if git rev-parse -q --verify "refs/tags/${tag}" >/dev/null; then
+            git archive --format=zip --prefix=hebekeg.japanese/ --output="$zip" "${tag}:plugins/hebekeg.japanese"
+            echo "tag_exists=true" >> "$GITHUB_OUTPUT"
+          else
+            git archive --format=zip --prefix=hebekeg.japanese/ --output="$zip" "HEAD:plugins/hebekeg.japanese"
+            echo "tag_exists=false" >> "$GITHUB_OUTPUT"
+          fi
+          python3 - "$version" <<'EOF'
+          import re
+          import sys
+          from pathlib import Path
+
+          version = sys.argv[1]
+          text = Path("plugins/hebekeg.japanese/CHANGELOG.md").read_text(encoding="utf-8")
+          match = re.search(rf"^## {re.escape(version)}\s*$", text, re.MULTILINE)
+          if match is None:
+              raise SystemExit(f"CHANGELOG.md に {version} の見出しがありません")
+          rest = text[match.end():]
+          next_match = re.search(r"^## ", rest, re.MULTILINE)
+          notes = (rest[: next_match.start()] if next_match else rest).strip()
+          if not notes:
+              raise SystemExit(f"CHANGELOG.md の {version} の内容がありません")
+          Path("release-notes.md").write_text(notes + "\n", encoding="utf-8")
+          EOF
+          echo "version=${version}" >> "$GITHUB_OUTPUT"
+          echo "tag=${tag}" >> "$GITHUB_OUTPUT"
+          echo "zip=${zip}" >> "$GITHUB_OUTPUT"
+
+      - name: Create GitHub Release
+        if: steps.asset.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.asset.outputs.version }}
+          TAG: ${{ steps.asset.outputs.tag }}
+          ZIP: ${{ steps.asset.outputs.zip }}
+          TAG_EXISTS: ${{ steps.asset.outputs.tag_exists }}
+        run: |
+          args=(release create "$TAG" "$ZIP" --repo "$GITHUB_REPOSITORY" --title "Japanese Language Pack $VERSION" --notes-file release-notes.md)
+          if [ "$TAG_EXISTS" = "true" ]; then
+            args+=(--verify-tag)
+          else
+            args+=(--target "$(git rev-parse HEAD)")
+          fi
+          gh "${args[@]}"

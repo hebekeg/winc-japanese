@@ -67,46 +67,9 @@ jobs:
           fi
           wp release "${args[@]}"
 
-      - name: Build release ZIP and notes
-        id: asset
-        if: ${{ inputs.dry_run == false }}
-        run: |
-          version=$(uv run python -c "import json; print(json.load(open('plugins/hebekeg.japanese/plugin.json', encoding='utf-8'))['version'])")
-          tag="hebekeg.japanese-v${version}"
-          git rev-parse -q --verify "refs/tags/${tag}"
-          mkdir -p dist
-          zip="dist/hebekeg.japanese-${version}.zip"
-          git archive --format=zip --prefix=hebekeg.japanese/ --output="$zip" "${tag}:plugins/hebekeg.japanese"
-          uv run python - "$version" <<'EOF'
-          import re
-          import sys
-          from pathlib import Path
-
-          version = sys.argv[1]
-          text = Path("plugins/hebekeg.japanese/CHANGELOG.md").read_text(encoding="utf-8")
-          match = re.search(rf"^## {re.escape(version)}\s*$", text, re.MULTILINE)
-          if match is None:
-              raise SystemExit(f"CHANGELOG.md に {version} の見出しがありません")
-          rest = text[match.end():]
-          next_match = re.search(r"^## ", rest, re.MULTILINE)
-          notes = (rest[: next_match.start()] if next_match else rest).strip()
-          if not notes:
-              raise SystemExit(f"CHANGELOG.md の {version} の内容がありません")
-          Path("release-notes.md").write_text(notes + "\n", encoding="utf-8")
-          EOF
-          echo "version=${version}" >> "$GITHUB_OUTPUT"
-          echo "tag=${tag}" >> "$GITHUB_OUTPUT"
-          echo "zip=${zip}" >> "$GITHUB_OUTPUT"
-
-      - name: Create GitHub Release
-        if: ${{ inputs.dry_run == false }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-          VERSION: ${{ steps.asset.outputs.version }}
-          TAG: ${{ steps.asset.outputs.tag }}
-          ZIP: ${{ steps.asset.outputs.zip }}
-        run: |
-          gh release create "$TAG" "$ZIP" \
-            --verify-tag \
-            --title "Japanese Language Pack $VERSION" \
-            --notes-file release-notes.md
+  create-release:
+    needs: release
+    if: ${{ inputs.dry_run == false }}
+    uses: ./.github/workflows/create-release.yml
+    permissions:
+      contents: write

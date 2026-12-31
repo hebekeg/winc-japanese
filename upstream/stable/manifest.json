@@ -1,0 +1,23 @@
+{
+  "channel": "stable",
+  "commit": "4b1a55ec1aafa154ffecc3122385d368af5623c8",
+  "fetchedAt": "2026-12-31T06:44:55Z",
+  "files": {
+    "commands.ftl": "1f62c470e2ed95aabc32d8e6e357eb059aab8b98960064ae5555fbd129f956fe",
+    "common.ftl": "348da9c626bca0a3caee2686fdf8beb1a4b66bc8ac87e0d906301bd7d4334640",
+    "config.ftl": "9de0995eabf18e6bbf0d888c141a513756727840d1a68c44c1675f598ab5f684",
+    "debug.ftl": "8d22b125385ce0ced4da803a7bf9a3270b592cf18b07bef219212ef8e02bc9af",
+    "editor.ftl": "8d2fa8f6c3ebf448e0e627abc9c76b9f17cc4dc11599def777ba7505e49edfba",
+    "format.ftl": "742fe1e25fca8fa8e53e5dd263027ad8aeb7b5f6d13f954ad8d9c0f58554151d",
+    "git.ftl": "7f7e73047bcb108dffa621b876aaaea6d74c7ea840e934442aa30b6634c0d4e3",
+    "lsp.ftl": "a265cbb88b0fda8dba0a06f08c31904e63f01e3a01777bcc1836f4399b00c1a0",
+    "menu.ftl": "f94f841ff2534ac304a05625d7d3b38757ac112e678d28c41d80f6c46a10193b",
+    "preview.ftl": "be453bf1396a856f918ac23abe10493c2390567187f7e65cf12dedf30c30cab1",
+    "settings.ftl": "1439f7066c4e678634856f27c976644b22331e1a44f4c2c2438856756386c9dc",
+    "terminal.ftl": "7427dd67357bb578448c68d207499fbccdde9c60a839a57a51c80b2f580ab41c",
+    "workspace.ftl": "f8302307060396a6484b701a3e0b1b3596e00e7a087880b071d3fee72e633588"
+  },
+  "ref": "v0.4.0",
+  "repository": "DEEIX-AI/Winc",
+  "sourcePath": "crates/winc-i18n/locales/en-US"
+}

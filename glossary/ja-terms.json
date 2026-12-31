@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "terms": [
+    {
+      "id": "administrator",
+      "en": "administrators?",
+      "ja": "管理者",
+      "forbid": []
+    },
+    {
+      "id": "archive",
+      "en": "archives?",
+      "ja": "アーカイブ",
+      "forbid": ["アーカイヴ"],
+      "note": "「ヴ」ではなく「ブ」を使う"
+    },
+    {
+      "id": "auto-save",
+      "en": "auto[- ]?sav(?:e|es|ed|ing)",
+      "ja": "自動保存",
+      "forbid": []
+    },
+    {
+      "id": "auto-pairing",
+      "en": "auto pairing",
+      "ja": "自動ペアリング",
+      "forbid": ["自動ペア(?!リング)"]
+    },
+    {
+      "id": "bracketed-paste",
+      "en": "bracketed paste",
+      "ja": "括弧付き貼り付け",
+      "forbid": ["ブラケットペースト", "ブラケット・ペースト"]
+    },
+    {
+      "id": "breadcrumb",
+      "en": "breadcrumbs?",
+      "ja": "パンくずリスト",
+      "forbid": ["ブレッドクラム"]
+    },
+    {
+      "id": "browser",
+      "en": "browsers?",
+      "ja": "ブラウザー",
+      "forbid": ["ブラウザ(?!ー)"]
+    },
+    {
+      "id": "built-in",
+      "en": "built-in",
+      "ja": "組み込み",
+      "forbid": ["組込み", "ビルトイン"]
+    },
+    {
+      "id": "callout",
+      "en": "callouts?",
+      "ja": "コールアウト",
+      "forbid": []
+    },
+    {
+      "id": "cherry-pick",
+      "en": "cherry-pick",
+      "ja": "チェリーピック",
+      "forbid": ["チェリー・ピック"]
+    },
+    {
+      "id": "clipboard",
+      "en": "clipboards?",
+      "ja": "クリップボード",
+      "forbid": []
+    },
+    {
+      "id": "color-swatch",
+      "en": "color swatches?",
+      "ja": "色見本",
+      "forbid": ["カラースウォッチ"]
+    },
+    {
+      "id": "code-action",
+      "en": "code actions?",
+      "ja": "コードアクション",
+      "forbid": []
+    },
+    {
+      "id": "command-palette",
+      "en": "command palettes?",
+      "ja": "コマンドパレット",
+      "forbid": ["コマンド[・ ]パレット"]
+    },
+    {
+      "id": "commit",
+      "en": "commits?",
+      "ja": "コミット",
+      "forbid": []
+    },
+    {
+      "id": "computer",
+      "en": "computers?",
+      "ja": "コンピューター",
+      "forbid": ["コンピュータ(?!ー)"]
+    },
+    {
+      "id": "cut",
+      "en": "cut",
+      "ja": "切り取り",
+      "forbid": [],
+      "note": "「カット」は「ショートカット」に部分一致するため自動禁止にしない"
+    },
+    {
+      "id": "debugger",
+      "en": "debuggers?",
+      "ja": "デバッガー",
+      "forbid": ["デバッガ(?!ー)"]
+    },
+    {
+      "id": "default",
+      "en": "defaults?",
+      "ja": "既定",
+      "forbid": ["デフォルト"]
+    },
+    {
+      "id": "default-app",
+      "en": "default apps?",
+      "ja": "既定のアプリ",
+      "forbid": ["デフォルトアプリ", "デフォルトのアプリ", "標準アプリ"],
+      "note": "OS がファイルを開く標準のアプリは「既定のアプリ」と訳す"
+    },
+    {
+      "id": "deprecated",
+      "en": "deprecated",
+      "ja": "非推奨",
+      "forbid": []
+    },
+    {
+      "id": "diagnostic",
+      "en": "diagnostics?",
+      "ja": "診断情報",
+      "forbid": []
+    },
+    {
+      "id": "dialog",
+      "en": "dialogs?",
+      "ja": "ダイアログ",
+      "forbid": ["ダイアローグ"]
+    },
+    {
+      "id": "directory",
+      "en": "director(?:y|ies)",
+      "ja": "ディレクトリー",
+      "forbid": ["ディレクトリ(?!ー)"]
+    },
+    {
+      "id": "editor",
+      "en": "editors?",
+      "ja": "エディター",
+      "forbid": ["エディタ(?!ー)"]
+    },
+    {
+      "id": "encoding",
+      "en": "encodings?",
+      "ja": "エンコーディング",
+      "forbid": ["文字コード"],
+      "note": "例外が必要なら exceptions に追加する"
+    },
+    {
+      "id": "explorer",
+      "en": "explorer",
+      "ja": "エクスプローラー",
+      "forbid": ["エクスプローラ(?!ー)"]
+    },
+    {
+      "id": "favorite",
+      "en": "favorites?",
+      "ja": "お気に入り",
+      "forbid": []
+    },
+    {
+      "id": "file-chooser",
+      "en": "file choosers?",
+      "ja": "ファイル選択ダイアログ",
+      "forbid": [],
+      "note": "OS のファイルを選択するダイアログの訳語"
+    },
+    {
+      "id": "fixer",
+      "en": "fixers?",
+      "ja": "フィクサー",
+      "forbid": [],
+      "note": "フォーマッターに対する自動修正を担うツールの訳語"
+    },
+    {
+      "id": "folder",
+      "en": "folders?",
+      "ja": "フォルダー",
+      "forbid": ["フォルダ(?!ー)"]
+    },
+    {
+      "id": "format",
+      "en": "(?<!-)format(?:s|ted|ting)?",
+      "ja": "フォーマット",
+      "forbid": [],
+      "note": "clang-format や swift-format などの製品名・コマンド名は対象外"
+    },
+    {
+      "id": "formatter",
+      "en": "formatters?",
+      "ja": "フォーマッター",
+      "forbid": ["フォーマッタ(?!ー)"]
+    },
+    {
+      "id": "heading",
+      "en": "headings?",
+      "ja": "見出し",
+      "forbid": []
+    },
+    {
+      "id": "history",
+      "en": "histor(?:y|ies)",
+      "ja": "履歴",
+      "forbid": ["ヒストリ(?:ー)?"]
+    },
+    {
+      "id": "hot-exit",
+      "en": "hot exit",
+      "ja": "ホットエグジット",
+      "forbid": ["ホット エグジット"]
+    },
+    {
+      "id": "hover",
+      "en": "hover(?:s|ed|ing)?",
+      "ja": "ホバー",
+      "forbid": ["マウスオーバー"]
+    },
+    {
+      "id": "indentation",
+      "en": "indentation",
+      "ja": "インデント",
+      "forbid": ["インデンテーション", "字下げ"]
+    },
+    {
+      "id": "interpreter",
+      "en": "interpreters?",
+      "ja": "インタープリター",
+      "forbid": ["インタプリタ(?!ー)"]
+    },
+    {
+      "id": "keymap",
+      "en": "keymaps?",
+      "ja": "キーマップ",
+      "forbid": []
+    },
+    {
+      "id": "language-server",
+      "en": "language servers?",
+      "ja": "言語サーバー",
+      "forbid": ["ランゲージサーバー", "ランゲージ・サーバー", "言語サーバ(?!ー)"]
+    },
+    {
+      "id": "ligature",
+      "en": "ligatures?",
+      "ja": "合字",
+      "forbid": ["リガチャ"]
+    },
+    {
+      "id": "line-ending",
+      "en": "line endings?",
+      "ja": "改行コード",
+      "forbid": ["行末コード", "ラインエンディング"]
+    },
+    {
+      "id": "location",
+      "en": "locations?",
+      "ja": "場所",
+      "forbid": ["ロケーション"],
+      "note": "ファイル・フォルダー・ジャンプ履歴などの場所には「場所」を使う。カーソルや座標などの位置は「位置」"
+    },
+    {
+      "id": "minimap",
+      "en": "minimaps?",
+      "ja": "ミニマップ",
+      "forbid": []
+    },
+    {
+      "id": "outline",
+      "en": "outlines?",
+      "ja": "アウトライン",
+      "forbid": []
+    },
+    {
+      "id": "paste",
+      "en": "paste(?:s|d)?",
+      "ja": "貼り付け",
+      "forbid": ["ペースト"]
+    },
+    {
+      "id": "permanently-delete",
+      "en": "(?:permanently delet(?:e|ed|es|ing)|delet(?:e|ed|es|ing) permanently)",
+      "ja": "完全に削除",
+      "forbid": ["完全削除", "永久に削除", "永久削除", "恒久的に削除"],
+      "note": "「Delete Permanently」のようなボタンやメニュー項目も「完全に削除」に揃える"
+    },
+    {
+      "id": "preview",
+      "en": "previews?",
+      "ja": "プレビュー",
+      "forbid": ["プレヴュー"]
+    },
+    {
+      "id": "proxy",
+      "en": "prox(?:y|ies)",
+      "ja": "プロキシ",
+      "forbid": ["プロクシ"]
+    },
+    {
+      "id": "quick-fix",
+      "en": "quick fix(?:es)?",
+      "ja": "クイックフィックス",
+      "forbid": []
+    },
+    {
+      "id": "quick-open",
+      "en": "quick open",
+      "ja": "クイックオープン",
+      "forbid": ["クイック[・ ]オープン"]
+    },
+    {
+      "id": "rate-limit",
+      "en": "rate limits?",
+      "ja": "レート制限",
+      "forbid": []
+    },
+    {
+      "id": "read-only",
+      "en": "read-only",
+      "ja": "読み取り専用",
+      "forbid": ["読取専用", "リードオンリー"]
+    },
+    {
+      "id": "rebase",
+      "en": "rebas(?:e|es|ed|ing)",
+      "ja": "リベース",
+      "forbid": []
+    },
+    {
+      "id": "redo",
+      "en": "redo",
+      "ja": "やり直し",
+      "forbid": ["リドゥ"]
+    },
+    {
+      "id": "refactor",
+      "en": "refactor(?:s|ed|ing)?",
+      "ja": "リファクタリング",
+      "forbid": []
+    },
+    {
+      "id": "reload",
+      "en": "reload(?:s|ed|ing)?",
+      "ja": "再読み込み",
+      "forbid": ["リロード"]
+    },
+    {
+      "id": "repository",
+      "en": "repositor(?:y|ies)",
+      "ja": "リポジトリ",
+      "forbid": ["リポジトリー"]
+    },
+    {
+      "id": "restart",
+      "en": "restart(?:s|ed|ing)?",
+      "ja": "再起動",
+      "forbid": ["リスタート"]
+    },
+    {
+      "id": "run-configuration",
+      "en": "run configurations?",
+      "ja": "実行構成",
+      "forbid": []
+    },
+    {
+      "id": "ruler",
+      "en": "rulers?",
+      "ja": "ルーラー",
+      "forbid": ["定規"]
+    },
+    {
+      "id": "search",
+      "en": "search(?:es|ed|ing)?",
+      "ja": "検索",
+      "forbid": ["サーチ"]
+    },
+    {
+      "id": "security-advisory",
+      "en": "security advisor(?:y|ies)",
+      "ja": "セキュリティ勧告",
+      "forbid": []
+    },
+    {
+      "id": "select-all",
+      "en": "select all",
+      "ja": "すべて選択",
+      "forbid": ["全選択"]
+    },
+    {
+      "id": "semantic-token",
+      "en": "semantic tokens?",
+      "ja": "セマンティックトークン",
+      "forbid": ["セマンティック・トークン"]
+    },
+    {
+      "id": "server",
+      "en": "servers?",
+      "ja": "サーバー",
+      "forbid": ["サーバ(?!ー)"]
+    },
+    {
+      "id": "settings",
+      "en": "settings?",
+      "ja": "設定",
+      "forbid": ["セッティング", "環境設定"]
+    },
+    {
+      "id": "sidebar",
+      "en": "sidebars?",
+      "ja": "サイドバー",
+      "forbid": ["サイド[・ ]バー"]
+    },
+    {
+      "id": "snippet",
+      "en": "snippets?",
+      "ja": "スニペット",
+      "forbid": []
+    },
+    {
+      "id": "staging-area",
+      "en": "staging area",
+      "ja": "ステージングエリア",
+      "forbid": []
+    },
+    {
+      "id": "standard-input",
+      "en": "standard input",
+      "ja": "標準入力",
+      "forbid": []
+    },
+    {
+      "id": "stash",
+      "en": "stash(?:es|ed|ing)?",
+      "ja": "スタッシュ",
+      "forbid": []
+    },
+    {
+      "id": "status",
+      "en": "status(?:es)?",
+      "ja": "ステータス",
+      "forbid": ["ステイタス"]
+    },
+    {
+      "id": "status-bar",
+      "en": "status bars?",
+      "ja": "ステータスバー",
+      "forbid": []
+    },
+    {
+      "id": "sticky-scroll",
+      "en": "sticky scroll",
+      "ja": "固定スクロール",
+      "forbid": []
+    },
+    {
+      "id": "support",
+      "en": "support(?:s|ed|ing)?|unsupported",
+      "ja": "対応",
+      "forbid": ["サポート"],
+      "note": "機能・環境・ファイル形式が扱える意味では「対応」を使う。状態は「対応」「未対応」、否定は「対応していません」。「サポート」は人的支援の意味に使う"
+    },
+    {
+      "id": "symbol",
+      "en": "symbols?",
+      "ja": "シンボル",
+      "forbid": []
+    },
+    {
+      "id": "table-of-contents",
+      "en": "table of contents",
+      "ja": "目次",
+      "forbid": []
+    },
+    {
+      "id": "terminal",
+      "en": "terminals?",
+      "ja": "ターミナル",
+      "forbid": [],
+      "note": "「端末」は自動禁止にせず、推奨訳の不足を警告にする"
+    },
+    {
+      "id": "terminal-helper",
+      "en": "terminal helpers?",
+      "ja": "ターミナルヘルパー",
+      "forbid": []
+    },
+    {
+      "id": "theme",
+      "en": "themes?",
+      "ja": "テーマ",
+      "forbid": []
+    },
+    {
+      "id": "toolbar",
+      "en": "toolbars?",
+      "ja": "ツールバー",
+      "forbid": ["ツール[・ ]バー"]
+    },
+    {
+      "id": "undo",
+      "en": "undo",
+      "ja": "元に戻す",
+      "forbid": ["アンドゥ"]
+    },
+    {
+      "id": "untitled",
+      "en": "untitled",
+      "ja": "無題",
+      "forbid": []
+    },
+    {
+      "id": "update",
+      "en": "updates?",
+      "ja": "更新",
+      "forbid": ["アップデート"]
+    },
+    {
+      "id": "upstream",
+      "en": "upstreams?",
+      "ja": "アップストリーム",
+      "forbid": []
+    },
+    {
+      "id": "user",
+      "en": "users?",
+      "ja": "ユーザー",
+      "forbid": ["ユーザ(?!ー)"]
+    },
+    {
+      "id": "version",
+      "en": "versions?",
+      "ja": "バージョン",
+      "forbid": ["ヴァージョン"]
+    },
+    {
+      "id": "whitespace",
+      "en": "whitespace",
+      "ja": "空白",
+      "forbid": ["ホワイトスペース"]
+    },
+    {
+      "id": "window",
+      "en": "windows?",
+      "checkEn": false,
+      "ja": "ウィンドウ",
+      "forbid": ["ウインドウ"],
+      "note": "Windows（OS 名）と区別できないため、英文側の一致確認は行わない"
+    },
+    {
+      "id": "word-wrap",
+      "en": "word wraps?",
+      "ja": "折り返し",
+      "forbid": ["ワードラップ"]
+    },
+    {
+      "id": "worktree",
+      "en": "worktrees?",
+      "ja": "ワークツリー",
+      "forbid": ["ワークツリ(?!ー)"],
+      "note": "Git の worktree は「ワークツリー」、working tree は「作業ツリー」と訳し分ける"
+    }
+  ],
+  "rules": [
+    {
+      "id": "ellipsis",
+      "pattern": "\\.\\.\\.",
+      "message": "省略記号は「…」に統一します",
+      "severity": "error"
+    },
+    {
+      "id": "fullwidth-alnum",
+      "pattern": "[０-９Ａ-Ｚａ-ｚ]",
+      "message": "英数字は半角に統一します",
+      "severity": "error"
+    },
+    {
+      "id": "repeated-punctuation",
+      "pattern": "[。、！？][。、！？]",
+      "message": "句読点が連続しています",
+      "severity": "error"
+    },
+    {
+      "id": "space-before-punctuation",
+      "pattern": "[ 　]+[。、！？]",
+      "message": "句読点の前に空白があります",
+      "severity": "error"
+    },
+    {
+      "id": "curly-quotes",
+      "pattern": "[“”‘’]",
+      "message": "英語の引用符・アポストロフィは「」や日本語表現に置き換えます",
+      "severity": "error"
+    },
+    {
+      "id": "halfwidth-question-exclamation",
+      "pattern": "(?<=[\\u3040-\\u30ff\\u3400-\\u9fff])[!?]",
+      "message": "疑問符・感嘆符は全角「？」「！」に統一します",
+      "severity": "error"
+    },
+    {
+      "id": "fullwidth-colon",
+      "pattern": "：",
+      "message": "コロンは半角「:」に統一します",
+      "severity": "error"
+    },
+    {
+      "id": "fullwidth-semicolon",
+      "pattern": "；",
+      "message": "セミコロンは半角「;」に統一します",
+      "severity": "error"
+    },
+    {
+      "id": "fullwidth-parentheses",
+      "pattern": "[（）]",
+      "message": "丸括弧は半角「()」に統一します",
+      "severity": "error"
+    },
+    {
+      "id": "fullwidth-space",
+      "pattern": "　",
+      "message": "全角空白は使わず半角スペースにします",
+      "severity": "error"
+    }
+  ],
+  "exceptions": {
+    "commands.ftl:cmd-cli-bad-ssh": ["user"],
+    "config.ftl:config-project-unsupported-key": ["format", "server", "support"],
+    "config.ftl:config-pull-invalid": ["rebase"],
+    "config.ftl:config-log-placement-invalid": ["editor"],
+    "config.ftl:config-startup-view-invalid": ["terminal"],
+    "config.ftl:config-find-in-files-invalid": ["dialog", "sidebar"],
+    "config.ftl:config-outline-position-invalid": ["sidebar"],
+    "config.ftl:config-remote-folder-invalid": ["folder"],
+    "config.ftl:config-plugin-bad-platform-key": ["default"],
+    "config.ftl:config-plugin-no-platform-value": ["default"],
+    "config.ftl:config-plugin-bad-trigger": ["symbol"],
+    "config.ftl:config-plugin-snippet-location": ["editor"],
+    "config.ftl:config-plugin-bad-target": ["dialog", "snippet"],
+    "config.ftl:config-plugin-step-target": ["snippet"],
+    "config.ftl:config-plugin-bad-permission": ["terminal"],
+    "config.ftl:config-plugin-program-reference": ["interpreter"],
+    "workspace.ftl:workspace-picker-remote-hosts-placeholder": ["folder", "user"],
+    "workspace.ftl:workspace-picker-remote-terminal-placeholder": ["user"],
+    "workspace.ftl:workspace-picker-remote-no-hosts": ["user"],
+    "git.ftl:git-status-unreadable": ["status"],
+    "git.ftl:git-undo-commit-confirm": ["undo"],
+    "menu.ftl:menu-emoji-symbols": ["symbol"],
+    "preview.ftl:preview-docx-image-unsupported": ["format"],
+    "preview.ftl:preview-image-format-unsupported": ["format"],
+    "preview.ftl:preview-image-format-unknown": ["format"],
+    "settings.ftl:settings-whole-lines-desc": ["cut"],
+    "settings.ftl:plugin-log-code-edits-many-snippets": ["snippet"],
+    "settings.ftl:plugin-log-code-update-missing": ["update"]
+  }
+}

@@ -1,0 +1,10 @@
+[project]
+name = "winc-japanese"
+version = "0.1.0"
+description = "Winc の en-US ロケールを取得し、日本語訳を同期するツール"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "fluent-syntax>=0.19.0",
+    "requests>=2.34.2",
+]

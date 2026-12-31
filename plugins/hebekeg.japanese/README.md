@@ -1,6 +1,6 @@
 # Japanese Language Pack
 
-[Winc](https://winc.si/) のインターフェースを日本語で表示するための言語パックです。
+[Winc](https://winc.si/)（[GitHub](https://github.com/DEEIX-AI/Winc)）のインターフェースを日本語で表示するための言語パックです。
 
 ## 内容
 

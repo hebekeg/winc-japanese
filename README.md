@@ -1,6 +1,6 @@
 # winc-japanese
 
-[Winc](https://winc.si/) のインターフェースを日本語で表示するための言語パック（`plugins/hebekeg.japanese`、言語タグ `ja`）と、その翻訳を上流の en-US に追従させる同期ツールのリポジトリです。
+[Winc](https://winc.si/)（[GitHub](https://github.com/DEEIX-AI/Winc)）のインターフェースを日本語で表示するための言語パック（`plugins/hebekeg.japanese`、言語タグ `ja`）と、その翻訳を上流の en-US に追従させる同期ツールのリポジトリです。
 
 ## Winc での使い方
 

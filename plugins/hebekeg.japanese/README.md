@@ -7,7 +7,7 @@ Winc のインターフェースを日本語で表示するための言語パッ
 - 言語タグ: `ja`
 - 言語名: 日本語
 - 翻訳ファイル: `ja/*.ftl`（Fluent 形式）
-- 基準にしている原文: Winc v0.4.0 の `crates/winc-i18n/locales/en-US`
+- 基準にしている原文: Winc v0.4.0（コミット `4b1a55ec1aafa154ffecc3122385d368af5623c8`）の `crates/winc-i18n/locales/en-US`
 
 ## 対応環境
 

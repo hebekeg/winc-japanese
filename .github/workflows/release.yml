@@ -1,0 +1,112 @@
+name: Release plugin
+
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: "バージョンの上げ方（stable 追従は minor、誤訳修正は patch）"
+        required: true
+        type: choice
+        options:
+          - patch
+          - minor
+          - major
+        default: patch
+      dry_run:
+        description: "コミット・タグ・Release を作成せず、wp release の内容だけ表示する"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: main-write
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Check translations and glossary
+        run: uv run python scripts/main.py check --channel stable
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+
+      - name: Install wp
+        run: npm install -g winc-wp@0.1.5
+
+      - name: Release with wp
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUMP: ${{ inputs.bump }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          args=(plugins/hebekeg.japanese --bump "$BUMP" --yes)
+          if [ "$DRY_RUN" = "true" ]; then
+            args+=(--dry-run)
+          fi
+          wp release "${args[@]}"
+
+      - name: Build release ZIP and notes
+        id: asset
+        if: ${{ inputs.dry_run == false }}
+        run: |
+          version=$(uv run python -c "import json; print(json.load(open('plugins/hebekeg.japanese/plugin.json', encoding='utf-8'))['version'])")
+          tag="hebekeg.japanese-v${version}"
+          git rev-parse -q --verify "refs/tags/${tag}"
+          mkdir -p dist
+          zip="dist/hebekeg.japanese-${version}.zip"
+          git archive --format=zip --prefix=hebekeg.japanese/ --output="$zip" "${tag}:plugins/hebekeg.japanese"
+          uv run python - "$version" <<'EOF'
+          import re
+          import sys
+          from pathlib import Path
+
+          version = sys.argv[1]
+          text = Path("plugins/hebekeg.japanese/CHANGELOG.md").read_text(encoding="utf-8")
+          match = re.search(rf"^## {re.escape(version)}\s*$", text, re.MULTILINE)
+          if match is None:
+              raise SystemExit(f"CHANGELOG.md に {version} の見出しがありません")
+          rest = text[match.end():]
+          next_match = re.search(r"^## ", rest, re.MULTILINE)
+          notes = (rest[: next_match.start()] if next_match else rest).strip()
+          if not notes:
+              raise SystemExit(f"CHANGELOG.md の {version} の内容がありません")
+          Path("release-notes.md").write_text(notes + "\n", encoding="utf-8")
+          EOF
+          echo "version=${version}" >> "$GITHUB_OUTPUT"
+          echo "tag=${tag}" >> "$GITHUB_OUTPUT"
+          echo "zip=${zip}" >> "$GITHUB_OUTPUT"
+
+      - name: Create GitHub Release
+        if: ${{ inputs.dry_run == false }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.asset.outputs.version }}
+          TAG: ${{ steps.asset.outputs.tag }}
+          ZIP: ${{ steps.asset.outputs.zip }}
+        run: |
+          gh release create "$TAG" "$ZIP" \
+            --verify-tag \
+            --title "Japanese Language Pack $VERSION" \
+            --notes-file release-notes.md

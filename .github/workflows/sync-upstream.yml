@@ -1,0 +1,138 @@
+name: Sync upstream
+
+on:
+  schedule:
+    # 毎日 03:17 UTC（12:17 JST）に上流 stable の更新を確認する
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "上流のタグまたはブランチ（空なら最新の stable）"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: main-write
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --frozen
+
+      - name: Check for upstream update
+        id: upstream
+        env:
+          INPUT_REF: ${{ inputs.ref }}
+        run: |
+          uv run python - <<'EOF'
+          import json
+          import os
+          import sys
+          from pathlib import Path
+
+          sys.path.insert(0, "scripts")
+          import main
+
+          ref_arg = os.environ.get("INPUT_REF", "").strip() or None
+          try:
+              ref, commit = main.resolve_ref(main.DEFAULT_REPO, ref_arg, "stable")
+          except main.SyncError as exc:
+              raise SystemExit(f"ERROR: {exc}")
+
+          manifest_path = Path("upstream/stable/manifest.json")
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          changed = manifest.get("ref") != ref or manifest.get("commit") != commit
+          print(f"上流: {ref} ({commit[:12]})")
+          print(f"現在: {manifest.get('ref')} ({str(manifest.get('commit', ''))[:12]})")
+          print(f"更新: {'あり' if changed else 'なし'}")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"changed={'true' if changed else 'false'}\n")
+              output.write(f"ref={ref}\n")
+              output.write(f"commit={commit}\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              summary.write("### 上流 Winc の確認\n\n")
+              summary.write(f"- 現在の base: `{manifest.get('ref')}` (`{manifest.get('commit')}`)\n")
+              summary.write(f"- 上流の最新 stable: `{ref}` (`{commit}`)\n")
+              summary.write(f"- 更新: {'あり' if changed else 'なし'}\n")
+          EOF
+
+      - name: Sync translations from upstream
+        if: steps.upstream.outputs.changed == 'true'
+        env:
+          INPUT_REF: ${{ inputs.ref }}
+        run: |
+          args=(scripts/main.py sync --channel stable)
+          if [ -n "$INPUT_REF" ]; then
+            args+=(--ref "$INPUT_REF")
+          fi
+          uv run python "${args[@]}" | tee sync-output.txt
+
+      - name: Check translations and glossary
+        if: steps.upstream.outputs.changed == 'true'
+        run: uv run python scripts/main.py check --channel stable
+
+      - name: Commit and push
+        if: steps.upstream.outputs.changed == 'true'
+        env:
+          REF_NAME: ${{ steps.upstream.outputs.ref }}
+          COMMIT: ${{ steps.upstream.outputs.commit }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugins/hebekeg.japanese/ja upstream/stable
+          if git diff --cached --quiet; then
+            echo "コミットする変更はありません"
+            exit 0
+          fi
+          git commit -m "上流 Winc ${REF_NAME} (${COMMIT:0:12}) の翻訳を同期"
+          git push
+
+      - name: Write summary
+        if: steps.upstream.outputs.changed == 'true'
+        run: |
+          uv run python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          from collections import Counter
+          from pathlib import Path
+
+          print("\n### 同期結果\n")
+          sync_output = Path("sync-output.txt")
+          if sync_output.is_file():
+              print("```text")
+              print(sync_output.read_text(encoding="utf-8").strip())
+              print("```")
+          state = json.loads(Path("upstream/stable/state.json").read_text(encoding="utf-8"))
+          counts = Counter(
+              entry.get("status")
+              for entries in state.get("entries", {}).values()
+              for entry in entries.values()
+          )
+          print(
+              f"\n状態: ok={counts.get('ok', 0)} "
+              f"outdated={counts.get('outdated', 0)} "
+              f"needs-fix={counts.get('needs-fix', 0)} "
+              f"untranslated={counts.get('untranslated', 0)}"
+          )
+          pending = counts.get("outdated", 0) + counts.get("needs-fix", 0) + counts.get("untranslated", 0)
+          if pending:
+              print(
+                  "\n翻訳または確認が必要なエントリがあります。"
+                  "`ja/*.ftl` を確認・修正して `sync` と `check` を実行し、"
+                  "リリースワークフローで版を上げてください。"
+              )
+          EOF

@@ -24,3 +24,20 @@ jobs:
 
       - name: Check translations and glossary
         run: uv run python scripts/main.py check --channel stable
+
+  plugin-check:
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+
+      - name: Install wp
+        run: npm install -g winc-wp@0.1.5
+
+      - name: Check plugin with wp
+        run: wp check plugins/hebekeg.japanese --ci

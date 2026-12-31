@@ -102,6 +102,32 @@ Winc にプラグインとして導入すると、インターフェースを日
 - `check` は用語・表記ルールの機械検査であり、意味の正しさまでは保証しません。最終的な品質の責任はレビューする人にあります
 - AI が生成した訳文を確認なしでそのまま取り込まないでください
 
+### GitHub Actions
+
+#### 上流の自動同期（自動）
+
+`.github/workflows/sync-upstream.yml` が毎日 03:17 UTC（12:17 JST）に上流 `DEEIX-AI/Winc` の最新 stable を確認します。新しいタグ（または未同期のコミット）がある場合だけ `sync` と `check` を実行し、`plugins/hebekeg.japanese/ja` と `upstream/stable` をコミット・push します。手動実行（`workflow_dispatch`）では `ref` にタグやブランチを指定できます。同期結果と未対応の状態件数は Actions の Summary に表示されます。
+
+#### リリース（手動）
+
+`.github/workflows/release.yml` を Actions から手動実行します。
+
+- `bump`: `patch` / `minor` / `major` を選択（stable 追従は `minor`、誤訳修正は `patch`）
+- `dry_run`: 有効ならコミット・タグ・Release を作らず内容だけ表示
+
+実行すると `wp release` がバージョン更新、`CHANGELOG.md` への新セクション追加（コミットメッセージから生成）、`wp check` / `wp test`、コミット、タグ（`hebekeg.japanese-vX.Y.Z`）の作成と push を行います。その後、`plugins/hebekeg.japanese` を `hebekeg.japanese-X.Y.Z.zip`（アーカイブ内は `hebekeg.japanese/` 配下）にまとめ、`CHANGELOG.md` の該当セクションを Release ノートにして GitHub Release に添付します。Release ノートはコミットメッセージから作られるため、コミットメッセージは利用者に分かる内容にします。
+
+#### Winc Registry の登録・更新（手動）
+
+`.github/workflows/publish-registry.yml` を Actions から手動実行し、`wp publish` で登録または更新します。初回登録も同じワークフローを使えます。
+
+- 実行前にリポジトリが public で、変更が default branch に push 済みである必要があります
+- リポジトリの Secrets に `WINC_REGISTRY_TOKEN` を設定してください（`DEEIX-AI/winc-registry` のフォーク作成と Pull Request 作成ができる GitHub の Personal Access Token。classic の `public_repo` など）
+- `dry_run` は既定で有効です。登録内容と PR の内容を確認してから、`dry_run` を無効にして実行すると PR が作成されます
+- 公開後、GitHub の Topics に `winc-plugin` を追加すると Winc の Marketplace にも表示されます
+
+ローカルから `npm install -g winc-wp@0.1.5` を入れて `wp publish plugins/hebekeg.japanese` を実行する方法でも構いません。CI では `wp check plugins/hebekeg.japanese --ci` でプラグイン仕様を検査します。
+
 ### GitHub トークンと認証
 
 - `status` / `sync` は上流のファイル一覧取得に GitHub API を使います。認証情報は `GITHUB_TOKEN` → `GH_TOKEN` の順で読みます（公開リポジトリ読み取り専用のトークンでかまいません）

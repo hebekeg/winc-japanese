@@ -83,10 +83,12 @@ uv run python scripts/main.py status --channel stable --ref v0.4.1-nightly.4  # 
 - ローカル専用のラッパーやトークン入りのファイルは `scripts/local/` に置く（`.gitignore` 済みでコミットされない）
 - private の間は公開リポジトリを前提とする操作（Registry 登録・更新）は行わない
 - `plugins/hebekeg.japanese/` は単体でレジストリ登録できる形（`plugin.json`、`README.md`、`CHANGELOG.md`、`LICENSE`、`ja/`）を保つ。Git URL インストールはリポジトリ直下か1階層下の `plugin.json` しか見ないため、必要なら ZIP 配布か別リポジトリを使う
+- GitHub Actions は `sync-upstream.yml`（毎日自動で上流 stable を同期・push）、`release.yml`（手動で `wp release` と ZIP の GitHub Release）、`publish-registry.yml`（手動で `wp publish`、Secrets の `WINC_REGISTRY_TOKEN` が必要）の3本。自動同期以外のリリース・Registry 操作は手動実行のみにする
 
 ## 開発ルール
 
 - Python の依存は `pyproject.toml` と `uv.lock` で管理する。新しい依存を追加する前に標準ライブラリで済まないか確認する
 - `scripts/main.py` の公開コマンドは `sync` / `status` / `check`、オプションは `--channel` / `--ref` / `--repo` / `--dry-run`
 - スクリプトの出力とコマンド結果は日本語で利用者に見せる。エラーは `SyncError` にまとめる
-- CI（`.github/workflows/ci.yml`）は `ubuntu-slim` で `astral-sh/setup-uv` と `uv sync --frozen`、`scripts/main.py check --channel stable` を実行する。Action は commit SHA で固定し、ランナーの15分制限を超える処理を足さない
+- CI（`.github/workflows/ci.yml`）は `ubuntu-slim` で `astral-sh/setup-uv` と `uv sync --frozen`、`scripts/main.py check --channel stable` を実行し、別ジョブで `wp check plugins/hebekeg.japanese --ci` を実行する。Action は commit SHA で固定し、ランナーの15分制限を超える処理を足さない
+- ワークフローで使う `winc-wp` は `0.1.5` に固定し、Node.js は `actions/setup-node` で指定する。更新するときは README の記載も合わせる

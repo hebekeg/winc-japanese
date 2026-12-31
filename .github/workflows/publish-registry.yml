@@ -1,0 +1,65 @@
+name: Publish to Winc Registry
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "登録内容と PR の内容を表示するだけにする（初回や確認時は true のまま実行）"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: registry-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+
+      - name: Install wp
+        run: npm install -g winc-wp@0.1.5
+
+      - name: Check registry token
+        env:
+          TOKEN: ${{ secrets.WINC_REGISTRY_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "ERROR: リポジトリの Secrets に WINC_REGISTRY_TOKEN を設定してください。" >&2
+            echo "フォーク作成と Pull Request 作成ができる GitHub の Personal Access Token が必要です。" >&2
+            exit 1
+          fi
+
+      - name: Check repository visibility
+        env:
+          GH_TOKEN: ${{ secrets.WINC_REGISTRY_TOKEN }}
+        run: |
+          visibility=$(gh api "repos/$GITHUB_REPOSITORY" --jq .visibility)
+          if [ "$visibility" != "public" ]; then
+            echo "ERROR: Winc Registry に登録するにはリポジトリを public にする必要があります（現在: $visibility）。" >&2
+            exit 1
+          fi
+
+      - name: Publish with wp
+        env:
+          GH_TOKEN: ${{ secrets.WINC_REGISTRY_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            wp publish plugins/hebekeg.japanese --dry-run
+          else
+            wp publish plugins/hebekeg.japanese --yes
+          fi

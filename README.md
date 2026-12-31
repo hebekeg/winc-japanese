@@ -106,7 +106,7 @@ Winc にプラグインとして導入すると、インターフェースを日
 
 #### 上流の自動同期（自動）
 
-`.github/workflows/sync-upstream.yml` が毎日 03:17 UTC（12:17 JST）に上流 `DEEIX-AI/Winc` の最新 stable を確認します。新しいタグ（または未同期のコミット）がある場合だけ `sync` と `check` を実行し、`plugins/hebekeg.japanese/ja` と `upstream/stable` をコミット・push します。手動実行（`workflow_dispatch`）では `ref` にタグやブランチを指定できます。同期結果と未対応の状態件数は Actions の Summary に表示されます。
+`.github/workflows/sync-upstream.yml` が毎日 00:00 UTC（09:00 JST）に上流 `DEEIX-AI/Winc` の最新 stable を確認します。新しいタグ（または未同期のコミット）がある場合だけ `sync` と `check` を実行し、`plugins/hebekeg.japanese/ja` と `upstream/stable` をコミット・push します。手動実行（`workflow_dispatch`）では `ref` にタグやブランチを指定できます。同期結果と未対応の状態件数は Actions の Summary に表示されます。
 
 #### リリース（手動）
 

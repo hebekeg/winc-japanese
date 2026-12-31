@@ -2,8 +2,8 @@ name: Sync upstream
 
 on:
   schedule:
-    # 毎日 03:17 UTC（12:17 JST）に上流 stable の更新を確認する
-    - cron: "17 3 * * *"
+    # 毎日 00:00 UTC（09:00 JST）に上流 stable の更新を確認する
+    - cron: "0 0 * * *"
   workflow_dispatch:
     inputs:
       ref:

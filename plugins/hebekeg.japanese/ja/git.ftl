@@ -56,9 +56,9 @@ git-branch-compare-with-current = 現在のブランチと比較
 git-open-in-browser = ブラウザーで開く
 git-copy-web-link = Web リンクをコピー
 git-web-link-copied = Web リンクをコピーしました。
-git-web-link-copied-modified = Copied web link (file has local changes; line numbers may differ)
-git-web-link-no-remote = This repository has no remote web URL
-git-web-link-untracked = File is not in the current commit
+git-web-link-copied-modified = Web リンクをコピーしました (ファイルにローカルの変更があるため、行番号が異なる場合があります)。
+git-web-link-no-remote = このリポジトリにはリモートの Web URL がありません。
+git-web-link-untracked = ファイルは現在のコミットに含まれていません。
 git-web-link-failed = ブラウザーを開けませんでした ({ $error })。
 git-history-group = コミット履歴
 git-history-more = ログで以前のコミットを表示
@@ -144,8 +144,8 @@ git-op-tag-delete-remote = リモートのタグ「{ $name }」の削除
 git-no-remote = リモートが設定されていません。
 git-branch-favorite = お気に入りに追加
 git-branch-unfavorite = お気に入りから削除
-git-branch-pin-trunk = Pin to Left in Graph
-git-branch-unpin-trunk = Unpin from Left in Graph
+git-branch-pin-trunk = グラフの左側に固定
+git-branch-unpin-trunk = グラフの左側への固定を解除
 git-branch-rename = ブランチ名を変更…
 git-branch-copy-name = ブランチ名をコピー
 git-branch-copied = ブランチ名「{ $name }」をコピーしました。
@@ -211,7 +211,7 @@ git-question-server = サーバー
 git-question-origin = 要求元
 git-question-account = アカウント
 git-question-username = ユーザー名
-git-question-invalid-account = Invalid username
+git-question-invalid-account = ユーザー名が無効です。
 git-question-password = パスワード
 git-question-remember = パスワードを記憶
 git-question-remember-passphrase = パスフレーズを記憶
@@ -343,9 +343,9 @@ git-log-show-branches = ブランチを表示
 git-log-hide-branches = ブランチを非表示
 git-log-show-details = コミットの詳細を表示
 git-log-hide-details = コミットの詳細を非表示
-git-log-show-commit-info = Show Commit Info
-git-log-hide-commit-info = Hide Commit Info
-git-log-commit-info = Commit Info
+git-log-show-commit-info = コミット情報を表示
+git-log-hide-commit-info = コミット情報を非表示
+git-log-commit-info = コミット情報
 git-log-view-options = 表示オプション
 git-log-first-parent = 最初の親のみ
 git-log-expand-branches = すべてのブランチを展開
@@ -438,10 +438,10 @@ git-commit-done = { $oid } をコミットしました: { $subject }
 git-commit-failed = コミットできませんでした: { $error }
 git-commit-done-in = 「{ $name }」で { $oid } をコミットしました。
 git-commit-failed-in = 「{ $name }」でコミットできませんでした: { $error }
-git-commit-target-changed = Commit targets changed. Check the selected repositories and try again.
+git-commit-target-changed = コミット先が変更されました。選択したリポジトリを確認して再試行してください。
 git-commit-push-only-others = { $count ->
-    [one] Commit and push 1 file in “{ $names }” only.
-   *[other] Commit and push { $count } files in “{ $names }” only.
+    [one] 「{ $names }」の 1件のファイルのみをコミットしてプッシュします。
+   *[other] 「{ $names }」の { $count }件のファイルのみをコミットしてプッシュします。
 }
 git-commit-push-others =
     { $count ->
@@ -515,13 +515,13 @@ git-force-push-confirm-detail =
     }
 git-force-push-confirm-button = 強制プッシュ
 git-push-rejected = { $count ->
-    [one] The push was rejected because the upstream has 1 new commit
-   *[other] The push was rejected because the upstream has { $count } new commits
+    [one] アップストリームに 1件の新しいコミットがあるため、プッシュが拒否されました。
+   *[other] アップストリームに { $count }件の新しいコミットがあるため、プッシュが拒否されました。
 }
-git-push-rejected-detail = Choose how to combine them with your local commits. The push is then tried again.
-git-push-rejected-rebase = Rebase
-git-push-rejected-merge = Merge
-git-push-remote-changed = The remote URL changed. Confirm the push destination again.
+git-push-rejected-detail = ローカルのコミットとどのように統合するかを選択してください。その後、プッシュが再試行されます。
+git-push-rejected-rebase = リベース
+git-push-rejected-merge = マージ
+git-push-remote-changed = リモート URL が変更されました。プッシュ先を再確認してください。
 git-force-push-to-confirm = 「{ $remote }/{ $target }」に強制プッシュしますか？
 git-force-push-to-confirm-detail =
     リモートブランチを「{ $source }」で置き換えると、リモートにのみ存在するコミットが失われる可能性があります。
@@ -570,7 +570,7 @@ git-force-push-multi-confirm =
     }
 git-force-push-multi-confirm-detail = 選択した各リポジトリのリモートブランチは --force-with-lease を使って上書きされます。リモートに新しいコミットがある場合は安全に失敗します。
 git-fetch-others-failed = 一部のリポジトリでフェッチに失敗しました: { $failed }
-git-push-form-review = Send to Gerrit for review
+git-push-form-review = レビューのため Gerrit に送信
 git-push-form-tags = タグをプッシュ
 git-push-form-tags-hint = すべてのローカルタグ
 git-push-form-force = 強制プッシュ
@@ -585,7 +585,7 @@ git-pull-form-rebase-hint = ローカルのコミットをプルしたコミッ�
 git-pull-form-pulling = プル中…
 git-pull-form-branch-missing = このリモートブランチはまだ存在しません。先にフェッチしてください。
 git-commit-stage-all-confirm = すべての変更をステージしてコミットしますか？
-git-commit-stage-all-in = Stage and commit all changes in “{ $name }”?
+git-commit-stage-all-in = 「{ $name }」のすべての変更をステージしてコミットしますか？
 git-commit-stage-all-detail =
     { $count ->
         [one] 何もステージされていません。1件のファイルがステージされ、コミットされます。
@@ -639,7 +639,7 @@ git-discard-partial-not-utf8 = 「{ $name }」は UTF-8 テキストではない
 git-rollback-nothing-unstaged = ロールバックするステージされていない変更がありません。
 git-rollback-occupied = ロールバックすると「{ $name }」が上書きされます。先に別の場所へ移動してください。
 git-restore-occupied = 「{ $name }」がフォルダーの復元先に存在します。先に別の場所へ移動してください。
-git-restore-directory = Restoring this file would replace the folder “{ $name }” and its contents. Move the folder first.
+git-restore-directory = このファイルを復元すると、フォルダー「{ $name }」とその内容が置き換えられます。先にフォルダーを移動してください。
 git-stage-partial-not-utf8 = 「{ $name }」は UTF-8 テキストではないため、変更を部分的にステージできません。
 git-stage-failed = ステージングエリアを更新できませんでした: { $error }
 git-stage-nothing = 現在のファイルにステージされていない変更はありません。
@@ -810,10 +810,10 @@ git-commit-button-files =
        *[other] { $count }件のファイルをコミット
     }
 git-commit-button-all = すべてコミット
-git-commit-button-all-current = Commit All in This Repository
+git-commit-button-all-current = このリポジトリですべてコミット
 git-commit-button-repositories = { $count ->
-    [one] Commit to Other Repository
-   *[other] Commit to { $count } Repositories
+    [one] 他のリポジトリにコミット
+   *[other] { $count }件のリポジトリにコミット
 }
 git-commit-push-button = コミットしてプッシュ…
 git-commit-amend = 最後のコミットを修正
@@ -891,9 +891,9 @@ git-disk-conflict-took-disk-key = 「{ $name }」はディスク上のバージ�
 git-disk-conflict-took-disk = 「{ $name }」はディスク上のバージョンを使用するようになりました。元に戻すと、未保存の変更が復元されます。
 git-disk-conflict-reloaded = 「{ $name }」を再読み込みしました。未保存の変更は破棄されました。
 git-disk-conflict-overwrite = 上書き
-git-disk-conflict-modified = 「{ $name }」は別のアプリによって変更されました。
+git-disk-conflict-modified = ディスク上の「{ $name }」のバージョンを確認
 git-disk-conflict-modified-detail = 保存すると、このウィンドウの内容でディスク上のバージョンが上書きされます。先に 2 つを比較することをお勧めします。
-git-disk-conflict-choose-first = 「{ $name }」は別のアプリによって変更されました。まず右上の競合のお知らせで、残すバージョンを選択してください。
+git-disk-conflict-choose-first = 右上の競合のお知らせで、残す「{ $name }」のバージョンを選択してください。
 
 ## New Branch and New Worktree dialogs
 

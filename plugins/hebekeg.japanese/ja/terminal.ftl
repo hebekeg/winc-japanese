@@ -13,9 +13,9 @@ terminal-tab-remote = { $name } ({ $host })
 terminal-new = 新規ターミナル
 terminal-more = その他の操作
 terminal-switch = ターミナルを切り替え
-terminal-keep-running = Keep Running After Window Closes
-terminal-stop-keeping = Don’t Keep Running After Window Closes
-terminal-keep-failed = This terminal can’t keep running after the window closes
+terminal-keep-running = ウィンドウを閉じても実行を継続
+terminal-stop-keeping = ウィンドウを閉じたら実行を終了
+terminal-keep-failed = このターミナルはウィンドウを閉じた後も実行を継続できません。
 terminal-module-disabled = ターミナルモジュールが有効になっていません。
 
 ## Terminal helper
@@ -42,14 +42,14 @@ terminal-quoted-command = 「{ $command }」
 terminal-command-failed = { $name } が終了コード { $code } で失敗しました ({ $duration })。
 terminal-command-finished = { $name } が完了しました ({ $duration })。
 terminal-command-copied = コマンドをコピーしました。
-terminal-recent-dirs-placeholder = Filter recent directories…
+terminal-recent-dirs-placeholder = 最近のディレクトリーを絞り込む…
 terminal-recent-dirs-count = { $count ->
-    [one] 1 directory
-   *[other] { $count } directories
+    [one] 1 個のディレクトリー
+   *[other] { $count } 個のディレクトリー
 }
-terminal-recent-dirs-empty = No other recent directories in this terminal
-terminal-recent-dirs-busy = A program is running in the terminal
-terminal-recent-dirs-unavailable = No active terminal session
+terminal-recent-dirs-empty = このターミナルにはほかに最近のディレクトリーがありません。
+terminal-recent-dirs-busy = ターミナルでプログラムが実行中です。
+terminal-recent-dirs-unavailable = アクティブなターミナルセッションがありません。
 terminal-output-restored = 前回のセッションの出力
 terminal-no-failed-commands = 失敗したコマンドはありません。
 terminal-run-failed-diagnostic = コマンドが失敗しました: { $command }
@@ -111,9 +111,9 @@ terminal-paste-confirm = { $count ->
        *[other] ターミナルに { $count } 行を貼り付けますか？
     }
 terminal-paste-confirm-detail = ターミナルで実行中のプログラムは括弧付き貼り付けを有効にしていないため、各行はすぐに個別のコマンドとして実行されます。
-terminal-upload-started = クリップボードを { $host } に送信中…
-terminal-upload-failed = クリップボードをリモートホストに送信できませんでした: { $error }
-terminal-upload-other-host = Files on another host can’t be sent to this terminal
+terminal-upload-started = ファイルを { $host } に送信中…
+terminal-upload-failed = リモートホストにファイルを送信できませんでした: { $error }
+terminal-upload-other-host = 別のホスト上のファイルはこのターミナルに送信できません。
 terminal-upload-folder = フォルダーはリモートターミナルに貼り付けできません: { $name }
 terminal-upload-too-large = { $size } はリモートホストに送信するには大きすぎます (上限 { $limit })。
 terminal-upload-no-image = クリップボードの画像を読み取れませんでした。
@@ -125,8 +125,8 @@ terminal-image-saved-elsewhere = クリップボードの画像を { $path } に
 ## 运行配置。
 
 terminal-shell-select = シェルを選択
-terminal-run-menu = Run
-terminal-run-init = Initialize Run Configurations
+terminal-run-menu = 実行
+terminal-run-init = 実行構成を初期化
 terminal-run-select = 実行構成を選択
 terminal-run-again = もう一度実行
 terminal-run-confirm = 「{ $name }」を実行しますか？
@@ -135,13 +135,13 @@ terminal-run-confirm-detected = Winc はプロジェクトのファイルから�
 terminal-run-confirm-command = コマンド: { $command }
 terminal-run-confirm-cwd = 作業ディレクトリー: { $cwd }
 terminal-run-confirm-env = 環境変数: { $variable }
-terminal-run-confirm-env-file = Environment file: { $path }
-terminal-run-env-file-remote = This remote connection cannot securely pass variables from “{ $path }”
-terminal-run-env-file-outside = The environment file “{ $path }” must be inside the project folder
-terminal-run-env-file-read = Cannot read environment file “{ $path }”: { $error }
-terminal-run-env-file-encoding = Save the environment file “{ $path }” as UTF-8
-terminal-run-env-file-invalid = Invalid line { $line } in “{ $path }”. Use KEY=VALUE
-terminal-run-config-gone = Run configuration “{ $name }” was not found
+terminal-run-confirm-env-file = 環境ファイル: { $path }
+terminal-run-env-file-remote = このリモート接続では「{ $path }」の変数を安全に渡せません。
+terminal-run-env-file-outside = 環境ファイル「{ $path }」はプロジェクトフォルダー内にある必要があります。
+terminal-run-env-file-read = 環境ファイル「{ $path }」を読み取れません: { $error }
+terminal-run-env-file-encoding = 環境ファイル「{ $path }」を UTF-8 で保存してください。
+terminal-run-env-file-invalid = 「{ $path }」の { $line } 行目が無効です。KEY=VALUE の形式で指定してください。
+terminal-run-config-gone = 実行構成「{ $name }」が見つかりませんでした。
 terminal-run-confirm-action = 実行
 terminal-python-confirm = このプロジェクトの Python 環境をターミナルで読み込みますか？
 terminal-python-confirm-detail = 環境は { $path } にあります。読み込むと、その環境のプログラムは同じ名前のシステムコマンドより優先して実行されます。このプロジェクトを信頼できる場合にのみ読み込んでください。

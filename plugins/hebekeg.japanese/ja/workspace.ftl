@@ -8,7 +8,7 @@ workspace-quoted-name = 「{ $name }」
 
 ## File tree and sidebar
 
-workspace-tree-expand-limit = Too many files or folders. Only some folders were expanded.
+workspace-tree-expand-limit = ファイルまたはフォルダーが多すぎます。一部のフォルダーのみ展開しました。
 workspace-tree-folder-hidden = このフォルダーはファイルツリーに表示されていません。
 workspace-tree-invalid-name = 無効な名前です。
 workspace-tree-name-taken = この名前の項目は既に存在します。
@@ -25,14 +25,14 @@ workspace-tree-tool-new-folder = 新規フォルダー
 workspace-tree-tool-refresh = 更新
 workspace-reloaded-from-disk = ディスクから再読み込みしました。
 workspace-tree-tool-collapse-all = すべてのフォルダーを折りたたむ
-workspace-tree-tool-expand-all = Expand all folders
+workspace-tree-tool-expand-all = すべてのフォルダーを展開
 workspace-tree-tool-locate = 現在のファイルを表示
 workspace-sidebar-files = ファイル
 workspace-sidebar-search = 検索
 workspace-outline-title = アウトライン
 workspace-outline-show = アウトラインを表示
 workspace-open-editors = 開いているエディター
-workspace-show-hidden-files = Show Hidden Files
+workspace-show-hidden-files = 隠しファイルを表示
 workspace-aux-move-bottom = ターミナルへ移動
 workspace-aux-move-right = 右側のパネルへ移動
 workspace-aux-show-bottom = ターミナルを表示
@@ -167,7 +167,7 @@ workspace-search-empty = 入力してファイル内を検索してください�
 workspace-search-no-folder = フォルダーを開くと、その中のすべてのファイルを検索できます。
 workspace-search-hint-select = 選択
 workspace-search-hint-open = 開く
-workspace-search-text-matches = Text search · { $summary }
+workspace-search-text-matches = テキスト検索・{ $summary }
 workspace-search-summary =
     { $total ->
         [one] { $total }{ $more }件の結果
@@ -190,7 +190,7 @@ workspace-search-no-results-hint-ignored = 別のキーワードまたは一致�
 workspace-search-no-results-hint-open = 別のキーワードまたは一致オプションを試してください。開いているファイルのみが検索されています。「含める」の横にある設定をオフにしてください。
 workspace-search-no-results-hint-no-folder = 別のキーワードまたは一致オプションを試してください。フォルダーを開いていない場合は、開いているファイルのみが検索されます。
 workspace-search-remote-failed = リモートホストでの検索が完了しませんでした。
-workspace-search-skipped-files = Some files were too large to search
+workspace-search-skipped-files = 大きすぎて検索できなかったファイルがあります。
 workspace-search-remote-failed-hint = 結果が不完全です。もう一度検索してください。
 workspace-search-not-utf8 = UTF-8 でエンコードされていないため、置換できません。
 workspace-search-tool-refresh = もう一度検索
@@ -218,7 +218,7 @@ workspace-replace-all-busy = 前回のすべて置換がまだ終わっていま
 workspace-replace-all-searching = 検索がまだ終わっていません。時間をおいてもう一度「すべて置換」を実行してください。
 workspace-replace-all-too-many = 結果が { $max }件を超えています。検索条件を絞ってからすべて置換してください。
 workspace-replace-all-remote-failed = リモートホストでの検索が完了せず、結果が不完全なため、すべて置換できません。
-workspace-replace-all-skipped-files = Some files were too large to search. Narrow the search before replacing all
+workspace-replace-all-skipped-files = 大きすぎて検索できなかったファイルがあります。すべて置換する前に検索条件を絞ってください。
 workspace-replace-all-nothing = 置換する結果がありません。
 workspace-replace-all-confirm-delete =
     { $files ->
@@ -330,7 +330,7 @@ workspace-picker-remote-hint-edit =
        *[other] Enter 接続・Tab 編集
     }
 workspace-picker-remote-config = SSH 設定ファイルを編集…
-workspace-picker-remote-local = ローカルフォルダーを開く…
+workspace-picker-remote-local = このコンピューターから開く…
 workspace-remote-config-failed = SSH 設定ファイルを作成できませんでした: { $error }
 workspace-picker-remote-loading = 読み込み中…
 workspace-picker-remote-failed = 読み込めませんでした: { $error }
@@ -338,7 +338,7 @@ workspace-picker-remote-no-folders = 一致するフォルダーがありませ�
 workspace-picker-remote-no-hosts = ホストがまだありません。接続するには user@host を入力するか、~/.ssh/config にホストを追加してください。
 workspace-picker-remote-invalid-host = 一致するホストがなく、入力されたテキストも有効なホスト名ではありません。
 workspace-remote-dialog-title = SSH ホストに接続
-workspace-remote-dialog-hint = Format: user@host (defaults to your SSH config or local username)
+workspace-remote-dialog-hint = 形式: user@host (既定では SSH 設定ファイルまたはローカルのユーザー名を使用)
 workspace-remote-dialog-host = ホスト
 workspace-remote-dialog-host-placeholder = user@host
 workspace-remote-dialog-port = ポート
@@ -347,8 +347,8 @@ workspace-remote-dialog-key-placeholder = 省略可能 (指定しない場合は
 workspace-remote-dialog-key-choose = キーファイルを選択
 workspace-remote-dialog-missing-key = キーファイルが見つかりません。
 workspace-remote-dialog-connect = 接続
-workspace-remote-dialog-connecting = 接続中…
-workspace-remote-dialog-checking = Checking Server…
+workspace-remote-dialog-connecting = SSH ホストに接続中…
+workspace-remote-dialog-checking = サーバーを確認中…
 workspace-remote-dialog-preparing = サーバーを準備中…
 workspace-remote-dialog-downloading = サーバーをダウンロード中 ({ $percent }%)…
 workspace-remote-dialog-installing = サーバーをインストール中…
@@ -358,7 +358,7 @@ workspace-remote-dialog-invalid-port = 無効なポートです。
 workspace-remote-connection-failed = SSH 接続に失敗しました。
 workspace-remote-key-permissions = 権限が緩いため、SSH はこのキーを無視しました。
 workspace-remote-publickey-failed = 公開鍵が拒否されました。ユーザー名とキーを確認してください。
-workspace-remote-host-characters = The SSH client rejected this host name. Add an ASCII alias on the same Host line in your SSH config and connect using that alias.
+workspace-remote-host-characters = SSH クライアントがこのホスト名を拒否しました。SSH 設定ファイルの同じ Host 行に ASCII の別名を追加し、その別名を使用して接続してください。
 workspace-remote-auth-failed = SSH 認証に失敗しました。
 workspace-remote-host-key-changed = ホストキーが変更されました。先にホストを確認してください。
 workspace-remote-host-key-failed = ホストキーの検証に失敗しました。
@@ -405,7 +405,7 @@ workspace-port-forwarded = { $host } のポート { $remote } をローカルポ
 workspace-port-stopped = { $remote } の転送を停止しました。
 workspace-port-forgotten = { $host } の { $remote } を記憶から削除しました。
 workspace-remote-connecting = { $host } に接続中…
-workspace-remote-checking = Checking the server on { $host }…
+workspace-remote-checking = { $host } のサーバーを確認中…
 workspace-remote-preparing = { $host } のサーバーを準備中…
 workspace-remote-downloading = { $host } のサーバーをダウンロード中 ({ $percent }%)…
 workspace-remote-installing = { $host } にサーバープログラムをインストール中…
@@ -497,7 +497,7 @@ workspace-picker-recent-files =
     }
 workspace-picker-recent-files-placeholder = 最近のファイルを絞り込む…
 workspace-picker-no-folder = ファイルを開くにはフルパスを入力するか、コマンドを実行するには「>」を入力してください。
-workspace-picker-watch-disabled = このホストではディレクトリーの監視が無効です。フルパスを入力するか、コマンドを実行するには「>」を入力してください。
+workspace-picker-watch-disabled = ディレクトリーの監視が無効です。フルパスを入力するか、コマンドを実行するには「>」を入力してください。
 workspace-picker-indexing = ファイルをインデックス中…
 workspace-restoring-tabs = タブを復元中…
 workspace-picker-goto-line-column = { $line } 行 { $column } 列へ移動
@@ -525,7 +525,7 @@ workspace-picker-no-matching-symbols = 一致するシンボルがありませ�
 workspace-picker-no-workspace-symbols = ワークスペースシンボルを提供する言語サーバーが実行されていません。
 workspace-picker-folders-placeholder = 名前またはパスで検索…
 workspace-picker-languages-placeholder = 言語モードを選択…
-workspace-picker-format-languages-placeholder = Select a language to format selection…
+workspace-picker-format-languages-placeholder = 選択範囲をフォーマットする言語モードを選択…
 workspace-project-icon-title = プロジェクトのアイコンを変更
 workspace-project-icon-choose-file = 画像を選択…
 workspace-picker-wsl-placeholder = WSL ディストリビューションを選択…
@@ -537,7 +537,7 @@ workspace-picker-folders-new-window =
     } 新しいウィンドウで開く
 workspace-picker-no-recent-folders = 最近開いたフォルダーまたはファイルはありません。
 workspace-picker-no-matching-folders = 一致するフォルダーまたはファイルがありません。
-workspace-conflict-modified = 「{ $name }」は別のアプリによって変更されました。
+workspace-conflict-modified = ディスク上の「{ $name }」のバージョンを確認
 
 ## Tooltips
 
@@ -556,8 +556,8 @@ workspace-tip-more-actions = その他の操作
 workspace-tip-more-buttons = その他のボタン
 workspace-tip-file-details = { $size }・更新日時 { $time }
 workspace-tip-changed-files = { $count ->
-    [one] One changed file
-   *[other] { $count } changed files
+    [one] 1件の変更されたファイル
+   *[other] { $count }件の変更されたファイル
 }
 workspace-tip-missed-notices = 見逃したお知らせ
 workspace-tip-notices = 最近のお知らせ
@@ -632,11 +632,11 @@ workspace-status-vim-insert = 挿入
 workspace-status-vim-visual = ビジュアル
 workspace-status-vim-visual-line = ビジュアル行
 workspace-status-vim-visual-block = ビジュアルブロック
-workspace-status-vim-select = SELECT
-workspace-status-vim-filter-select = select:
-workspace-status-vim-filter-split = split:
-workspace-status-vim-filter-keep = keep:
-workspace-status-vim-filter-remove = remove:
+workspace-status-vim-select = 選択
+workspace-status-vim-filter-select = 選択:
+workspace-status-vim-filter-split = 分割:
+workspace-status-vim-filter-keep = 保持:
+workspace-status-vim-filter-remove = 除外:
 workspace-status-vim-replace = 置換
 workspace-status-vim-recording = 記録中 @{ $name }
 workspace-status-vim-confirm = { $text } に置換しますか？ (y/n/a/q/l)
@@ -727,7 +727,7 @@ workspace-save-admin-unavailable = 管理者権限を要求できません: 認�
 workspace-save-admin-prompt = Winc は「{ $name }」を管理者として保存しようとしています。
 workspace-saved = { $name } を保存しました。
 workspace-move-already-open = ほかのウィンドウで { $names } が既に開かれています。これらのタブはこのウィンドウに残りました。
-workspace-move-save-large-first = Recovery backups cannot move with tabs. Save { $names } before moving or copy to a new window.
+workspace-move-save-large-first = 復元用のバックアップはタブと一緒に移動できません。移動する前に { $names } を保存するか、新しいウィンドウにコピーしてください。
 workspace-move-saving-one = 「{ $name }」はまだ保存中のため、移動されませんでした。
 workspace-move-saving-many =
     { $count ->
@@ -794,8 +794,8 @@ workspace-stdin-read-failed = 標準入力を読み込めませんでした: { $
 workspace-stdin-truncated = 標準入力の最初の { $size } MB のみ読み込みました。
 workspace-backup-locked = このフォルダーは別の Winc ウィンドウで開かれています。このウィンドウの未保存の変更は自動的にバックアップされません。
 workspace-backup-failed = 未保存の変更をバックアップできませんでした: { $error }
-workspace-backup-recovery-failed = Winc couldn’t safely restore the edits. The backup was kept at { $path }
-workspace-backup-incremental-unavailable = Winc can’t back up the latest edits to “{ $name }”. Save the file to protect your changes.
+workspace-backup-recovery-failed = Winc は編集内容を安全に復元できませんでした。バックアップは { $path } に残されています。
+workspace-backup-incremental-unavailable = Winc は「{ $name }」への最新の編集をバックアップできません。変更を保護するにはファイルを保存してください。
 
 workspace-recent-clear = クリア
 workspace-recent-clear-title = 最近の項目をクリアしますか？

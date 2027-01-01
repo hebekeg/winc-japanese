@@ -6,7 +6,7 @@
   "id": "hebekeg.japanese",
   "name": "Japanese Language Pack",
   "description": "Japanese interface localization for Winc.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "winc": ">=0.4.0",
   "categories": ["localizations"],
   "contributes": {

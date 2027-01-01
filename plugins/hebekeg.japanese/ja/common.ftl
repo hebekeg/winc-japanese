@@ -99,6 +99,7 @@ close-confirm-window = このウィンドウを閉じますか？
 net-proxy = プロキシサーバーに接続できません。
 net-proxy-auth = このプロキシサーバーは認証が必要です。
 net-certificate = サーバーの証明書を検証できませんでした。
+net-tls = Couldn’t establish a secure connection to the server
 net-timeout = 接続がタイムアウトしました。
 net-network = サーバーに到達できませんでした。
 net-server = サーバーがエラーを返しました。

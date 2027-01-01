@@ -56,6 +56,9 @@ git-branch-compare-with-current = 現在のブランチと比較
 git-open-in-browser = ブラウザーで開く
 git-copy-web-link = Web リンクをコピー
 git-web-link-copied = Web リンクをコピーしました。
+git-web-link-copied-modified = Copied web link (file has local changes; line numbers may differ)
+git-web-link-no-remote = This repository has no remote web URL
+git-web-link-untracked = File is not in the current commit
 git-web-link-failed = ブラウザーを開けませんでした ({ $error })。
 git-history-group = コミット履歴
 git-history-more = ログで以前のコミットを表示
@@ -141,6 +144,8 @@ git-op-tag-delete-remote = リモートのタグ「{ $name }」の削除
 git-no-remote = リモートが設定されていません。
 git-branch-favorite = お気に入りに追加
 git-branch-unfavorite = お気に入りから削除
+git-branch-pin-trunk = Pin to Left in Graph
+git-branch-unpin-trunk = Unpin from Left in Graph
 git-branch-rename = ブランチ名を変更…
 git-branch-copy-name = ブランチ名をコピー
 git-branch-copied = ブランチ名「{ $name }」をコピーしました。
@@ -206,6 +211,7 @@ git-question-server = サーバー
 git-question-origin = 要求元
 git-question-account = アカウント
 git-question-username = ユーザー名
+git-question-invalid-account = Invalid username
 git-question-password = パスワード
 git-question-remember = パスワードを記憶
 git-question-remember-passphrase = パスフレーズを記憶
@@ -337,6 +343,9 @@ git-log-show-branches = ブランチを表示
 git-log-hide-branches = ブランチを非表示
 git-log-show-details = コミットの詳細を表示
 git-log-hide-details = コミットの詳細を非表示
+git-log-show-commit-info = Show Commit Info
+git-log-hide-commit-info = Hide Commit Info
+git-log-commit-info = Commit Info
 git-log-view-options = 表示オプション
 git-log-first-parent = 最初の親のみ
 git-log-expand-branches = すべてのブランチを展開
@@ -371,18 +380,8 @@ git-compare-forked = { $commit } での分岐以降
 git-compare-branches-unchanged = 分岐以降の変更はありません。
 git-compare-swap = 左右を入れ替え
 git-compare-no-fork = 2 つのブランチの分岐点が見つかりませんでした。
-git-log-hint-select-file = ファイルを選択
-git-log-hint-open-diff = 差分を開く
-git-log-hint-return = 戻る
-git-log-hint-file-list = ファイル一覧
 git-log-hint-exit-compare = 比較を終了
 git-log-hint-exit-multi = 複数選択を終了
-git-log-hint-click = クリック
-git-log-hint-view-commit = 1 つのコミットを表示
-git-log-hint-double-click = ダブルクリック
-git-log-hint-cmd-click = { $key } を押しながらクリック
-git-log-hint-multi-select = 複数選択
-git-log-hint-go-back = 戻る
 
 ## Commit times
 
@@ -439,6 +438,11 @@ git-commit-done = { $oid } をコミットしました: { $subject }
 git-commit-failed = コミットできませんでした: { $error }
 git-commit-done-in = 「{ $name }」で { $oid } をコミットしました。
 git-commit-failed-in = 「{ $name }」でコミットできませんでした: { $error }
+git-commit-target-changed = Commit targets changed. Check the selected repositories and try again.
+git-commit-push-only-others = { $count ->
+    [one] Commit and push 1 file in “{ $names }” only.
+   *[other] Commit and push { $count } files in “{ $names }” only.
+}
 git-commit-push-others =
     { $count ->
         [one] ほかに 1件のリポジトリにもプッシュします: { $names }
@@ -510,6 +514,14 @@ git-force-push-confirm-detail =
        *[other] 書き換えたローカルのバージョンで、アップストリームの { $count }件のコミットが置き換えられます。それ以降にほかのユーザーが新しいコミットをプッシュしている場合、このプッシュは拒否されます。
     }
 git-force-push-confirm-button = 強制プッシュ
+git-push-rejected = { $count ->
+    [one] The push was rejected because the upstream has 1 new commit
+   *[other] The push was rejected because the upstream has { $count } new commits
+}
+git-push-rejected-detail = Choose how to combine them with your local commits. The push is then tried again.
+git-push-rejected-rebase = Rebase
+git-push-rejected-merge = Merge
+git-push-remote-changed = The remote URL changed. Confirm the push destination again.
 git-force-push-to-confirm = 「{ $remote }/{ $target }」に強制プッシュしますか？
 git-force-push-to-confirm-detail =
     リモートブランチを「{ $source }」で置き換えると、リモートにのみ存在するコミットが失われる可能性があります。
@@ -558,6 +570,7 @@ git-force-push-multi-confirm =
     }
 git-force-push-multi-confirm-detail = 選択した各リポジトリのリモートブランチは --force-with-lease を使って上書きされます。リモートに新しいコミットがある場合は安全に失敗します。
 git-fetch-others-failed = 一部のリポジトリでフェッチに失敗しました: { $failed }
+git-push-form-review = Send to Gerrit for review
 git-push-form-tags = タグをプッシュ
 git-push-form-tags-hint = すべてのローカルタグ
 git-push-form-force = 強制プッシュ
@@ -572,6 +585,7 @@ git-pull-form-rebase-hint = ローカルのコミットをプルしたコミッ�
 git-pull-form-pulling = プル中…
 git-pull-form-branch-missing = このリモートブランチはまだ存在しません。先にフェッチしてください。
 git-commit-stage-all-confirm = すべての変更をステージしてコミットしますか？
+git-commit-stage-all-in = Stage and commit all changes in “{ $name }”?
 git-commit-stage-all-detail =
     { $count ->
         [one] 何もステージされていません。1件のファイルがステージされ、コミットされます。
@@ -625,6 +639,7 @@ git-discard-partial-not-utf8 = 「{ $name }」は UTF-8 テキストではない
 git-rollback-nothing-unstaged = ロールバックするステージされていない変更がありません。
 git-rollback-occupied = ロールバックすると「{ $name }」が上書きされます。先に別の場所へ移動してください。
 git-restore-occupied = 「{ $name }」がフォルダーの復元先に存在します。先に別の場所へ移動してください。
+git-restore-directory = Restoring this file would replace the folder “{ $name }” and its contents. Move the folder first.
 git-stage-partial-not-utf8 = 「{ $name }」は UTF-8 テキストではないため、変更を部分的にステージできません。
 git-stage-failed = ステージングエリアを更新できませんでした: { $error }
 git-stage-nothing = 現在のファイルにステージされていない変更はありません。
@@ -795,6 +810,11 @@ git-commit-button-files =
        *[other] { $count }件のファイルをコミット
     }
 git-commit-button-all = すべてコミット
+git-commit-button-all-current = Commit All in This Repository
+git-commit-button-repositories = { $count ->
+    [one] Commit to Other Repository
+   *[other] Commit to { $count } Repositories
+}
 git-commit-push-button = コミットしてプッシュ…
 git-commit-amend = 最後のコミットを修正
 git-commit-into-fixup = { $commit } にフィックスアップ

@@ -441,6 +441,11 @@
         "ja": "f65ff3d12cbb9527a3aef30be73a5cea49a5e4c3b5d05b8e9e466b2136cdbc37",
         "status": "ok"
       },
+      "cmd-compare-open-tabs": {
+        "en": "792052cd53555c6a7f8e397db0069e9359f5b03fd10be6c6ab4c8434be0f2449",
+        "ja": "792052cd53555c6a7f8e397db0069e9359f5b03fd10be6c6ab4c8434be0f2449",
+        "status": "untranslated"
+      },
       "cmd-compare-with-clipboard": {
         "en": "8740c1265d7cc830f96e12b473d78c3f17f11f5702991e3ee9f89255d00f6b9b",
         "ja": "d4f9072b5a0fc067df6e7c038c399f67b6fd4ec1aa039519c4fcd481c522d9ee",
@@ -480,6 +485,11 @@
         "en": "ee75e334605de4fd617aad69bf96dc65839b1eda39316e29042396a50f7ad69e",
         "ja": "acdbe187abc4bd53cd9735a2f05e6824acbfa54972fb1d537ba716373ac359df",
         "status": "ok"
+      },
+      "cmd-copy-git-web-link": {
+        "en": "8c8b06f280e8febb30c12adfbcd850151a503a1f53e012e5cd86c490ffe4eb60",
+        "ja": "8c8b06f280e8febb30c12adfbcd850151a503a1f53e012e5cd86c490ffe4eb60",
+        "status": "untranslated"
       },
       "cmd-copy-key-path": {
         "en": "f5d10bb39cb96587c996032f72e85adef49dca42693b8c6140d6a52c5110f610",
@@ -800,6 +810,11 @@
         "en": "d13959d31efc4fcc5bfe7a7122c14c5a95d68ad7a33fe9e8f74834bf822342a8",
         "ja": "a9bb5043038c9468625899192f5eff2804e50cb0c88fba6dcecf6cc872840624",
         "status": "ok"
+      },
+      "cmd-format-selection-with": {
+        "en": "38f6e952700db81c99cb3ec295e4c4b7c913508e0e2e290f47c0675c32a2e4ee",
+        "ja": "38f6e952700db81c99cb3ec295e4c4b7c913508e0e2e290f47c0675c32a2e4ee",
+        "status": "untranslated"
       },
       "cmd-git-add-repository": {
         "en": "b278bdb653ffc197871866e090811834593937e1f0bd8640aebb9b737b2670d6",
@@ -1527,6 +1542,11 @@
         "ja": "86e91241717179aa7b7cdc7f096f706707cfe084d841f05d6348ee09c4584cf2",
         "status": "ok"
       },
+      "cmd-open-git-web-link": {
+        "en": "f307e7cdc0039b703b4e771529705e77d13072240294b2e6762d1e057b20d1fb",
+        "ja": "f307e7cdc0039b703b4e771529705e77d13072240294b2e6762d1e057b20d1fb",
+        "status": "untranslated"
+      },
       "cmd-open-in-browser": {
         "en": "6c09cfd982b9e92568f23ae59299a5aec46703710f20b2c2e940819f64f93119",
         "ja": "4b634022c52c73c7f177883ddf782f00c239e89a13f3664b250ab4b914c77cc2",
@@ -1952,6 +1972,11 @@
         "ja": "7cef060e5f130ab57e803715babacdbb304df665bc71361a1eee4af068155b10",
         "status": "ok"
       },
+      "cmd-show-open-editors": {
+        "en": "0c78c310132b520616cd9ed3ac0288850512058cb6fa18ebe6aaf578e6c8a6b8",
+        "ja": "0c78c310132b520616cd9ed3ac0288850512058cb6fa18ebe6aaf578e6c8a6b8",
+        "status": "untranslated"
+      },
       "cmd-show-outline": {
         "en": "343095c6c6bdd9ff0c4e48d67736543bceb6da702ef2eea4b31455b716497cac",
         "ja": "6be51436adbc7a16bcb9221def431b9ef5d2f80f4a9db90210e742e612a8aa06",
@@ -2167,6 +2192,11 @@
         "ja": "8bbb6f03feb918cbb368c84367440f30891205f98da96ce1c576df57c3cbef6c",
         "status": "ok"
       },
+      "cmd-terminal-recent-dirs": {
+        "en": "85bb7c93ffcf376c27e82cbf2f15755e931614ffed516f8ed9d6507058aee62e",
+        "ja": "85bb7c93ffcf376c27e82cbf2f15755e931614ffed516f8ed9d6507058aee62e",
+        "status": "untranslated"
+      },
       "cmd-theme-auto": {
         "en": "5581893f57a85a357707b2495fdffde96113de0df247aa31acd936b8e21ca009",
         "ja": "c26e1a1ea65439e1444606c8d4878cd02753078aa3452a63796280c99c0bb2c5",
@@ -2231,6 +2261,11 @@
         "en": "7e8fb0950dee1e5b2d8ab50ad4b6939faf19439993b05c1d0a72d7ffbdb2c711",
         "ja": "5c1be493d132aaca1e877b71129abf8154736bffc1a2032aafe4228148bdf606",
         "status": "ok"
+      },
+      "cmd-toggle-hidden-files": {
+        "en": "150c901906bf25f87625741829b42d89bb7ab54efd37090b5bdfc24f23db2a19",
+        "ja": "150c901906bf25f87625741829b42d89bb7ab54efd37090b5bdfc24f23db2a19",
+        "status": "untranslated"
       },
       "cmd-toggle-line-numbers": {
         "en": "4e22a66ccee6843b6696ecaaa5c381f0b8556fda5c77cc5091ad0b55baf11cee",
@@ -2418,9 +2453,9 @@
         "status": "ok"
       },
       "cmd-when-markdown": {
-        "en": "cdab862e1d3e2baff3ce47181d506fed018ae4eccaf8f60e488abb96a4cea6a3",
+        "en": "bb5664966e35d75f902214e23a655cad67d2870960065afba3acc50a80544102",
         "ja": "a42805f64619baf057acb535a8ca834e8380ac66633e4c1184db19d95e178031",
-        "status": "ok"
+        "status": "outdated"
       },
       "cmd-when-not-editor": {
         "en": "9a1bd290d9d1afa33b337e3193afd372711f5a7c7ed36f94fa4e92693487efc9",
@@ -2901,6 +2936,11 @@
         "en": "84872910aa5e57a8f380b25f2e593578364a60ebe97d3d4f76d9df4fe8fc8e59",
         "ja": "2c0beb44927ea471bd040ff85f035106c5e63b15d9c02a410385fc64123ab358",
         "status": "ok"
+      },
+      "net-tls": {
+        "en": "eedd0d3d22578b840b95455e05194f9ecb952032be01e923311e018e2a9b98d1",
+        "ja": "eedd0d3d22578b840b95455e05194f9ecb952032be01e923311e018e2a9b98d1",
+        "status": "untranslated"
       }
     },
     "config.ftl": {
@@ -2929,6 +2969,11 @@
         "ja": "ec24d64344d58ce1737540700cbe1e091720f7effda94ff9a8c14d722651ee10",
         "status": "ok"
       },
+      "config-code-action-on-save-invalid": {
+        "en": "df21bb75861e5c076d53fb6e91948bd161b2e7ceabb2b5319851ca63e71b4361",
+        "ja": "df21bb75861e5c076d53fb6e91948bd161b2e7ceabb2b5319851ca63e71b4361",
+        "status": "untranslated"
+      },
       "config-cursor-style-invalid": {
         "en": "e01670d374f68ca3221ebb3f37f94dcbe51da4a07fd0f34e1c44a8fadeef7135",
         "ja": "e969d5f9484ad1c664394c530201efca083c8e1e218c0f72e38a4af4ea91dd50",
@@ -2953,6 +2998,11 @@
         "en": "f70ecb5d919a37acaa5e29141ad21e8ef560e411cb7c9627d42c35336a668c0d",
         "ja": "ae8ed4a009e08c87b922971061c284ad87668c38b6520115e15530a53fec10ee",
         "status": "ok"
+      },
+      "config-custom-theme-invalid-style": {
+        "en": "f610d841db86fefef4daa5abbaef95df05e10cd5be04177b954c2b2a48513e9d",
+        "ja": "f610d841db86fefef4daa5abbaef95df05e10cd5be04177b954c2b2a48513e9d",
+        "status": "untranslated"
       },
       "config-custom-theme-read-failed": {
         "en": "4506418ae79ccbb8984cc276c060b6169d0b55123e81871a81c318a5c67b65cc",
@@ -2984,6 +3034,11 @@
         "ja": "9a67f914b442412e82c0f65dc7bb99178eee27590889423e1d35cd28f70364bd",
         "status": "ok"
       },
+      "config-debug-language-type": {
+        "en": "64767bec894b8b469450efecccb545468630420445ec80e1e7ff663e95ce0b05",
+        "ja": "64767bec894b8b469450efecccb545468630420445ec80e1e7ff663e95ce0b05",
+        "status": "untranslated"
+      },
       "config-debug-request": {
         "en": "424932fe7bd148c6b864f533c878021bb3de6aa79506ef4cbab13848d23b5999",
         "ja": "f31a93fa5757f392054a5ac3ddba8a71b3d9e506887d9ba58c6073cb497f130c",
@@ -3014,10 +3069,20 @@
         "ja": "abe945f0f09faf7e7f201da1256a25d6ddef0f65dff326b3b2bc4c7ae499aadc",
         "status": "ok"
       },
+      "config-encoding-invalid": {
+        "en": "c547d8d640c14ae7a8a08978cd9bf8c93c137859768d07b7c5119693258be001",
+        "ja": "c547d8d640c14ae7a8a08978cd9bf8c93c137859768d07b7c5119693258be001",
+        "status": "untranslated"
+      },
       "config-env-name-invalid": {
         "en": "abe31c874f317abf5a33925cc372c525164891872b426df747f75b92dfffd138",
         "ja": "c163f59eed58a8ad2acfe7013214911c60e9bbfc5c25373a6fe1cc21eda9163a",
         "status": "ok"
+      },
+      "config-fallback-encoding-invalid": {
+        "en": "dfa3dea7a9b00fb04655e7ad321fb062cb0b6b8fa1509c7ad9af6da7da95eaf4",
+        "ja": "dfa3dea7a9b00fb04655e7ad321fb062cb0b6b8fa1509c7ad9af6da7da95eaf4",
+        "status": "untranslated"
       },
       "config-find-in-files-invalid": {
         "en": "b1a5d89e1887c99a9e5eef2cee375398b5e1ce5dd9df172f5750233b60debf41",
@@ -3045,9 +3110,9 @@
         "status": "ok"
       },
       "config-invalid-extension": {
-        "en": "140aaacedaad72ff6f08e949980a8f7cccb1e8454c1f3e5162c9962ae8ad071e",
+        "en": "7eef4d9265bbcc86be974f7831b5355852478f730923931be7dafcc580599589",
         "ja": "21abb6ee6ec2f168880073180a831dab1d7e37c6732a4dba1a3ee45e8df19952",
-        "status": "ok"
+        "status": "outdated"
       },
       "config-item-not-column": {
         "en": "03b5b5d9908bd926f6b1683b044987601d03f27ae65d2d164168dc6a59e0c8e7",
@@ -3258,6 +3323,11 @@
         "en": "982dc1e148a65c0b20bc5daf036d3405659c59ac9f539c5baf66a7860ae77654",
         "ja": "87ddf834a1f8a834fa0bb8285329dbab2c576a306e94ef2288b3b571be1aae2d",
         "status": "ok"
+      },
+      "config-markdown-default-view-invalid": {
+        "en": "8ed68214e15123b143a6f6ca2957864146ae04f3a2ffea993b15d95c33712b95",
+        "ja": "8ed68214e15123b143a6f6ca2957864146ae04f3a2ffea993b15d95c33712b95",
+        "status": "untranslated"
       },
       "config-missing-field": {
         "en": "a3f0304da683affd64298518dc326da8c4315c7e7b2443b5740b795c340bca8d",
@@ -3480,9 +3550,9 @@
         "status": "ok"
       },
       "config-plugin-built-in-language": {
-        "en": "5a36ccf7c5311555f53178b6a2d2c517b72efb1b39fad249788aa36b8670bb80",
+        "en": "c54d0a4b5ad42366d5d4ba53356bd20ee981486c26f7757426332278ffc30558",
         "ja": "5de63f8483fda6dbe12f25321ab5f0ae6eaf5b46c4b205c0c54110d523fbd5d0",
-        "status": "ok"
+        "status": "outdated"
       },
       "config-plugin-candidate-count": {
         "en": "6247a69612bd61d06721def63d9807c86780bafd9d7221bd709942786db70b84",
@@ -4363,6 +4433,11 @@
         "ja": "bba6171c9beb312eb440d77e2da1c5bdca390699643e2becdd07d9e0e5ebf08d",
         "status": "ok"
       },
+      "config-run-env-file-command": {
+        "en": "d3c17e80b332688c13b6ffebf355daa925e1212a49b27d82a57d89c5e3a4e5bf",
+        "ja": "d3c17e80b332688c13b6ffebf355daa925e1212a49b27d82a57d89c5e3a4e5bf",
+        "status": "untranslated"
+      },
       "config-run-read-failed": {
         "en": "dff421dda04fb4fbfdc4e69de6aee5f6890d459e26a93284dae908ad8bc8f261",
         "ja": "55f8de45c7304df75af08b0ef78e4bb7e1a2baa67a2cb959abcae1fc90461df8",
@@ -4379,9 +4454,9 @@
         "status": "ok"
       },
       "config-run-template-note": {
-        "en": "b1e863951a6c06bf8add3893d2331105cd5813fade5662b8176cd0315ccdeeca",
+        "en": "e92f054fa740bfe9bb935c5bee94a19316b95be5a9fe243721751bf6d1ace8a5",
         "ja": "9bb2265c3798011cb9b3c25836b754aa6ec4ca6d45b8f5b6e13f7f23844b713e",
-        "status": "ok"
+        "status": "outdated"
       },
       "config-run-unknown-dependency": {
         "en": "fdd26af8d398877d1adbb32b74f2b37a002b4fdbb762a2d6f512c9a88ed2e94c",
@@ -4605,6 +4680,11 @@
         "ja": "2e41c161356098c2dd2df05d1386b6446509e7c963713c3485fbca1d81dd5f64",
         "status": "ok"
       },
+      "debug-language-disabled": {
+        "en": "862f453d1508b4acebaaaf3c31d2866d5f1f52ef6b424bcadb56c86b8c3595b7",
+        "ja": "862f453d1508b4acebaaaf3c31d2866d5f1f52ef6b424bcadb56c86b8c3595b7",
+        "status": "untranslated"
+      },
       "debug-list-and": {
         "en": "3fdda014a5c0e2f98ac774b753b3b335f95e3b85dcac964cc7dc2d230d961998",
         "ja": "b54f6030216aca364a843de4e7a76e954aef404bfd22bf64eae1120c03409ee0",
@@ -4680,6 +4760,11 @@
         "ja": "a285c97dc077783663dedfe66d8ee9a37c88c25d23dc75bbaa653bf768b56223",
         "status": "ok"
       },
+      "debug-selection-missing": {
+        "en": "d981e57cc1437525768a76e6afb5c5887cb10ab9b00c3b2580e0f505207f5f5c",
+        "ja": "d981e57cc1437525768a76e6afb5c5887cb10ab9b00c3b2580e0f505207f5f5c",
+        "status": "untranslated"
+      },
       "debug-starting": {
         "en": "06c5a50b21d4e9c9f92a3a2c08c69f94adead5fb01fcb4132bbae53f15757e9c",
         "ja": "89e73e237546a0ed4606d73403e092122a78177992d79a666fc304fbc5bd0f59",
@@ -4707,6 +4792,11 @@
       }
     },
     "editor.ftl": {
+      "edit-suggestion-away": {
+        "en": "0cf6f02e00a4df1de55a52068b4b82d62e480a3c0f9d1076a2b6a7213c4cc545",
+        "ja": "0cf6f02e00a4df1de55a52068b4b82d62e480a3c0f9d1076a2b6a7213c4cc545",
+        "status": "untranslated"
+      },
       "editor-blame-uncommitted": {
         "en": "5a3162644facb0b71e94a0756c46fbb0586aa5ab335cda1f9dc7aa8f7e8a3754",
         "ja": "6a9c13820bf2a5de3be151cff7d05a998fdfa2b758f778e23cce51cd1293b153",
@@ -4717,10 +4807,35 @@
         "ja": "7037436d3d6f0f402e653459ad730e7a45f59855a5d6e5bdf4d3491aabbb41cd",
         "status": "ok"
       },
+      "editor-bookmark-clear-all": {
+        "en": "372609304c43b1333baeda064eb8d13b2bfd166fc1fb2c19e73f5929acc61090",
+        "ja": "372609304c43b1333baeda064eb8d13b2bfd166fc1fb2c19e73f5929acc61090",
+        "status": "untranslated"
+      },
+      "editor-bookmark-clear-confirm": {
+        "en": "88d7d7eb3000eb819af3d3757be10fa3de36558218eaa99c89598867aed33bb2",
+        "ja": "88d7d7eb3000eb819af3d3757be10fa3de36558218eaa99c89598867aed33bb2",
+        "status": "untranslated"
+      },
+      "editor-bookmark-clear-detail": {
+        "en": "bb20a6ddf5eb63a2c2071b382d0426c74ec0f58fc5aa8cac237e63b52c025cdd",
+        "ja": "bb20a6ddf5eb63a2c2071b382d0426c74ec0f58fc5aa8cac237e63b52c025cdd",
+        "status": "untranslated"
+      },
       "editor-bookmark-cleared": {
         "en": "1708edbe0df7959bc56bbb7c0d6b1b2bd5001e217ffabc3133fc41bb6db89ea4",
         "ja": "bb035629241fb069c80c13215e890229d5c934b64145a3e9f95c1c4e1a5bd039",
         "status": "ok"
+      },
+      "editor-bookmark-filter": {
+        "en": "994aa20bff7a2b71ff0fdea073132e5c5babadb0486ac2542eb3e68a47b3fe46",
+        "ja": "994aa20bff7a2b71ff0fdea073132e5c5babadb0486ac2542eb3e68a47b3fe46",
+        "status": "untranslated"
+      },
+      "editor-bookmark-no-match": {
+        "en": "d5e7796c1c93f5551d372d3e8d9474a3ab71b02787bfec6b840113f496e92ea1",
+        "ja": "d5e7796c1c93f5551d372d3e8d9474a3ab71b02787bfec6b840113f496e92ea1",
+        "status": "untranslated"
       },
       "editor-bookmark-none": {
         "en": "111f665c903fbfdd675fc728d22fbaa656ff27b378905eb3ad6e961fd9045aa4",
@@ -4741,6 +4856,66 @@
         "en": "2cbfc3af8b6f5678d09a9316a09125a755dcb613e691067fc1e757da14ec7881",
         "ja": "95c38ce58b01a4c8a119ff333f8368801313a7e936dd859a0b1b283b786ddc21",
         "status": "ok"
+      },
+      "editor-browse-hex": {
+        "en": "ffbe2e1c634f0882faa75cdd222ae4c0c821c43e8fe4edb451d23774463eaf21",
+        "ja": "ffbe2e1c634f0882faa75cdd222ae4c0c821c43e8fe4edb451d23774463eaf21",
+        "status": "untranslated"
+      },
+      "editor-call-expired": {
+        "en": "d6f798d6995b30bdcfc0b4d5b81b8fc4adcd921abad7491577bde3f8858c1762",
+        "ja": "d6f798d6995b30bdcfc0b4d5b81b8fc4adcd921abad7491577bde3f8858c1762",
+        "status": "untranslated"
+      },
+      "editor-call-failed": {
+        "en": "34ec50d9440adaa77f854be62479b5520f13cb96bcadef2a6ed4694ac7a8d19e",
+        "ja": "34ec50d9440adaa77f854be62479b5520f13cb96bcadef2a6ed4694ac7a8d19e",
+        "status": "untranslated"
+      },
+      "editor-call-hierarchy": {
+        "en": "d4d1b02bdddadc5debb4e40df17fc9db02f6f7517f9db42c5271ab932dbb5cae",
+        "ja": "d4d1b02bdddadc5debb4e40df17fc9db02f6f7517f9db42c5271ab932dbb5cae",
+        "status": "untranslated"
+      },
+      "editor-call-incoming": {
+        "en": "ecc2fe42e3313f057bbdf1f4b571462d5d9b1b47e2beeeb17ada9ec8f0f89178",
+        "ja": "ecc2fe42e3313f057bbdf1f4b571462d5d9b1b47e2beeeb17ada9ec8f0f89178",
+        "status": "untranslated"
+      },
+      "editor-call-loading": {
+        "en": "6b0dbe4e73dd078dc8e1de7be4e8faa2481f66b70c5f0b877ba4729c996d2106",
+        "ja": "6b0dbe4e73dd078dc8e1de7be4e8faa2481f66b70c5f0b877ba4729c996d2106",
+        "status": "untranslated"
+      },
+      "editor-call-no-callees": {
+        "en": "ccc3436c44d70ec13d8d32bc30271c1d2db5993ad38782ed8db75d4cf6c8ba20",
+        "ja": "ccc3436c44d70ec13d8d32bc30271c1d2db5993ad38782ed8db75d4cf6c8ba20",
+        "status": "untranslated"
+      },
+      "editor-call-no-callers": {
+        "en": "c2c46da37b025b1f12c3da8660f8b847e6a74e746081d443dec8556975c2b1bb",
+        "ja": "c2c46da37b025b1f12c3da8660f8b847e6a74e746081d443dec8556975c2b1bb",
+        "status": "untranslated"
+      },
+      "editor-call-none": {
+        "en": "23424732c864708c2b80d4bc234c9f1339cc78f9493bb7f0783799a56fd61dce",
+        "ja": "23424732c864708c2b80d4bc234c9f1339cc78f9493bb7f0783799a56fd61dce",
+        "status": "untranslated"
+      },
+      "editor-call-outgoing": {
+        "en": "9caf9cb2cb0d69935fc6537633e039cd1d18a275c577c723d42cc4e7c089e7ba",
+        "ja": "9caf9cb2cb0d69935fc6537633e039cd1d18a275c577c723d42cc4e7c089e7ba",
+        "status": "untranslated"
+      },
+      "editor-call-recursive": {
+        "en": "f5c2ea64b9e5bab37aa97b85a8c35a7dad9a582754bfce654a6701236714325c",
+        "ja": "f5c2ea64b9e5bab37aa97b85a8c35a7dad9a582754bfce654a6701236714325c",
+        "status": "untranslated"
+      },
+      "editor-call-retry": {
+        "en": "1d88149cbcc3b84fff55a21aca3d341c0eea0c9f5e672da47aacf52df38291e4",
+        "ja": "1d88149cbcc3b84fff55a21aca3d341c0eea0c9f5e672da47aacf52df38291e4",
+        "status": "untranslated"
       },
       "editor-compare-changed": {
         "en": "4e9c85fb7ca1780196ea59d130cb090a0d52d3cb264fe3f64e732d02eefff038",
@@ -4776,6 +4951,16 @@
         "en": "43e3547f0a4848af4555f05ae0661072336717bc0340ef0e505d3a2412e84537",
         "ja": "c7817b11d7a50a7d141865b92f898e137efbbb20ea8ddff967c98c84be40f532",
         "status": "ok"
+      },
+      "editor-compare-invalid-tabs": {
+        "en": "619e4fc06c05337657f3ab13e64a2ab534779d86083a70a0e4c1713d40bc0521",
+        "ja": "619e4fc06c05337657f3ab13e64a2ab534779d86083a70a0e4c1713d40bc0521",
+        "status": "untranslated"
+      },
+      "editor-compare-no-other-tab": {
+        "en": "2b184f6a99d33a01c63eba2c036bd7d1546d7f6c1e07d2d3b3aa0d179f92ee93",
+        "ja": "2b184f6a99d33a01c63eba2c036bd7d1546d7f6c1e07d2d3b3aa0d179f92ee93",
+        "status": "untranslated"
       },
       "editor-compare-no-text": {
         "en": "51c4871c65352aabf4ded63004d78062dc8ca914755556e56c65ec2b20adf517",
@@ -5112,6 +5297,21 @@
         "ja": "9f82787852e60e33308815daf882aecc85d8dfb9c5866ea4ff68e64832dcde1d",
         "status": "ok"
       },
+      "editor-json-confirm-changed": {
+        "en": "1d2b53f9be4267977018659a6a2d42e0a395bc9e0a111e4fbcc740fcff3e0507",
+        "ja": "1d2b53f9be4267977018659a6a2d42e0a395bc9e0a111e4fbcc740fcff3e0507",
+        "status": "untranslated"
+      },
+      "editor-json-confirm-detail": {
+        "en": "4861213df76980e05575dd589622b2b31213141fd55656787539ddfb97eaa931",
+        "ja": "4861213df76980e05575dd589622b2b31213141fd55656787539ddfb97eaa931",
+        "status": "untranslated"
+      },
+      "editor-json-confirm-size": {
+        "en": "f3df4ce7cc68e6b82272eced6c45a92e4cb9ae9f2ca2fed9d89304ca2596d449",
+        "ja": "f3df4ce7cc68e6b82272eced6c45a92e4cb9ae9f2ca2fed9d89304ca2596d449",
+        "status": "untranslated"
+      },
       "editor-json-incomplete": {
         "en": "eee321463d0c20ff1457eefe74b8f415e289cfe35806df479a8fe9f9011daea2",
         "ja": "26085a41bf130249405d095d5b226402827a28462e0ca8bcf98654f326b9176c",
@@ -5126,6 +5326,11 @@
         "en": "66930c26e5a1de5f28b5fef7bd737d387e8b6eab9970342a75fa7d815412f972",
         "ja": "ba1000d88fc216e6fd605b2a216c07e12890c1ffa296983b518b0778bab08537",
         "status": "ok"
+      },
+      "editor-json-output-too-large": {
+        "en": "cd9a4e796f32aa4aed88929ed1de8a0444d34254cba02d4ac4fe619f15225003",
+        "ja": "cd9a4e796f32aa4aed88929ed1de8a0444d34254cba02d4ac4fe619f15225003",
+        "status": "untranslated"
       },
       "editor-json-too-deep": {
         "en": "f14114c821c9b412bf7e292671d42cc1977090010e493d961b28c3663fd07cc5",
@@ -5462,10 +5667,10 @@
         "ja": "c27656c50b7542bd8b4ae7c3f763aea2bb8fdae61de2ffea74d8a7e385cb0f93",
         "status": "ok"
       },
-      "editor-places-jump-history-count": {
-        "en": "ee23f0ea10d31b5fe329cc4b3dc14ae64c4a4e71e6cb122f7fc3b7748ff3d4e8",
-        "ja": "8765a0e87bdbf5ad05452d12efb06088e576947239884ad06f4e467d93a6a558",
-        "status": "ok"
+      "editor-places-location-count": {
+        "en": "4dd324afaf7e75eeb52014d2f4bb94b75dd5c65e91fe375e73a80abf6d7d1055",
+        "ja": "4dd324afaf7e75eeb52014d2f4bb94b75dd5c65e91fe375e73a80abf6d7d1055",
+        "status": "untranslated"
       },
       "editor-places-no-match": {
         "en": "28bb518a5581331ebfb2708e391518912d3001957242c79283f1e8b3cbde9e7f",
@@ -5552,10 +5757,30 @@
         "ja": "fdde15f4334a371ed198f626432a3bd5dfa48630c98c9a72225e7dff1af57ada",
         "status": "ok"
       },
+      "editor-reading-draft-limit": {
+        "en": "5cbf7401c85f4a8a65ca04aeb008bc9f4042a2baf9f17a60e924786c3a935e50",
+        "ja": "5cbf7401c85f4a8a65ca04aeb008bc9f4042a2baf9f17a60e924786c3a935e50",
+        "status": "untranslated"
+      },
+      "editor-reading-draft-recovered": {
+        "en": "f0837b8dd6ce02c132c4972d1bc58fc189b742b3473fc86c509a4b22dd3dca9c",
+        "ja": "f0837b8dd6ce02c132c4972d1bc58fc189b742b3473fc86c509a4b22dd3dca9c",
+        "status": "untranslated"
+      },
       "editor-reading-failed": {
         "en": "6ea4a357e5eaf381f4d6eedd923821501e4a07610a16f4f52f959aeb22987790",
         "ja": "49560b2f7220f6a22153a888f034536e1909c69294daf6f8924f54421c1cec0b",
         "status": "ok"
+      },
+      "editor-reading-prefix": {
+        "en": "7c9c3078ce0acf76e661ddc0400ac6cf16806973d5f69cecde12c4700c3a7e44",
+        "ja": "7c9c3078ce0acf76e661ddc0400ac6cf16806973d5f69cecde12c4700c3a7e44",
+        "status": "untranslated"
+      },
+      "editor-reading-prefix-editable": {
+        "en": "f907d76c4d1d25e94b38f563a1f22de118ae84fc3920c6d53f427792c6200a21",
+        "ja": "f907d76c4d1d25e94b38f563a1f22de118ae84fc3920c6d53f427792c6200a21",
+        "status": "untranslated"
       },
       "editor-reading-progress": {
         "en": "e71324087b040d49ace803ace3c1e84c89c88068d0ff694f194ef93e17e7a120",
@@ -5573,9 +5798,9 @@
         "status": "ok"
       },
       "editor-readonly-hex": {
-        "en": "e72241997dc4802147152a7894518fd42f981aade18a8a9648937c133adbddc1",
+        "en": "5606d35a3e787a01def8f4a50f4898147c9adedf81fcb7ba6406381d412d5395",
         "ja": "1ea547a9a9fd729255fc151005aa0188127a6e6157533e49ef1d430f85564123",
-        "status": "ok"
+        "status": "outdated"
       },
       "editor-readonly-locked": {
         "en": "54efb5b38f66f209796c88aa2ae0d482e59ba3aa6f5e0054910c86b335aaaf34",
@@ -5617,6 +5842,26 @@
         "ja": "0bdef28f2dca5708a820bae555f2779f8513abbc25a1a9d2b43794602a77195a",
         "status": "ok"
       },
+      "editor-references-disconnected": {
+        "en": "4cb06daf8e12a0c16e5868b769ddfb378a47fc6c45e9d0a48c3b0cfe8cf62f34",
+        "ja": "4cb06daf8e12a0c16e5868b769ddfb378a47fc6c45e9d0a48c3b0cfe8cf62f34",
+        "status": "untranslated"
+      },
+      "editor-references-failed": {
+        "en": "8fadb0876609f1876dbc863cba993e52c2dce40ea0ede025a61b38ec7c120e57",
+        "ja": "8fadb0876609f1876dbc863cba993e52c2dce40ea0ede025a61b38ec7c120e57",
+        "status": "untranslated"
+      },
+      "editor-references-timeout": {
+        "en": "3982bf82352387266f538f772555be03486d3b56250ab81254319c4000257ba3",
+        "ja": "3982bf82352387266f538f772555be03486d3b56250ab81254319c4000257ba3",
+        "status": "untranslated"
+      },
+      "editor-references-waiting": {
+        "en": "6e839b37ed79030ced7df007b680c35450ed0545c6b6f1bfbbc49c0c8773fbb2",
+        "ja": "6e839b37ed79030ced7df007b680c35450ed0545c6b6f1bfbbc49c0c8773fbb2",
+        "status": "untranslated"
+      },
       "editor-related-file-not-found": {
         "en": "191d27da992145bab16e15705822912a1e578805062da593cdd0f6c2a6c58f4e",
         "ja": "b5ccbb4bca4a75c65d934c29ef5d4fc799b15fcf86e840b598c46db2a9a1df20",
@@ -5632,15 +5877,55 @@
         "ja": "91f42fc51f8271a408d414860b09d2999d3b7651c81868a1d70570d9919ffc43",
         "status": "ok"
       },
+      "editor-remote-save-mirror": {
+        "en": "9cb26a8a930002ea9f993e8743b406c58e9d724afea138ae7c42edf337e7011c",
+        "ja": "9cb26a8a930002ea9f993e8743b406c58e9d724afea138ae7c42edf337e7011c",
+        "status": "untranslated"
+      },
+      "editor-remote-save-unconfirmed": {
+        "en": "51fafbc59b60ff0b0a52b21745ce234df020d67a99b487a8acd9b5ff63565adc",
+        "ja": "51fafbc59b60ff0b0a52b21745ce234df020d67a99b487a8acd9b5ff63565adc",
+        "status": "untranslated"
+      },
+      "editor-replace-all-cancelled": {
+        "en": "1508d7eaf93edaa106ef8cd2cb6903a55d4eb785f7e84735dd2f089da3695248",
+        "ja": "1508d7eaf93edaa106ef8cd2cb6903a55d4eb785f7e84735dd2f089da3695248",
+        "status": "untranslated"
+      },
+      "editor-replace-all-changed": {
+        "en": "60ac830430df799f053e9ff20a2d88d1a4ad497e5ff416055e9c5543080d76d0",
+        "ja": "60ac830430df799f053e9ff20a2d88d1a4ad497e5ff416055e9c5543080d76d0",
+        "status": "untranslated"
+      },
+      "editor-replace-all-confirm-required": {
+        "en": "e31df786af236b3da7811cc1803620d2d2dce59bb816765bbea7b07db0411db3",
+        "ja": "e31df786af236b3da7811cc1803620d2d2dce59bb816765bbea7b07db0411db3",
+        "status": "untranslated"
+      },
+      "editor-replace-all-confirm-size": {
+        "en": "be3876777e7e02fb2b64d9cac14a75f86fe85fe115de212a7407469025dd2f3e",
+        "ja": "be3876777e7e02fb2b64d9cac14a75f86fe85fe115de212a7407469025dd2f3e",
+        "status": "untranslated"
+      },
       "editor-replace-all-gave-up": {
         "en": "2beba0a757c210df6a67e3dbfd328686b83aa90fce83d77656c5b1539e1c02da",
         "ja": "d9a6064321758b320dbe70bf249c73d41314a96561517d3955daad617d28ea28",
         "status": "ok"
       },
+      "editor-replace-all-incomplete": {
+        "en": "ffe74ceae95d11ffaa44a5caada9229e0439e4888d219059a060083fd0a9513e",
+        "ja": "ffe74ceae95d11ffaa44a5caada9229e0439e4888d219059a060083fd0a9513e",
+        "status": "untranslated"
+      },
       "editor-replace-all-pending": {
         "en": "4767352907671ac422bbba66fc8d0bc486ce19fb803295c2efa1e59bf81a8095",
         "ja": "9b17d94d020f0c1b998c99032b3582af3b86880d849b8db42881d473249ecf03",
         "status": "ok"
+      },
+      "editor-replace-all-running": {
+        "en": "06a1b844932b3e760589b20e8d64558c6c37813da0c4c00ff7dfadc3832dff49",
+        "ja": "06a1b844932b3e760589b20e8d64558c6c37813da0c4c00ff7dfadc3832dff49",
+        "status": "untranslated"
       },
       "editor-replace-all-too-many": {
         "en": "18871d8da38b5676ef0358a0a5b81e6c542ff9d6b56ce0c157ff88ff5a711366",
@@ -5828,9 +6113,9 @@
         "status": "ok"
       },
       "editor-unsupported-too-large": {
-        "en": "cd10ad655692431596f69116a043c75278f0967f97ba46517f798ec8d5870902",
+        "en": "7eecf5ab8b13763bef40bd7521f51c5be62751101e04f6d57aa8dce007c2f696",
         "ja": "799cb30c815bcb3dc23b164dc783c0d2a741d5a9d9b9189f3f2089337f10892d",
-        "status": "ok"
+        "status": "outdated"
       },
       "editor-unsupported-unreadable": {
         "en": "3ba63d9b5e0f2de3d3601b0e98155c9b6b009180d2d6ce34c688c76e2788d9f5",
@@ -6052,6 +6337,11 @@
         "ja": "cb350c19bd9d64b055a4465ecda66f3a9b46aee1a26925752cf7cc596ed9a1bc",
         "status": "ok"
       },
+      "editor-vim-no-symbols": {
+        "en": "675aa84694ac04fd6f7b3e6836428bf7a87020bb758b4adc89657420cc4bf080",
+        "ja": "675aa84694ac04fd6f7b3e6836428bf7a87020bb758b4adc89657420cc4bf080",
+        "status": "untranslated"
+      },
       "editor-vim-not-found": {
         "en": "8b5aa1d51d945429f9c8b71a54fba039e82860e9ec761dc551fbde16468f13bf",
         "ja": "579f8dd4c834d515d398cb8fd50c87af3eb4e405949d43e2b463f8ffb9a32dcd",
@@ -6192,6 +6482,51 @@
         "ja": "fd99678cc5295b8d4c1644c3e7fd78e12e948b6459ace9d326bc15ca09f8afbc",
         "status": "ok"
       },
+      "hex-page-invalid": {
+        "en": "a1e17ed90535349b4356dd31a6ee00980811170771cc2c52a9c799769d4418b0",
+        "ja": "a1e17ed90535349b4356dd31a6ee00980811170771cc2c52a9c799769d4418b0",
+        "status": "untranslated"
+      },
+      "hex-page-label": {
+        "en": "d4d2a0f60c818010ef50220f3cbaa172a824c3c08bb0b56a8e69c07b2d6d371b",
+        "ja": "d4d2a0f60c818010ef50220f3cbaa172a824c3c08bb0b56a8e69c07b2d6d371b",
+        "status": "untranslated"
+      },
+      "hex-page-loading": {
+        "en": "49e9fd12434f4c79471f41b051b0a78cb750436a45b6aa47d136ac4f1a99fcc8",
+        "ja": "49e9fd12434f4c79471f41b051b0a78cb750436a45b6aa47d136ac4f1a99fcc8",
+        "status": "untranslated"
+      },
+      "hex-page-next": {
+        "en": "1466405e19d3a554a9aa8737dcf6c1bf60570f81defa84304d05170653782455",
+        "ja": "1466405e19d3a554a9aa8737dcf6c1bf60570f81defa84304d05170653782455",
+        "status": "untranslated"
+      },
+      "hex-page-open": {
+        "en": "07a03ddd729edcc7df4ad81bca793f8cf49216f352f77135a026ed616b719d4e",
+        "ja": "07a03ddd729edcc7df4ad81bca793f8cf49216f352f77135a026ed616b719d4e",
+        "status": "untranslated"
+      },
+      "hex-page-previous": {
+        "en": "01a43a9477d40bf18808f1bdfbf6428f79f07520724c4c54b11cd956612f67e9",
+        "ja": "01a43a9477d40bf18808f1bdfbf6428f79f07520724c4c54b11cd956612f67e9",
+        "status": "untranslated"
+      },
+      "hex-page-range": {
+        "en": "b0a36f01be122a9031ea5a62d4a65d006311e7b13219368ccde7bb03845426a2",
+        "ja": "b0a36f01be122a9031ea5a62d4a65d006311e7b13219368ccde7bb03845426a2",
+        "status": "untranslated"
+      },
+      "hex-page-selected": {
+        "en": "f243a98b6a22c765f481009823d7bade0d2e957f41c9b158bfa0ea4d55b68f37",
+        "ja": "f243a98b6a22c765f481009823d7bade0d2e957f41c9b158bfa0ea4d55b68f37",
+        "status": "untranslated"
+      },
+      "hex-session-changed": {
+        "en": "c3a3ad3ac06aca4af922266fb591071b7c1c2fc2b828d86085fc0f2ed81a8a76",
+        "ja": "c3a3ad3ac06aca4af922266fb591071b7c1c2fc2b828d86085fc0f2ed81a8a76",
+        "status": "untranslated"
+      },
       "hex-status-offset": {
         "en": "b49e01c946cea3b09eaf47d0a39b429af7943634cc011e1c57bbaf9c29ba6a9b",
         "ja": "43600191bde67c35383683cbc75b13ab680d159272232f590336c25ba6fc2e9d",
@@ -6201,6 +6536,11 @@
         "en": "9d5799dd3b1e40992587f610c74621e715a3b2846281e86b0d9aeeae403a7536",
         "ja": "c7849433a66c2ea7db7a3363d73d8a8e6f57ab458855b5ec199cbe02516ca16a",
         "status": "ok"
+      },
+      "hex-version-unknown": {
+        "en": "90f7df62c7dd18ec69a8e993f563d18a82ee423dcf06a1c0ee9456d03f102f0d",
+        "ja": "90f7df62c7dd18ec69a8e993f563d18a82ee423dcf06a1c0ee9456d03f102f0d",
+        "status": "untranslated"
       }
     },
     "format.ftl": {
@@ -6385,6 +6725,11 @@
         "en": "67c2ffe96be043a56a5b4b712218c67d1efdc995e82a13199b7342317689fdea",
         "ja": "a9099d6bb059444ab6b96f207e490195f558fbe8a72ad89cc07f5c7473deb3c7",
         "status": "ok"
+      },
+      "format-input-failed": {
+        "en": "dfd55f83f806a91b1c2f5d0fe84faa605046db2393eccef9827627a8f8fb1108",
+        "ja": "dfd55f83f806a91b1c2f5d0fe84faa605046db2393eccef9827627a8f8fb1108",
+        "status": "untranslated"
       },
       "format-install-add-to-project": {
         "en": "97b515b011c921146f55946e44aa12e11b5c59a7a983dd2a7b7ab509b942dbe8",
@@ -6591,6 +6936,11 @@
         "ja": "56456ed73e453209ae8389a9fc7d6dc5192fdebe4647779edeb9f72c0a546a36",
         "status": "ok"
       },
+      "format-remote-cwd-unavailable": {
+        "en": "7cebf08df771bc5d9e1b6c958119ac40acb148f03c465cf991b75cff82ed9f82",
+        "ja": "7cebf08df771bc5d9e1b6c958119ac40acb148f03c465cf991b75cff82ed9f82",
+        "status": "untranslated"
+      },
       "format-save-note": {
         "en": "0541677efb753d1d41d07100cbbbc5b7e747b4d9ddfad88e25d5c78520d38655",
         "ja": "e4da00cd90cde4e334218da657f19399cb5d92dc2bf2805315cef9da56c81349",
@@ -6630,6 +6980,11 @@
         "en": "61025cca1ed03c7fe5133af60bcdd77f1ca2d918800dc967161a753efb3d6632",
         "ja": "e21255c0bdaae12c37d5a71980470763d3a154e4597b8aa91f9dbcc6e03d6485",
         "status": "ok"
+      },
+      "format-temp-space": {
+        "en": "df42994dbc1f71423c5663d40f5699ab51ee14e78d7d367b3f9571668199b18c",
+        "ja": "df42994dbc1f71423c5663d40f5699ab51ee14e78d7d367b3f9571668199b18c",
+        "status": "untranslated"
       },
       "format-timeout": {
         "en": "78b8489e8aacdccacbece6cacd80b4572333194d63dc716f0897ed54dc4d2949",
@@ -7024,6 +7379,11 @@
         "ja": "2fbf6ce94562334720ad9d0450d85ca3e22da33818ec5bcfec8728b7f0b3e604",
         "status": "ok"
       },
+      "git-branch-pin-trunk": {
+        "en": "e951b16f61a443ebe2e3e4573acb718ea76414c6301f23b21035b27fefc101ee",
+        "ja": "e951b16f61a443ebe2e3e4573acb718ea76414c6301f23b21035b27fefc101ee",
+        "status": "untranslated"
+      },
       "git-branch-rebase-current-onto": {
         "en": "2f4fb1da4cb5a47e1a1f0f4e15da4f0226bd22c1d3d6c573b58968dceffdcd7b",
         "ja": "8b507674e312f19003dd4031da0251c7acf9d42c5b5c4d6fb0f254c6617e64d3",
@@ -7038,6 +7398,11 @@
         "en": "c4c940973259048bebf3650216a99cff79f6a58875b10a587a2cb6174935402a",
         "ja": "7cbb5b7f15824a2a26480f2751624239ec459167f341e4a4da99d04d4eaa0633",
         "status": "ok"
+      },
+      "git-branch-unpin-trunk": {
+        "en": "93212c403ca4ed1e93b8c3d0fb4a2827c442c9de4b4ddb5f0e4bc1e43bcca526",
+        "ja": "93212c403ca4ed1e93b8c3d0fb4a2827c442c9de4b4ddb5f0e4bc1e43bcca526",
+        "status": "untranslated"
       },
       "git-carry-conflict": {
         "en": "2323fe99aa727a1ddf07e386d7e244e7287ac48f984f69bfb2e63ef01265d1d3",
@@ -7345,6 +7710,11 @@
         "ja": "ed9143e8d974842040cdc6fcd4e923e54108a34de74b3da63f2500b72fb64011",
         "status": "ok"
       },
+      "git-commit-button-all-current": {
+        "en": "df161bf9179ff391c1eb375df72b10820f431068925835cd7c926884266d48b4",
+        "ja": "df161bf9179ff391c1eb375df72b10820f431068925835cd7c926884266d48b4",
+        "status": "untranslated"
+      },
       "git-commit-button-amend": {
         "en": "71ccd920de6954a60cc862109bf09ae47e3df45a7b1d2bc533925d1ee04afd0c",
         "ja": "d2688ea17d4196f4a1063b509cae9a1d84689ce63e907b2d58b12f92f4b88d21",
@@ -7394,6 +7764,11 @@
         "en": "cab3682a94a1146401d167b006d0097b3ce21ca62e2534967377e830a96508b2",
         "ja": "5cc2ff164f410bdef4bda66a2f438dae640b8a8c514666f03a9f5bae9fc7ac66",
         "status": "ok"
+      },
+      "git-commit-button-repositories": {
+        "en": "63983c3f36882768aea206473582a9e1f61af60da5cb56cc414eb038f81a8664",
+        "ja": "63983c3f36882768aea206473582a9e1f61af60da5cb56cc414eb038f81a8664",
+        "status": "untranslated"
       },
       "git-commit-done": {
         "en": "ea7bb426caac3fb0380f70f7ef86ec4cfc20c6115a45d42fdb4b5b7ddf8c34f8",
@@ -7650,6 +8025,11 @@
         "ja": "f36648386103f41d3186b9e62037ea60e1b97853a0da509e608a02d68d28437d",
         "status": "ok"
       },
+      "git-commit-push-only-others": {
+        "en": "a9bebce29c0c4178af72bd5798ad9fb07bd00db9b0ad65c41d095c9cb2f85e8c",
+        "ja": "a9bebce29c0c4178af72bd5798ad9fb07bd00db9b0ad65c41d095c9cb2f85e8c",
+        "status": "untranslated"
+      },
       "git-commit-push-others": {
         "en": "c8a1671fecf428ce1e442a995b6ce2353dce5702e6892533b8d88819aacf71e1",
         "ja": "1fdebf2889295896c5b87ea89a97508c975be24d60dae86e8a3647a9eaa30651",
@@ -7705,6 +8085,11 @@
         "ja": "d9938d778d73aef04b8a7fd3ccbf26345da9db486d8b5a27d843fd0f7c9de431",
         "status": "ok"
       },
+      "git-commit-stage-all-in": {
+        "en": "ab92372f23a277c9fe01747ff89c64d8c671502fe5703ddc6bb468f3bf630e8c",
+        "ja": "ab92372f23a277c9fe01747ff89c64d8c671502fe5703ddc6bb468f3bf630e8c",
+        "status": "untranslated"
+      },
       "git-commit-stage-group": {
         "en": "9b01a63af591889f6dada490dcc3f016032baaaff82bca6a59dc1490ee5d4d4d",
         "ja": "f09ad4bb11dcf2d8db06b2ac9fd6635d2ae429f7b1ffaa08a9b0948351e06590",
@@ -7734,6 +8119,11 @@
         "en": "02d74ddb71b632bfbb4d3dfe217204b59e973ec1f75bcecaa10275bfc6149dde",
         "ja": "2d01b0e6ce98ba0e4a744e19835157984bddd374de7a1b008f4ce353f767f1f2",
         "status": "ok"
+      },
+      "git-commit-target-changed": {
+        "en": "1884c11d1463cabc2a99cd9dda67daa22f96f42c335d20c57bbf11659bbc5aab",
+        "ja": "1884c11d1463cabc2a99cd9dda67daa22f96f42c335d20c57bbf11659bbc5aab",
+        "status": "untranslated"
       },
       "git-commit-todo-confirm": {
         "en": "b6459545370328a7ca67afae168d31042c13c8af41b73da1ebf88ba63261cc37",
@@ -8107,9 +8497,9 @@
         "status": "ok"
       },
       "git-disk-conflict-choose-first": {
-        "en": "3dbde5926bb967db1c11269c4addded162c8cb869b0a42e61dceada478a5cb12",
+        "en": "a7eaa11d3380569dc69f598db6415fa88a29d85670a8aff29700157d9b3b50f8",
         "ja": "e1bff2d6eb2b0c01e1ed60126dadb8809e1bf6e6b36831ebe888f02aa0fbe9dd",
-        "status": "ok"
+        "status": "outdated"
       },
       "git-disk-conflict-compare": {
         "en": "327623b7bc97f9c2ac74503db5a294a9990d0ef1357e32cb9bd4855ce8cc8f09",
@@ -8137,9 +8527,9 @@
         "status": "ok"
       },
       "git-disk-conflict-modified": {
-        "en": "785cde95e4a3536bb8e5ebc4212215d7e696db0d2b320f8aecd119755e20bade",
+        "en": "b78d243cd05ca38fca4f3230f459e8f5af97c32386de277c287b76673ff18e3f",
         "ja": "38ff2e324b6d3108b6a6c3dbc4a26b2df9fd43c6fe026086350fab32f38cfd9b",
-        "status": "ok"
+        "status": "outdated"
       },
       "git-disk-conflict-modified-detail": {
         "en": "6904a0b746b49b1ff241743d12fcb3ba2ec93295944612958c33abbf9ccc8f51",
@@ -8574,6 +8964,11 @@
         "ja": "29fed20752f0560563f0343a2a62aaf88843ad91d34c7b52432718bd2e20c3b8",
         "status": "ok"
       },
+      "git-log-commit-info": {
+        "en": "5e2d8bd4f6dbffab4a7c69139b4f959851922f5162e66a5bfa644594df469b10",
+        "ja": "5e2d8bd4f6dbffab4a7c69139b4f959851922f5162e66a5bfa644594df469b10",
+        "status": "untranslated"
+      },
       "git-log-copied-message": {
         "en": "0d13f95cc857f1b52d5fddd9a7415ba15a10f5289cb0286a61487b0dac7855dd",
         "ja": "c31238daf3078610f9bf89879a845ab5fbdd974ff8cd56fd8d86c4bd9090b807",
@@ -8824,24 +9219,14 @@
         "ja": "bf55e18d06183f1550806b207d5c951b41c6a373a754caf2731860eb3228a118",
         "status": "ok"
       },
+      "git-log-hide-commit-info": {
+        "en": "d4b44952fd81e1a06391b0d1afe31ac78316eb61ec0f42284d1260020c4e931a",
+        "ja": "d4b44952fd81e1a06391b0d1afe31ac78316eb61ec0f42284d1260020c4e931a",
+        "status": "untranslated"
+      },
       "git-log-hide-details": {
         "en": "77b41aad5c4a9a143f39b80c084362ac171844820f1cd9b264fbc4a216f67a88",
         "ja": "d0e3ee50bf751a0659a7741a466c1dbcb48373f0081056ec7fbc3e605e71d9af",
-        "status": "ok"
-      },
-      "git-log-hint-click": {
-        "en": "49d2bfe54f894687b1e1dc6523ecca2895390f9ba4dc4517c7e14c34dbf4ea7b",
-        "ja": "67bea734d830eada1259adf4ffa4b235222c6374b4e50e507d6d8532502a3b42",
-        "status": "ok"
-      },
-      "git-log-hint-cmd-click": {
-        "en": "f108eb7fa2e28161f038697ac9032d3279fb4b17eb649b69771cd32d52810b69",
-        "ja": "bbfc17b2f32461e5c8f8fc8883ce246a4a77081679b2a466ee7177e27acc3104",
-        "status": "ok"
-      },
-      "git-log-hint-double-click": {
-        "en": "be53da1761e7fc74eadeebb627c857f4c601a611971c31933202d7760f2d52af",
-        "ja": "a30edb60c1d389350a2d932198edb2b96856c5d236133809a4f7d3faca764e81",
         "status": "ok"
       },
       "git-log-hint-exit-compare": {
@@ -8852,41 +9237,6 @@
       "git-log-hint-exit-multi": {
         "en": "507e1e851b39457550c3e26a5c320e840f4eabaecd4299358adfe2b8ddce0ff7",
         "ja": "188732456aa44f0a1e54fa8ff67307ce23bf4bb3e15488e8e768179a66a954e1",
-        "status": "ok"
-      },
-      "git-log-hint-file-list": {
-        "en": "fc9d55ef030c835e4c8aca7c6bf1c58abc7efdfc16205edb74a69c99be91c4e4",
-        "ja": "bb67bea1f9b9f5bc89a5e72cd50b0236eca8ebb675698bc624403a0d6699de82",
-        "status": "ok"
-      },
-      "git-log-hint-go-back": {
-        "en": "67b072b10ae3ee79bb995fe2052f03c4040680e0cdb6e432dde1fb9de3c339dc",
-        "ja": "f7b68ea1fbb89cd11da182330f68d0e9acf3769f8f0b983fbb91e8dad9f30146",
-        "status": "ok"
-      },
-      "git-log-hint-multi-select": {
-        "en": "6aad91e40793dbda158ccfbb43bd24be1bd81e619639469e70a98c946484f2ae",
-        "ja": "35844c56fe04077c167619c784d74670d20d15fb02cee5255b25881bea941575",
-        "status": "ok"
-      },
-      "git-log-hint-open-diff": {
-        "en": "a2797cc711f3e21be752a6c551da91b89bfea4e30dd00ebfecdfaf54ae285622",
-        "ja": "d3e2192ae7f1cecb5c1649cdb68f26f80c21aff28e8d15b945549a7fec0f0893",
-        "status": "ok"
-      },
-      "git-log-hint-return": {
-        "en": "fe4388350e77867b80f43fabb295a0a3c8363cb626c4a95d24560097483cf0df",
-        "ja": "2db4582082df5c250884563eabd70d3cef0bca624b647fd5464468fce912804f",
-        "status": "ok"
-      },
-      "git-log-hint-select-file": {
-        "en": "0af2843d6cd8457271a9cb1bb6547246d9cd74784860c7a6fa344afd57699367",
-        "ja": "e0a287054797f5423f07041bd86888573627aa5d677a7eef5f26a926a28ad8b3",
-        "status": "ok"
-      },
-      "git-log-hint-view-commit": {
-        "en": "5565f1bb576a75fea2b884973ca4829a3abb6fc6ff6ef967b1f2f63d84c66556",
-        "ja": "f613719cf14b546382fd38d4c9e44a91f9438f3ff772cda3c161a04320c6f427",
         "status": "ok"
       },
       "git-log-loading": {
@@ -9058,6 +9408,11 @@
         "en": "4b598a9a79c511b6ad6157f5b307f863a3bb3463b4efb5a0caadd3082820525e",
         "ja": "aa9ee6bbbfa540e4a9dfdda3a8a9c6c4ebe2d732dc57601bbe0f3ff8ea43310e",
         "status": "ok"
+      },
+      "git-log-show-commit-info": {
+        "en": "96dc96f3483659f84516b0e64e1a2f0fab7a3c5a6f6b6ad0b40a95cf11ee0e98",
+        "ja": "96dc96f3483659f84516b0e64e1a2f0fab7a3c5a6f6b6ad0b40a95cf11ee0e98",
+        "status": "untranslated"
       },
       "git-log-show-details": {
         "en": "d32978f4298aab5c602e886ad3787d72278c9f793c9aab1969c5baeeafb2f9f9",
@@ -9930,6 +10285,11 @@
         "ja": "1bc966bf9f9d56900e72e4e8b4c1f3b08524cf9ebb3328e4042d5f1c6c5af7d7",
         "status": "ok"
       },
+      "git-push-form-review": {
+        "en": "f1ff49d845469bb28029003d0c1daa5ab3728bee689d921a751bdf72f3b8e12d",
+        "ja": "f1ff49d845469bb28029003d0c1daa5ab3728bee689d921a751bdf72f3b8e12d",
+        "status": "untranslated"
+      },
       "git-push-form-tags": {
         "en": "8b9b2341c85fac5514bbbc2788b8868d3acebd56aefe3dec15ceb33ba88452e2",
         "ja": "14ea19b125b63218c8a89e46e4a88702e57f99852349a010b425f57a24e4c5d3",
@@ -9964,6 +10324,31 @@
         "en": "ff253eee0206ddbb74f2b39bea8be6492af86f837ce2aa22a84e33f4be916ff4",
         "ja": "0f1751574bfdeae27e3b93b3d71700e3c148150941a7a778a9d7fc1e497a4adb",
         "status": "ok"
+      },
+      "git-push-rejected": {
+        "en": "b1815ad11662831aec2abed754564b2577003660f8a39c05a9dbf1cf7e8f73d6",
+        "ja": "b1815ad11662831aec2abed754564b2577003660f8a39c05a9dbf1cf7e8f73d6",
+        "status": "untranslated"
+      },
+      "git-push-rejected-detail": {
+        "en": "d74cf9a500cfc0e6e664e2488700f0f27a18ac4f33cb9352fc0ca917f37ee495",
+        "ja": "d74cf9a500cfc0e6e664e2488700f0f27a18ac4f33cb9352fc0ca917f37ee495",
+        "status": "untranslated"
+      },
+      "git-push-rejected-merge": {
+        "en": "e989d8fc2eedc3a78d14deffbce3bf7dcd07755f1cccf9de3fcb68595a650b4b",
+        "ja": "e989d8fc2eedc3a78d14deffbce3bf7dcd07755f1cccf9de3fcb68595a650b4b",
+        "status": "untranslated"
+      },
+      "git-push-rejected-rebase": {
+        "en": "ddd8970f1217e9cec2d6dbd930bc1a19514c7bc5e72b7b915d4c86d09be58e89",
+        "ja": "ddd8970f1217e9cec2d6dbd930bc1a19514c7bc5e72b7b915d4c86d09be58e89",
+        "status": "untranslated"
+      },
+      "git-push-remote-changed": {
+        "en": "aa97ff53a90cd9f626583181a7f5d653e86570ca514925dedaa6a082fb478773",
+        "ja": "aa97ff53a90cd9f626583181a7f5d653e86570ca514925dedaa6a082fb478773",
+        "status": "untranslated"
       },
       "git-question-account": {
         "en": "86e15518a1bfe02ced8e7bfa146bbc10672b198d4d2e7453360649cffd2c1db6",
@@ -10004,6 +10389,11 @@
         "en": "796686f2dc53093fb9312471d294b324cba7ab316c5f52c31826d864787c96a1",
         "ja": "328f53a2558375fb34e5c405d1a99eeb6d1312bb69b0d15a9554befe414edd53",
         "status": "ok"
+      },
+      "git-question-invalid-account": {
+        "en": "4f499d1ff5824c3bead6095894c8e5a9cf7e48870401b24c20c250800c16a36e",
+        "ja": "4f499d1ff5824c3bead6095894c8e5a9cf7e48870401b24c20c250800c16a36e",
+        "status": "untranslated"
       },
       "git-question-key": {
         "en": "6bbbbda34b190e4ef98f5b90254cec7c7898b3e711f9e5a9499f2a08eb5b958f",
@@ -10307,6 +10697,11 @@
         "en": "7d1f9ca1bc605178728b71333b127b4056e973925babeaf3deca3367bbbe5727",
         "ja": "45692bfae27d83a6b0f17117aff0e9ba828057ad86bfa5f9c098f5b0cb0e8e1d",
         "status": "ok"
+      },
+      "git-restore-directory": {
+        "en": "de6f7a9d482b500cd91c99a5d2e84388b82011f8b277997de0a771b7027cbdb1",
+        "ja": "de6f7a9d482b500cd91c99a5d2e84388b82011f8b277997de0a771b7027cbdb1",
+        "status": "untranslated"
       },
       "git-restore-occupied": {
         "en": "c841ee8bf31937f4fca1ac12db7d3209d8c8d3499aa6e9a5d5b1f6ef64277601",
@@ -10858,10 +11253,25 @@
         "ja": "68d3c8ee0e7e1ea165b996c1c5ccfeac0200b6bb9231359c8ecb6439970a863d",
         "status": "ok"
       },
+      "git-web-link-copied-modified": {
+        "en": "9b517f15af526f65ddced606956c41fc0b22dcfaf529c3f12986f2b6b70f9170",
+        "ja": "9b517f15af526f65ddced606956c41fc0b22dcfaf529c3f12986f2b6b70f9170",
+        "status": "untranslated"
+      },
       "git-web-link-failed": {
         "en": "c91cc30289f65526839bcb50fe59be2953b4bb9b8148209a106667d077a7fee6",
         "ja": "c70da450b314464f441062558683e7ae026e50aa9e1601d6c6e5d3cedad271e2",
         "status": "ok"
+      },
+      "git-web-link-no-remote": {
+        "en": "5efc6692f914b325a5728d2b5b8c329da07c6f489a9916c83379e00e3af9710a",
+        "ja": "5efc6692f914b325a5728d2b5b8c329da07c6f489a9916c83379e00e3af9710a",
+        "status": "untranslated"
+      },
+      "git-web-link-untracked": {
+        "en": "78b048854d165407f273e5ca34d123fea62007a8b6f75fafee58f1c4774a3aa4",
+        "ja": "78b048854d165407f273e5ca34d123fea62007a8b6f75fafee58f1c4774a3aa4",
+        "status": "untranslated"
       },
       "git-worktree-branch-delete-failed": {
         "en": "8a006fde8c2ea3e14bfd07952ca4727b5b4b58adf80bb26026e9f47ccf39f6eb",
@@ -11582,6 +11992,11 @@
         "ja": "997affee3bc7e34dd6a04d1609cf924e62ed703834384c6cc83b4a4939524e04",
         "status": "ok"
       },
+      "menu-commit-group-repositories": {
+        "en": "aa14658df2ae7b804fe361c15a64d643d38e5d728eb4117d476b91c6e36662b4",
+        "ja": "aa14658df2ae7b804fe361c15a64d643d38e5d728eb4117d476b91c6e36662b4",
+        "status": "untranslated"
+      },
       "menu-commit-list": {
         "en": "7343793053380ad65655b2e764dd47c8db1ffefdedf85eea3dfa291fe6e5363d",
         "ja": "a20444285c3ac210215015b7a2510253b102f7531e220117c52300c4187edfe9",
@@ -11591,6 +12006,11 @@
         "en": "34ca21878aad92f8831089c6c47bc6dbd1b5f6795af48bbe894d0e4d4ff0d83c",
         "ja": "ce8a9023411a2134b81635e9dda9c09b9c7300d5e1d68a2e3283d2a459de177a",
         "status": "ok"
+      },
+      "menu-commit-other-staged": {
+        "en": "60188970d8deb430e3c0dfe6c0435dfae3d572f2065fd1abbd131cb27ce6517e",
+        "ja": "60188970d8deb430e3c0dfe6c0435dfae3d572f2065fd1abbd131cb27ce6517e",
+        "status": "untranslated"
       },
       "menu-commit-recent-messages": {
         "en": "275c1ad4f47a2b193282125d02f44a44ca252f55ca1e3118600d689649e19bde",
@@ -11869,10 +12289,20 @@
         "ja": "282b3f857b80b6cf9ae7ad512047e21287dce0abbd0df77cefaa1c93fec5acb9",
         "status": "ok"
       },
+      "menu-git-commit-dir": {
+        "en": "9309d9bc3706be7abc260a2866bcbd07398129b659fc78c2da7d244ddc8df7c7",
+        "ja": "9309d9bc3706be7abc260a2866bcbd07398129b659fc78c2da7d244ddc8df7c7",
+        "status": "untranslated"
+      },
       "menu-git-commit-file": {
         "en": "37fca0b3fb1658841566ade7419dfc099df47e0080581ab35fbc52b2792e136d",
         "ja": "07672296e74d1b429a6e2c75b408cd3e3141629c920a637d2d8a7f5a071fed38",
         "status": "ok"
+      },
+      "menu-git-commit-selected": {
+        "en": "993fdbd6361d4a25bb46d565b9874154d1fb58a71f146659e014094ff2df6336",
+        "ja": "993fdbd6361d4a25bb46d565b9874154d1fb58a71f146659e014094ff2df6336",
+        "status": "untranslated"
       },
       "menu-git-continue": {
         "en": "6b218a23e5322d87789ae170e7cd33c933dd266dbfa71012322f65d1d81814c4",
@@ -12829,6 +13259,11 @@
         "ja": "d3cc4ce06183f33fec31b9a3e7b0f5e7a5481c545337c15d96c56beef87e07f3",
         "status": "ok"
       },
+      "menu-tree-expand-all": {
+        "en": "f76dace8a99ce65915908480ceeb82ff34d5c26acc43391ded89264f0d66b999",
+        "ja": "f76dace8a99ce65915908480ceeb82ff34d5c26acc43391ded89264f0d66b999",
+        "status": "untranslated"
+      },
       "menu-tree-filter": {
         "en": "0440c6c6e5a485b5e269797e786910489478650220b61d1d346b5013a2a70d2d",
         "ja": "36c90697101f7c9a03577552971f1afc2222e2deff436c3ba43ccd65b1d01cd4",
@@ -13471,6 +13906,11 @@
         "ja": "4700ac65bc94aeed2934e48428a45519610484390c962207b889665bacad9c71",
         "status": "ok"
       },
+      "preview-sqlite-changed": {
+        "en": "73ee10e88b66893c4e42db959e5c64c3ee99162d139bf58cb19d027e256c8bd8",
+        "ja": "73ee10e88b66893c4e42db959e5c64c3ee99162d139bf58cb19d027e256c8bd8",
+        "status": "untranslated"
+      },
       "preview-sqlite-invalid": {
         "en": "685a5d237c74639abc6df0b17a3e2fc22d44e3a0f740889913aade001873dfd3",
         "ja": "43afc5ae280fe8d0eeb42ddadb661e7b8d0680e59ebc909cf14f28d2d250ef44",
@@ -13480,6 +13920,21 @@
         "en": "b099f3293408b9a99f25d70a69fd99901b1c6f149decaf14f3ff7a4f5f70e092",
         "ja": "6cf54ae860d06cbb4ea68a7706ed4bddb88609b87560a1023d9b5a8148dbefb1",
         "status": "ok"
+      },
+      "preview-sqlite-wal-invalid": {
+        "en": "9dff26ba6a5302cb1be9fb9c5a747eb6dfc7e2cbccff003a45dd0df8923dbc52",
+        "ja": "9dff26ba6a5302cb1be9fb9c5a747eb6dfc7e2cbccff003a45dd0df8923dbc52",
+        "status": "untranslated"
+      },
+      "preview-sqlite-wal-too-large": {
+        "en": "47faef17f310c170194506e9dd9bb552ec67d2b200f4618577d9628d37cafaaf",
+        "ja": "47faef17f310c170194506e9dd9bb552ec67d2b200f4618577d9628d37cafaaf",
+        "status": "untranslated"
+      },
+      "preview-sqlite-wal-unreadable": {
+        "en": "7befc913b8e3c9d40ea9f80a88624574087d5e7b84e25d50b3b85ae42fdf28a3",
+        "ja": "7befc913b8e3c9d40ea9f80a88624574087d5e7b84e25d50b3b85ae42fdf28a3",
+        "status": "untranslated"
       },
       "preview-svg-entities-too-large": {
         "en": "11b6f9ed4dad3640634b4420f6e19e863b3a7160481e4d80cfbee907d8d94171",
@@ -13763,6 +14218,11 @@
         "ja": "0c3eb885ecde11d733dde9bf8ce6a3bb5ea3e490670c3df3a4c19d6cb4fd70d0",
         "status": "ok"
       },
+      "official-plugin-permission-revoked": {
+        "en": "c002e33e49aeccd54416a0e4f8fcf5c8439392e84dc446adbf528c89de25e6a2",
+        "ja": "c002e33e49aeccd54416a0e4f8fcf5c8439392e84dc446adbf528c89de25e6a2",
+        "status": "untranslated"
+      },
       "plugin-button-stop": {
         "en": "d59277f58bfe47a1d0ccc2bf52b48ac54a6e140ba91a7e3996db0ef063a2186e",
         "ja": "b1484958e7620a4aa770bf1e0e341d57a8bd458ceee89aae45a4ce8b966246b3",
@@ -13777,6 +14237,11 @@
         "en": "91c9a4622d4aae173882437bbb8bb1492ea0385f26d3a9101e5638009ac39b26",
         "ja": "fbc32afb899df14d594af6d92ef620c451e380bf28cca0537589008d4d9493bd",
         "status": "ok"
+      },
+      "plugin-canvas-paste-large": {
+        "en": "4a57316c3fc68fdebf1308344bbc2161851fedbf253439b8bf78285eb52f1892",
+        "ja": "4a57316c3fc68fdebf1308344bbc2161851fedbf253439b8bf78285eb52f1892",
+        "status": "untranslated"
       },
       "plugin-code-diff-left": {
         "en": "2a84971c6330360892991c8e9c0d22316a29a976293116bebd27ecfdf9fd63f3",
@@ -13827,6 +14292,11 @@
         "en": "1a32cd85e69a15797b91e130b16883a2bd212e449b779f8ccb1b5aad13a50788",
         "ja": "54e096932b480cdb79bf1299bd69ad34b629ff5a8b4a0685b2e2d5e5918083ba",
         "status": "ok"
+      },
+      "plugin-ink-highlight": {
+        "en": "dbef6c240aff8cc621f1a80233e0184d37d2f61c7a74777d19bfd0603ade4d48",
+        "ja": "dbef6c240aff8cc621f1a80233e0184d37d2f61c7a74777d19bfd0603ade4d48",
+        "status": "untranslated"
       },
       "plugin-ink-highlighter": {
         "en": "f7d36db08510f6c683b66771e6cf55003d60ad4dbca381eff28662346349725c",
@@ -13888,10 +14358,20 @@
         "ja": "e0285e7bf03916365106933aec61b75c40dde3f196b1e4c624a55e7d91de402e",
         "status": "ok"
       },
+      "plugin-ink-strikeout": {
+        "en": "6707c63692c039a59a10573d73c3418647f20f3173f927711c510c3e051619de",
+        "ja": "6707c63692c039a59a10573d73c3418647f20f3173f927711c510c3e051619de",
+        "status": "untranslated"
+      },
       "plugin-ink-text": {
         "en": "7aa71cf9e1bc84a75add047fc3686078a9494425aae37ab0f84d2a5d874cca6a",
         "ja": "2365f8a1b64eccc4168a46fa9fa946de9d8ced190743c2b8c78bf8375f6b2ed4",
         "status": "ok"
+      },
+      "plugin-ink-underline": {
+        "en": "f0feab2869d4866bd0a09ea95c1e0449bb5f2594da5d4651415d1f00107af17a",
+        "ja": "f0feab2869d4866bd0a09ea95c1e0449bb5f2594da5d4651415d1f00107af17a",
+        "status": "untranslated"
       },
       "plugin-ink-undo": {
         "en": "5649f514b6f0c92fac6010cbdc233a70eafdd6a8431e6c36987eeff1ff4682a3",
@@ -14100,19 +14580,24 @@
         "status": "ok"
       },
       "plugin-log-code-ghost-too-large": {
-        "en": "32a3ea48bae6c940a8c07757a34062062507453c5a51de751eb4b0116f95aa15",
+        "en": "97c7b22bd51e71208054e55634bac32c9388b2b3364ea517fd932dc70b33693b",
         "ja": "ab97001a6e2ee8a7c5afddbd1d1f01c8b2dc9ee6f3b350d1cae2132f027dcae0",
-        "status": "ok"
+        "status": "outdated"
       },
       "plugin-log-code-ghost-too-many-lines": {
-        "en": "9bec032a1860fc41d7ad93f72db9a3593cfa0adf9d6feb00e76dab4eec1078d4",
+        "en": "e7378165d696809cdd73acd373fd93eef68078210a171bbf2887defba0165914",
         "ja": "f3711d09cb1bb1e935c5705b843d826802b7250156beb08183b485f55ef14e68",
-        "status": "ok"
+        "status": "outdated"
       },
       "plugin-log-code-host-unavailable": {
         "en": "3c39ce55676262789951da8a7532aabbf7edf119a36a6109439e0c7fe56cdd84",
         "ja": "d79ecdc386550918a78998077ae9c2b52e2aef6ecf54b226ca204294f8de07e9",
         "status": "ok"
+      },
+      "plugin-log-code-hover-bad-reply": {
+        "en": "9eccc74b12277a4e50357853756e8dc5d3eb2edc7cbb72f42dd924a0b8fb11c0",
+        "ja": "9eccc74b12277a4e50357853756e8dc5d3eb2edc7cbb72f42dd924a0b8fb11c0",
+        "status": "untranslated"
       },
       "plugin-log-code-image-refused": {
         "en": "d20871e43fbc3d1bb2b57f8d2a650138afd5bc71cf0fe553c7eb44ae6a42a9de",
@@ -14254,6 +14739,11 @@
         "en": "9f71bd0f67432b3b09169a4ae26f0b41a22f7e972050559cbbd8deacf8bca498",
         "ja": "d3382fff37300a6e25d7455d44c808aea9c27bc6156783b866f38b92e9533ee9",
         "status": "ok"
+      },
+      "plugin-log-code-open-input": {
+        "en": "ed9a32f2bf26c547f3474243c017d950b7cfe3381a74a3e8d2b1e4e5e0d8da97",
+        "ja": "ed9a32f2bf26c547f3474243c017d950b7cfe3381a74a3e8d2b1e4e5e0d8da97",
+        "status": "untranslated"
       },
       "plugin-log-code-open-unreachable": {
         "en": "260e89b0c74c7967be3a21237d3fe821b5cb41bdd099ae18837f4ddc5cd48b19",
@@ -14556,9 +15046,9 @@
         "status": "ok"
       },
       "plugin-page-image-too-large": {
-        "en": "02abbe80bc4ccc861a3579c5dec2a1d8e60f3c6d686fe449b939f07e162a49c8",
-        "ja": "5d58d49321e9645973030dda80892c9d7f994aa7d64bfb0bc5c545b2ed64ea6e",
-        "status": "ok"
+        "en": "9ccdc6a7070af505172777b5d0e7d8b845956fd054eae4dfd1ec4f395161a686",
+        "ja": "9ccdc6a7070af505172777b5d0e7d8b845956fd054eae4dfd1ec4f395161a686",
+        "status": "needs-fix"
       },
       "plugin-page-limit": {
         "en": "8ab14cc584f1fcf4faece57084cab150fce5f0b50805951e660981308c55c7b3",
@@ -15105,20 +15595,175 @@
         "ja": "682e19cc94a111926070423bc55e096fef2c60e04b0f82b5c3d4342d271a2570",
         "status": "ok"
       },
+      "settings-config-adapters": {
+        "en": "f3c25b0d47719bc3dc1eb32d162d26bb0661065169fddd86b5d049f17796f710",
+        "ja": "f3c25b0d47719bc3dc1eb32d162d26bb0661065169fddd86b5d049f17796f710",
+        "status": "untranslated"
+      },
+      "settings-config-ai-headers": {
+        "en": "c088a89e725e74931e6fbfb062112aa2283177464fb4552c10e8e33164caa792",
+        "ja": "c088a89e725e74931e6fbfb062112aa2283177464fb4552c10e8e33164caa792",
+        "status": "untranslated"
+      },
       "settings-config-backed-up": {
         "en": "99d01eac115c0b4028ca007ed5ce216785fe3a16eec639d38414ff8c26adcbc1",
         "ja": "2d3ad7e385b6ce6877a12123142849965eb7c1ef5f5d0c467c389e4e20e6322b",
         "status": "ok"
+      },
+      "settings-config-code-actions": {
+        "en": "4d2be1bb3ed46d7a9f4854e381a18055b155cf928908ef5d922d23699807c661",
+        "ja": "4d2be1bb3ed46d7a9f4854e381a18055b155cf928908ef5d922d23699807c661",
+        "status": "untranslated"
       },
       "settings-config-comments-backed-up": {
         "en": "837d62ebf5e16ebfc6674a19e1695c19bc46af04c1dc549694c320cf116595a3",
         "ja": "b10f2952cf5a0643391808aaf42c23bcb284267f6313484ec9180251e4186c30",
         "status": "ok"
       },
+      "settings-config-debug-languages": {
+        "en": "db1dbb5a56d5bbbce28bc1a35c23752cbca14c42ff32146e5768665cad354f2b",
+        "ja": "db1dbb5a56d5bbbce28bc1a35c23752cbca14c42ff32146e5768665cad354f2b",
+        "status": "untranslated"
+      },
+      "settings-config-edit": {
+        "en": "f7cd8535df6ca75e5c227efea6533af7917b6df8beb0fd55a29fece9e735c555",
+        "ja": "f7cd8535df6ca75e5c227efea6533af7917b6df8beb0fd55a29fece9e735c555",
+        "status": "untranslated"
+      },
+      "settings-config-extension-languages": {
+        "en": "e002bf338fc4c6e162ea792d8fbfd3301ffa54bd8e18ecb356f86a6af3975be0",
+        "ja": "e002bf338fc4c6e162ea792d8fbfd3301ffa54bd8e18ecb356f86a6af3975be0",
+        "status": "untranslated"
+      },
+      "settings-config-fix-commands": {
+        "en": "115e2fa9d79c4a422ff58ef48f627a02740c643b8ce984ce487d5c4cb535cbea",
+        "ja": "115e2fa9d79c4a422ff58ef48f627a02740c643b8ce984ce487d5c4cb535cbea",
+        "status": "untranslated"
+      },
+      "settings-config-forges": {
+        "en": "8eee0171f32e770d12ae82d56ee05519fc4c1f1ebc2a863daf9f2fe2d69ac0bf",
+        "ja": "8eee0171f32e770d12ae82d56ee05519fc4c1f1ebc2a863daf9f2fe2d69ac0bf",
+        "status": "untranslated"
+      },
+      "settings-config-format-commands": {
+        "en": "af73bfdf53ee8ad487a994d73ed1e57bd6eaa974c4b630ee494f0cedaac59411",
+        "ja": "af73bfdf53ee8ad487a994d73ed1e57bd6eaa974c4b630ee494f0cedaac59411",
+        "status": "untranslated"
+      },
+      "settings-config-global-group": {
+        "en": "077b21771bd394c7a431d877890ac06616dddc9d53ff3d8b9d1c68ff0b641bab",
+        "ja": "077b21771bd394c7a431d877890ac06616dddc9d53ff3d8b9d1c68ff0b641bab",
+        "status": "untranslated"
+      },
+      "settings-config-ignore-recent-hosts": {
+        "en": "57ddf0d18e5af6abf6b970f4831625ca8b684be6b21e056797abc875e9f89203",
+        "ja": "57ddf0d18e5af6abf6b970f4831625ca8b684be6b21e056797abc875e9f89203",
+        "status": "untranslated"
+      },
+      "settings-config-ignored-repositories": {
+        "en": "429d7bcf7aca13f3d5959885b1d0659b85bef3bd652034a2c6a8c1ccd2cdad3c",
+        "ja": "429d7bcf7aca13f3d5959885b1d0659b85bef3bd652034a2c6a8c1ccd2cdad3c",
+        "status": "untranslated"
+      },
+      "settings-config-key-missing": {
+        "en": "f50955d37cf8bd686f79186a64c32c7b7a2f44f36084cc8ff8d42958706e0ec2",
+        "ja": "f50955d37cf8bd686f79186a64c32c7b7a2f44f36084cc8ff8d42958706e0ec2",
+        "status": "untranslated"
+      },
+      "settings-config-key-unset": {
+        "en": "8fe62e38a4bc17bcb42cfe4e2f56085264348f81e5e3c9355a1bb4b3309fdf27",
+        "ja": "8fe62e38a4bc17bcb42cfe4e2f56085264348f81e5e3c9355a1bb4b3309fdf27",
+        "status": "untranslated"
+      },
+      "settings-config-local-folders": {
+        "en": "243f646f5b7e46fe1f608653535c837ae35ce2b3787af4fb283343b374149b6c",
+        "ja": "243f646f5b7e46fe1f608653535c837ae35ce2b3787af4fb283343b374149b6c",
+        "status": "untranslated"
+      },
+      "settings-config-lsp-commands": {
+        "en": "9dffe5e66f590d31e9326247b6ef92b3cf411fd717070c5bb64e243aeff3bf06",
+        "ja": "9dffe5e66f590d31e9326247b6ef92b3cf411fd717070c5bb64e243aeff3bf06",
+        "status": "untranslated"
+      },
+      "settings-config-lsp-select": {
+        "en": "8cc9570364bff4c50867ddf5da55e7839df416535563a6a353c663cef1e52e12",
+        "ja": "8cc9570364bff4c50867ddf5da55e7839df416535563a6a353c663cef1e52e12",
+        "status": "untranslated"
+      },
+      "settings-config-lsp-servers": {
+        "en": "1cf744771bb18689e4365add375f1a56817af1ed13007f3f755fe8a591c5f793",
+        "ja": "1cf744771bb18689e4365add375f1a56817af1ed13007f3f755fe8a591c5f793",
+        "status": "untranslated"
+      },
+      "settings-config-plugin-active": {
+        "en": "82657ef9dae5ed24e9f8fc907e8089b0351d58b9defce54631aa1a929d05112b",
+        "ja": "82657ef9dae5ed24e9f8fc907e8089b0351d58b9defce54631aa1a929d05112b",
+        "status": "untranslated"
+      },
+      "settings-config-plugin-dev": {
+        "en": "43a701a101616fce5c596c2d4d77d131e539f339988b39eee775dce74eb1fef7",
+        "ja": "43a701a101616fce5c596c2d4d77d131e539f339988b39eee775dce74eb1fef7",
+        "status": "untranslated"
+      },
+      "settings-config-plugin-settings": {
+        "en": "44453b74beddb632adbb828eff865609b3643cd2b5f99546358a143d015743fa",
+        "ja": "44453b74beddb632adbb828eff865609b3643cd2b5f99546358a143d015743fa",
+        "status": "untranslated"
+      },
       "settings-config-problems": {
         "en": "5ddc2b8c951dede08825a81cc1ffeb6ab14c18384066ad8cf18dd4150741e1bd",
         "ja": "cf2c12f4af6fb080f94c3483a3d837566d51ff4670decc84e22fb00f98a6a96b",
         "status": "ok"
+      },
+      "settings-config-project-group": {
+        "en": "d78dc2fa864a7ad7633e2664856f6a7665523a483a551c3062206b20ecbcf8f6",
+        "ja": "d78dc2fa864a7ad7633e2664856f6a7665523a483a551c3062206b20ecbcf8f6",
+        "status": "untranslated"
+      },
+      "settings-config-remote-env": {
+        "en": "d54f76dc8c9ee4850a966cefd443c13d75aeacc189ff1381dca5127c2e293a30",
+        "ja": "d54f76dc8c9ee4850a966cefd443c13d75aeacc189ff1381dca5127c2e293a30",
+        "status": "untranslated"
+      },
+      "settings-config-remote-hosts": {
+        "en": "325d039bed644062cebc8c5720f2a0d9a663b8c5d5dd3424f1bd0c89f7a023ce",
+        "ja": "325d039bed644062cebc8c5720f2a0d9a663b8c5d5dd3424f1bd0c89f7a023ce",
+        "status": "untranslated"
+      },
+      "settings-config-shells": {
+        "en": "e34b58885de776c9e50ed541aea4eda1875d36ea9f9cbc57e3a93f273be018ec",
+        "ja": "e34b58885de776c9e50ed541aea4eda1875d36ea9f9cbc57e3a93f273be018ec",
+        "status": "untranslated"
+      },
+      "settings-config-shortcuts": {
+        "en": "84d57797d6385a89849286a01c3a4c89277919094b31bdc754eebef719dc48c2",
+        "ja": "84d57797d6385a89849286a01c3a4c89277919094b31bdc754eebef719dc48c2",
+        "status": "untranslated"
+      },
+      "settings-config-unavailable": {
+        "en": "a2336c9a55202d5951df709c3baa43117c3748147bb52a5e3fea042d55bccb1b",
+        "ja": "a2336c9a55202d5951df709c3baa43117c3748147bb52a5e3fea042d55bccb1b",
+        "status": "untranslated"
+      },
+      "settings-config-vim-handle-keys": {
+        "en": "aace70482797e6f3fc03b72eb2240c6185a66e8164124db8320b19f644b45afe",
+        "ja": "aace70482797e6f3fc03b72eb2240c6185a66e8164124db8320b19f644b45afe",
+        "status": "untranslated"
+      },
+      "settings-config-vim-keys": {
+        "en": "6d4123acfc24e3048588b3aadd0564f0a040cc9a7caedb33bd116e88a0d8713f",
+        "ja": "6d4123acfc24e3048588b3aadd0564f0a040cc9a7caedb33bd116e88a0d8713f",
+        "status": "untranslated"
+      },
+      "settings-config-window-color": {
+        "en": "f2b297eca74b293fb96fdcd61bff77aa9c355c7f3852426d1109d1bb7442e1ba",
+        "ja": "f2b297eca74b293fb96fdcd61bff77aa9c355c7f3852426d1109d1bb7442e1ba",
+        "status": "untranslated"
+      },
+      "settings-config-worktree-copy": {
+        "en": "612e765a90ed88f753ea9a60fb0466ad6f9b3c261a4dd0238b87c91076dbc68c",
+        "ja": "612e765a90ed88f753ea9a60fb0466ad6f9b3c261a4dd0238b87c91076dbc68c",
+        "status": "untranslated"
       },
       "settings-config-write-failed": {
         "en": "bb9667b08dcf243b078f54f6af082741be9ed8e064bb72ffc6d698f3774ddc72",
@@ -15134,6 +15779,16 @@
         "en": "26f7e51a71b5e57e51223186d0e3596dca2d37f69014c640f754d8329f5a0ed8",
         "ja": "fb5761416027c2ddec3c2d50b8595215fbf51cb0b68d552d33da781497ba5f33",
         "status": "ok"
+      },
+      "settings-confirm-delete": {
+        "en": "092aaefd11e79f9f9a917537ead6a6aa5ea54065c21831f56972f4173d4f4440",
+        "ja": "092aaefd11e79f9f9a917537ead6a6aa5ea54065c21831f56972f4173d4f4440",
+        "status": "untranslated"
+      },
+      "settings-confirm-delete-desc": {
+        "en": "8085f3b1958a53b8c960e42d3f9996c85b2721e9cc9da990563eeb36a743bb30",
+        "ja": "8085f3b1958a53b8c960e42d3f9996c85b2721e9cc9da990563eeb36a743bb30",
+        "status": "untranslated"
       },
       "settings-confirm-drag-and-drop": {
         "en": "15aa1c01b538449160bd0a552cfd4ef472e0476aa9ad142f93f1ba7947b74d16",
@@ -15204,6 +15859,56 @@
         "en": "1444ba028b180d075e8632155c3faa7f8e63e4bc6debedb55c64fa1d9c327af5",
         "ja": "705478703514266d0bb60f4343195b5f25b24f0817e31ce119f0bc5148225609",
         "status": "ok"
+      },
+      "settings-debug-adapter-exists": {
+        "en": "6c693d565a5349bc0cb46fdff71844125ba9db9b054d7f38ddf3d72c059fd38d",
+        "ja": "6c693d565a5349bc0cb46fdff71844125ba9db9b054d7f38ddf3d72c059fd38d",
+        "status": "untranslated"
+      },
+      "settings-debug-adapter-invalid": {
+        "en": "d9b42e23c4a7a37c066dc9dde054e05dde3050b17e104f5ae7297af6231290d4",
+        "ja": "d9b42e23c4a7a37c066dc9dde054e05dde3050b17e104f5ae7297af6231290d4",
+        "status": "untranslated"
+      },
+      "settings-debug-adapter-placeholder": {
+        "en": "e4a9e2ae35a7664fb4a087f40790e577077c157a2468962480d41e4724111041",
+        "ja": "e4a9e2ae35a7664fb4a087f40790e577077c157a2468962480d41e4724111041",
+        "status": "untranslated"
+      },
+      "settings-debug-adapter-unavailable": {
+        "en": "e8387840f4ac132b668e0de565884246e325362015964b18f1a4c2ae66920168",
+        "ja": "e8387840f4ac132b668e0de565884246e325362015964b18f1a4c2ae66920168",
+        "status": "untranslated"
+      },
+      "settings-debug-add-adapter": {
+        "en": "a17c08d6715c8fb7b7f7d75703aa7d44e1cd62fd719c449e7fdd50e6b7dee9da",
+        "ja": "a17c08d6715c8fb7b7f7d75703aa7d44e1cd62fd719c449e7fdd50e6b7dee9da",
+        "status": "untranslated"
+      },
+      "settings-debug-default": {
+        "en": "6a2b39025d66c207173eaacbbc36ef496b7ae7a835916f422a032cb5abac96d3",
+        "ja": "6a2b39025d66c207173eaacbbc36ef496b7ae7a835916f422a032cb5abac96d3",
+        "status": "untranslated"
+      },
+      "settings-debug-default-name": {
+        "en": "c6cf6da8195c7b35a6dd4f8a860d22127c87df8f6b99bf372ebe0ff9b60dbb4c",
+        "ja": "c6cf6da8195c7b35a6dd4f8a860d22127c87df8f6b99bf372ebe0ff9b60dbb4c",
+        "status": "untranslated"
+      },
+      "settings-debug-enabled": {
+        "en": "12f6edb422e766d4d1d6f57ea0779d5dcbe21a230d842e03ebcdfb959d3a0cd2",
+        "ja": "12f6edb422e766d4d1d6f57ea0779d5dcbe21a230d842e03ebcdfb959d3a0cd2",
+        "status": "untranslated"
+      },
+      "settings-debug-enabled-desc": {
+        "en": "aa764b9a493f8793f713af6088ff1c5fab09a28c06d3313796ac862378a72623",
+        "ja": "aa764b9a493f8793f713af6088ff1c5fab09a28c06d3313796ac862378a72623",
+        "status": "untranslated"
+      },
+      "settings-debug-missing-command": {
+        "en": "b4fe52f80b7454abe5223ba556cd0aa3ccf6c8f8fd4d4c120b0fa01642b62f72",
+        "ja": "b4fe52f80b7454abe5223ba556cd0aa3ccf6c8f8fd4d4c120b0fa01642b62f72",
+        "status": "untranslated"
       },
       "settings-default-apps": {
         "en": "ee2c7411109302c52c707bb06dcb92461265f50363d8dc9a0c2cccb0340546be",
@@ -15315,6 +16020,16 @@
         "ja": "a431659acc858b2a1cfba39f7d6430d64d2135249d2848269a2238a39b7a1646",
         "status": "ok"
       },
+      "settings-editor-font-features": {
+        "en": "5be9580afc299d31bdb2198ebc46076d7fda4991437c5213b484c1d4845d46aa",
+        "ja": "5be9580afc299d31bdb2198ebc46076d7fda4991437c5213b484c1d4845d46aa",
+        "status": "untranslated"
+      },
+      "settings-editor-font-features-desc": {
+        "en": "7cfd797b96dddce3b1991829c8c57e640678bf5b620c0c487525f726c0c05261",
+        "ja": "7cfd797b96dddce3b1991829c8c57e640678bf5b620c0c487525f726c0c05261",
+        "status": "untranslated"
+      },
       "settings-editor-font-weight": {
         "en": "30c3d8ff75c80ea99ccf8a6056418e915eddd146f320d1b2cd47c98fbb09a183",
         "ja": "a13104e1ac4221c082cb2fb0aba1a60e6d67e66c510c24ae2cf1a43e817995af",
@@ -15420,6 +16135,21 @@
         "ja": "f0081f18445b7d579007cbcd2b6c9d6ade17b85083cabe24e0d57b198ea2a784",
         "status": "ok"
       },
+      "settings-external-terminal": {
+        "en": "d435ec89ad96c4764eba8a1c23518d813e719089ade8789f6d8e78f914b7d801",
+        "ja": "d435ec89ad96c4764eba8a1c23518d813e719089ade8789f6d8e78f914b7d801",
+        "status": "untranslated"
+      },
+      "settings-external-terminal-default": {
+        "en": "fb7d70b17b027f2da0a864ea014a9b237735bef3543c9909d036a3c0d4d35c02",
+        "ja": "fb7d70b17b027f2da0a864ea014a9b237735bef3543c9909d036a3c0d4d35c02",
+        "status": "untranslated"
+      },
+      "settings-external-terminal-desc": {
+        "en": "7899cab055b42d2d1168f2db4d3c3faad0e13b3123b0e2284e9763954eeb1fc1",
+        "ja": "7899cab055b42d2d1168f2db4d3c3faad0e13b3123b0e2284e9763954eeb1fc1",
+        "status": "untranslated"
+      },
       "settings-file-associations": {
         "en": "0e53b21685a3add6190b1f9e95751eed4c57b097cb48734abf46fc1bdfc04221",
         "ja": "f793ade9f0d66b22e9db75f9839194066bbb651be9ead41f7bce7b62b7abc6c3",
@@ -15435,6 +16165,16 @@
         "ja": "0c05b23475c4cc2fd7fa7cf7433ae5ae7cac5b2687cac159b1643d3a1ee71b9f",
         "status": "ok"
       },
+      "settings-files-encoding": {
+        "en": "654bb138821347d37ea61c9a7910639a080d269d2e19c02c2988f1ee89d431a2",
+        "ja": "654bb138821347d37ea61c9a7910639a080d269d2e19c02c2988f1ee89d431a2",
+        "status": "untranslated"
+      },
+      "settings-files-encoding-desc": {
+        "en": "8003964cfaa3a1da13ed672d9aa505f4889f65294be5a2a2282a4cdb8a62df77",
+        "ja": "8003964cfaa3a1da13ed672d9aa505f4889f65294be5a2a2282a4cdb8a62df77",
+        "status": "untranslated"
+      },
       "settings-files-exclude": {
         "en": "dc398fe4b0b47278feb97717b4649b7a0eb87212c4039e196fdca1e1b6c3fb01",
         "ja": "0cc992a85da283a9551b9c27d0c22e8110ee51c28e5fe99edcb3ba4c53219c95",
@@ -15449,6 +16189,26 @@
         "en": "c061cc29fd62ebf4a2f56cca8a0dec393dc42a53327023afbc4e0d7410e90bd6",
         "ja": "3c9ae13dd1e1a5abebe4482fc24ae24d063321790a181b77a45579ad455b28bc",
         "status": "ok"
+      },
+      "settings-files-fallback-encodings": {
+        "en": "90a544329626c9166d165091a042019b8d4e95ef86d2d37f91b7c95fa7bfca19",
+        "ja": "90a544329626c9166d165091a042019b8d4e95ef86d2d37f91b7c95fa7bfca19",
+        "status": "untranslated"
+      },
+      "settings-files-fallback-encodings-desc": {
+        "en": "a017a65267f214e10b6ac5977b3b76526358bd5c16e84531ef7ef5069cc166f3",
+        "ja": "a017a65267f214e10b6ac5977b3b76526358bd5c16e84531ef7ef5069cc166f3",
+        "status": "untranslated"
+      },
+      "settings-files-fallback-encodings-invalid": {
+        "en": "5dbf75efa2255b9ed15ed1eb4977c37cb1f04a45a44f4fd0b5decafb9afe0ec7",
+        "ja": "5dbf75efa2255b9ed15ed1eb4977c37cb1f04a45a44f4fd0b5decafb9afe0ec7",
+        "status": "untranslated"
+      },
+      "settings-files-fallback-encodings-none": {
+        "en": "bcddc9bbf4a913f4ee616e837b17af6b57e51c3160a61597e9c04ceedcbddb58",
+        "ja": "bcddc9bbf4a913f4ee616e837b17af6b57e51c3160a61597e9c04ceedcbddb58",
+        "status": "untranslated"
       },
       "settings-find-in-files": {
         "en": "39d1eda8ed92593d536e4300cd625c001e91229b899f5602657e017493611801",
@@ -15489,6 +16249,11 @@
         "en": "91f593c8d0cd6001e53cb527b4c2d82d6dff209573fd9409a8144d0fc57890aa",
         "ja": "49bb9a97050857e851ef49a2ebe8ecaf222f49a4c03100b918c4f8e06402db59",
         "status": "ok"
+      },
+      "settings-font-features-invalid": {
+        "en": "fbb2e1f4525785dcf4464b1562cefbc599de394a6b6d6c03eb92f6b7ea167d77",
+        "ja": "fbb2e1f4525785dcf4464b1562cefbc599de394a6b6d6c03eb92f6b7ea167d77",
+        "status": "untranslated"
       },
       "settings-font-file-not-found": {
         "en": "7f3ed5d03681a8db34ed12e40313280048a335b83c8941e9f4fc594e50403930",
@@ -15591,9 +16356,9 @@
         "status": "ok"
       },
       "settings-git-confirm-commit-all-desc": {
-        "en": "239c96017cadad7531ab9066726cbfc7744e3852659af98298b205f2637d1a6a",
+        "en": "5ccef5aed0ed055f8d171b29c6282bab24e9f4064a53bfd18448ec136c34f501",
         "ja": "e89c8dc439c0dcc8ee42366f9fff115c14e9e5ad9c5abfa3c102bd7f67e55e22",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-git-confirm-push": {
         "en": "f7fe21de7a7b30d2c4b6dd4aefb205dee03d2f7549f9a4b09040b952acbb8d2d",
@@ -15796,19 +16561,34 @@
         "status": "ok"
       },
       "settings-git-trust-clear": {
-        "en": "90c2e215fe670de7c9fbeb26f0df9f46ac81e722f1c2ce14798c610b19c775e8",
+        "en": "4fb8ebfbdf2b2b3f167e530a05c81f1a37da86f623adeb88ab6d39d830d7df49",
         "ja": "2fb98eed4bee43a12933abf295d367413fe1bf7afc375a6d554e881977be0d41",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-git-trust-clear-button": {
-        "en": "c5911ecfc3fefd81ffd1fe2bb72a0ad02d0b15a006e5aeff5d8daed693d18230",
+        "en": "950778a32a84916c1a16f3c70e44b4639a96ee44a91a7255136445479e5f0010",
         "ja": "04a157c84573beaf8654e8ae885566b86cea90d747dfac897c8d8b390de1308c",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-git-trust-revoke": {
         "en": "ebafc8b3f2cbc7d9799ee2e93ab4ae9641e1896f1a84edae263bc8e2a5772fe8",
         "ja": "83952da311da021298c61fac16b058816be75226bc744d45a4f004e510a39a4b",
         "status": "ok"
+      },
+      "settings-git-worktree-default": {
+        "en": "ecbd1e1d471ceaeb77e0b349755f82655ed07b82a74740f743ae19fa6a482b75",
+        "ja": "ecbd1e1d471ceaeb77e0b349755f82655ed07b82a74740f743ae19fa6a482b75",
+        "status": "untranslated"
+      },
+      "settings-git-worktree-root": {
+        "en": "92f2a852e47a1ff47a051411d778023a2401118d67a340053bc9390c2c2784e3",
+        "ja": "92f2a852e47a1ff47a051411d778023a2401118d67a340053bc9390c2c2784e3",
+        "status": "untranslated"
+      },
+      "settings-git-worktree-root-desc": {
+        "en": "c574d69caad99d302566e7a8bd4b2a3a3ec51fc8905069ac7d6e1eb0a46eea99",
+        "ja": "c574d69caad99d302566e7a8bd4b2a3a3ec51fc8905069ac7d6e1eb0a46eea99",
+        "status": "untranslated"
       },
       "settings-group-ai-api": {
         "en": "6134f17150b3c11ec35e6de04b9631adaec2099972c247c48732558cd60b2d98",
@@ -15836,14 +16616,29 @@
         "status": "ok"
       },
       "settings-group-behavior": {
-        "en": "79c9e656a8544d74ca1d173b2e36d9043fd75002dde7ef3a4742be55cc4cbf39",
+        "en": "bf006980db2968280017c7283c748787b8ed6042640af08b22865a87aa733999",
         "ja": "a3317436f656f823b0b1f787c8452b24a49081ba2f2ecf3081afd00d72660482",
-        "status": "ok"
+        "status": "outdated"
+      },
+      "settings-group-blame": {
+        "en": "a8f1ff9b132917f818a916701416697a724efbfe0f5c61b265544e6fc36d101a",
+        "ja": "a8f1ff9b132917f818a916701416697a724efbfe0f5c61b265544e6fc36d101a",
+        "status": "untranslated"
+      },
+      "settings-group-bracket-guides": {
+        "en": "bae89e66f7a658e68a390b260d7686479c3b896db70635fe19b5438e51b3e98b",
+        "ja": "bae89e66f7a658e68a390b260d7686479c3b896db70635fe19b5438e51b3e98b",
+        "status": "untranslated"
       },
       "settings-group-brackets": {
-        "en": "4823e4f2c4a585fb26f53b5fd8d654b6d18087f9c005734880cbb56422775927",
+        "en": "97e16d99884a3c640e1f472ecb5afb490d10db5c47cef0c4fd27a052842830ac",
         "ja": "5daf6e23560d10a8e5714caa0496dc1237a4a5c65e7cefb9782a0c75f824be2e",
-        "status": "ok"
+        "status": "outdated"
+      },
+      "settings-group-closing": {
+        "en": "3ec77db681e0230ded4a0608c617ab44ceee4571a2fd6b0ff7bf89d872e29f5f",
+        "ja": "3ec77db681e0230ded4a0608c617ab44ceee4571a2fd6b0ff7bf89d872e29f5f",
+        "status": "untranslated"
       },
       "settings-group-cursor": {
         "en": "31058c43e070d21712c92533e0b83a6c3881c801605921a4f28fb31d4cafb345",
@@ -15855,25 +16650,45 @@
         "ja": "300f2279c404d1648a1a164fde81d57de2357961d9dea2eb6f0b8e4e833a5f49",
         "status": "ok"
       },
+      "settings-group-debug-languages": {
+        "en": "cde737b68d656a72f2e3d9a0d56d6fa68bdf3ecde7c0542fac0c7f61b9b42333",
+        "ja": "cde737b68d656a72f2e3d9a0d56d6fa68bdf3ecde7c0542fac0c7f61b9b42333",
+        "status": "untranslated"
+      },
+      "settings-group-dev-tools": {
+        "en": "5d556f0bf60ba054f4a10d622440ebbb42945da2bed447e2a227ae95406b494a",
+        "ja": "5d556f0bf60ba054f4a10d622440ebbb42945da2bed447e2a227ae95406b494a",
+        "status": "untranslated"
+      },
       "settings-group-diagnostics": {
-        "en": "6287e13a715de87b88bfa3b28f32d5d5d0616932687a1a0767ae9dc3031babd8",
+        "en": "172ebd16da281962a39b882daa70445087a9795abee1e589ac53a8133d977faf",
         "ja": "a45cdf753685dc0c25b03731ebeddf9e04ffc83f7a3cb829744068938bcc5dd2",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-group-diff": {
-        "en": "9d3866d0e83e61092f6f38e2ba35f4146bbb5dbbb83f8a077031c6fb40c50820",
+        "en": "584a3109b4ed2256dd3e70dee5d4028b405883432ba097e61426d42e0b21368a",
         "ja": "b467d2f84d6cec87a2dcf84446f6f0a3ca910f899a9de3941ca9785f30830eb8",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-group-display": {
         "en": "639d65cdb62c308ba039a72f4869cfeea72ff2d754dbd62b9cde71036159633b",
         "ja": "88502162fb2acdfe1a37d7adb38410be40b0e3b54fd0cdd57f18ee78ca12aee6",
         "status": "ok"
       },
+      "settings-group-editing": {
+        "en": "9efe8b4209b2842cc0c3d00fc76d4c686a3a6989170b9aa13065333984e04aaf",
+        "ja": "9efe8b4209b2842cc0c3d00fc76d4c686a3a6989170b9aa13065333984e04aaf",
+        "status": "untranslated"
+      },
+      "settings-group-file-actions": {
+        "en": "df529d8d70def5c8546499f3036f573e5220e9881cd070724b285359f300cdb3",
+        "ja": "df529d8d70def5c8546499f3036f573e5220e9881cd070724b285359f300cdb3",
+        "status": "untranslated"
+      },
       "settings-group-find": {
-        "en": "e130a3a470f5e3f85950600306895d981ee37f48b909a400d10b0ee70bba53d8",
+        "en": "8c553ae866f6d9a1b6c782b10e9eb501a3ba0b2bae6ec3c0d1fd80cebbbd335a",
         "ja": "dd10f6ff0b6603ae7453f8fd91d9f948cecc6035a527f8f7c8321bac967e5eb1",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-group-font": {
         "en": "ae0c57aa08b1406a26e74697e26730e0e2748468c26e7f11d30546e9bac72bd7",
@@ -15887,14 +16702,19 @@
         "status": "ok"
       },
       "settings-group-git-basics": {
-        "en": "1e022bc97c6f4f9e0aca3f59d69b8389489790ba496a23b757c0489a7ff64e16",
+        "en": "643ccb540effecd63de1651333033baf61e9919c9a4530a8d8ebf76a78d1ffa6",
         "ja": "c25d059585628bde517939ee9de16f478a4bc8bc6a1f0cf12c9b45cfc4bd5f85",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-group-git-changes": {
         "en": "70e8c6faae53bcfe93cfbb05ffe53ac30eddf823cfab3e97d0a04a5eb24a1e92",
         "ja": "27214126dc401a49f21cd4c9fb9fa4266dec2f9063887c9eb96eb340d1161e52",
         "status": "ok"
+      },
+      "settings-group-git-history": {
+        "en": "a6310b72ca6379f5d183dd9a46f289069ed627e5d44e3542120ec26f97688e11",
+        "ja": "a6310b72ca6379f5d183dd9a46f289069ed627e5d44e3542120ec26f97688e11",
+        "status": "untranslated"
       },
       "settings-group-git-trusted": {
         "en": "118c602afb02c98d2591593f6b26bf9b4c77acf5484137c4f0bc2c72118d9bfa",
@@ -15958,14 +16778,19 @@
         "status": "ok"
       },
       "settings-group-new-files": {
-        "en": "1b645e836939933f8487bd2ea22aff66c637f17bccdaf8906d01b651ef7efd65",
+        "en": "72101ec8f32f86397ba808ce6e2c81a1945cad705e9dfe2c26500e01d2a0c272",
         "ja": "1ad530090bb51dd6b725ee8baec49c14b0ffbdc03c2766c4f7aad26ab26e7424",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-group-on-save": {
         "en": "ccf43ea00287953c7de24edd09b5eacd6f44e22d139dbee6994775bc4b829061",
         "ja": "1d3e09e029a6490f3d85cfe12ba82c90e236894ae5e6ae4d2f529f0632bfcb12",
         "status": "ok"
+      },
+      "settings-group-open-editors": {
+        "en": "f44bf1533166121bad056365c4fdc2d6694e4c517e59cb901328436f31f6b73b",
+        "ja": "f44bf1533166121bad056365c4fdc2d6694e4c517e59cb901328436f31f6b73b",
+        "status": "untranslated"
       },
       "settings-group-outline": {
         "en": "4f11dfa4096cf0dd7078756d677008ea1c9df2f1f19770092db6a4b6d324314a",
@@ -15977,10 +16802,15 @@
         "ja": "e72a99b1d6ede858c628138aee752f972ec0abce077ed0bb621a9517088d5315",
         "status": "ok"
       },
+      "settings-group-panes": {
+        "en": "920efd68aa3b9258abcf4f77293a0bcd4f31aaf4c2e7e8800b6f7bbf46d6a5c7",
+        "ja": "920efd68aa3b9258abcf4f77293a0bcd4f31aaf4c2e7e8800b6f7bbf46d6a5c7",
+        "status": "untranslated"
+      },
       "settings-group-paths": {
-        "en": "41f8a2aaf10c2d9e16aefb7291a5305d1f99e73768ae3d5a31649f925cadb255",
+        "en": "aaed45098785880dff8efc0f5a7684a4ba6140193c95b23505076bab83d456d8",
         "ja": "c50b81a57b89a14850c740ae3a9103e056af27d5ad06a27dc93d78765a708523",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-group-privacy": {
         "en": "9269a283b9a9785757fed5afba50538d8940bf9c14c83b42c8a32d79287c701a",
@@ -16017,6 +16847,21 @@
         "ja": "1a2f8d102e27d2dea61a76bae9ae7e0c90116c14bb9cc8ee7c08502c1330b6f7",
         "status": "ok"
       },
+      "settings-group-scroll-hover": {
+        "en": "f7e0af04a3a39186c4f3d5c4d0a6a50b2170c65fe05f564a25937f303b8d6883",
+        "ja": "f7e0af04a3a39186c4f3d5c4d0a6a50b2170c65fe05f564a25937f303b8d6883",
+        "status": "untranslated"
+      },
+      "settings-group-scrolling": {
+        "en": "c7c98850694071afbc4fca2a4f73ba0c59bb51286dbd85cc25ec441a2c1701fe",
+        "ja": "c7c98850694071afbc4fca2a4f73ba0c59bb51286dbd85cc25ec441a2c1701fe",
+        "status": "untranslated"
+      },
+      "settings-group-session": {
+        "en": "c2ca7d65cbaf58d6f8c9a26b8af244eaf0551c513c8bb0c1f8400d08354ebc1a",
+        "ja": "c2ca7d65cbaf58d6f8c9a26b8af244eaf0551c513c8bb0c1f8400d08354ebc1a",
+        "status": "untranslated"
+      },
       "settings-group-settings-file": {
         "en": "72c0e4d25b6a6f587fcf192191d9f01f7096821102789bd2e08ff6cf1f411a26",
         "ja": "5cdce452c781a7f28330542271dac6d98015b2f39765c276a4a0c30043227440",
@@ -16037,6 +16882,11 @@
         "ja": "28aeee194c28c2eaf3ba4a266b188ae283b5fc5650a46e3b184bd3c5f6c0ce0a",
         "status": "ok"
       },
+      "settings-group-tab-actions": {
+        "en": "12b048909b79334547108c33173204a35cf47934e036983ed4823d7c39815181",
+        "ja": "12b048909b79334547108c33173204a35cf47934e036983ed4823d7c39815181",
+        "status": "untranslated"
+      },
       "settings-group-tabs": {
         "en": "b053b57f676c8f8f54a14e167c1db4c3887f62d3377a62bdce4c9870d9b0a41d",
         "ja": "2267b710c18d12e3ff1a3edb5201d186e88642bfdf3c8127df3863629980e8f6",
@@ -16048,9 +16898,14 @@
         "status": "ok"
       },
       "settings-group-text": {
-        "en": "7f65056c2670219f51b5527f57ad09611cbe11715b8ec9c894fe63450e20aa07",
+        "en": "53695cc4bd6222052dd3c12ebf95d5aa28601073e406d1f2e6a1394e56e1048f",
         "ja": "14dc0b80ba1c503e773190346b9fdd346a61da12238ed962d772f9ac27f6166e",
-        "status": "ok"
+        "status": "outdated"
+      },
+      "settings-group-text-display": {
+        "en": "1c9c62b4f617d29eb38eb53a06cdbc2b9ec3feffa922c9e9aa617af86a42a2c1",
+        "ja": "1c9c62b4f617d29eb38eb53a06cdbc2b9ec3feffa922c9e9aa617af86a42a2c1",
+        "status": "untranslated"
       },
       "settings-group-theme": {
         "en": "54e1a93426984853ec2af3105e1198fa4cc57eb2a5759e58ebc2c13bf4251b27",
@@ -16385,6 +17240,11 @@
         "ja": "df77717e7e67c6e8551917c2210f846ea34c01b8c988db2002eb395d09724188",
         "status": "ok"
       },
+      "settings-keys-priority": {
+        "en": "3a45fd7811082617374c6d242033837529d114f9de401d0b80240219775b601e",
+        "ja": "3a45fd7811082617374c6d242033837529d114f9de401d0b80240219775b601e",
+        "status": "untranslated"
+      },
       "settings-keys-recording": {
         "en": "51f8f6944c2c94882305bea20f425fe0ae1a83b24098bc135c2e1ee4a5c3d524",
         "ja": "4dcf64a365e6ab07f006392bb0b7517372e3ea1a4e551b7ec8609a0843b88258",
@@ -16399,6 +17259,11 @@
         "en": "035e7c9823fd5eb759882a4ae054ae72334aa4c7439121589a7472278f387b94",
         "ja": "084a67db2ae41079f04dc5604990668b4a010b9bf605368d1b9f3e139039d63e",
         "status": "ok"
+      },
+      "settings-keys-scoped-command": {
+        "en": "7d189f188a81a5fb2d052db47589bf351c99d23278ee7ff3a91dd1463db397f9",
+        "ja": "7d189f188a81a5fb2d052db47589bf351c99d23278ee7ff3a91dd1463db397f9",
+        "status": "untranslated"
       },
       "settings-keys-search": {
         "en": "989cbb9edbaa7ac6dbb85771aaffc0dec14f0eacf60a6711655f971ed866bf1c",
@@ -16520,6 +17385,16 @@
         "ja": "c1b95f876250ff9fa1f53e02acd86cdd3f1e9604d0c68723f2c722c185b6210f",
         "status": "ok"
       },
+      "settings-lsp-enabled": {
+        "en": "27cefbee36ee46fbc3069ea9ba847a52d03d7aebf5cf74b87a64be8fa60912af",
+        "ja": "27cefbee36ee46fbc3069ea9ba847a52d03d7aebf5cf74b87a64be8fa60912af",
+        "status": "untranslated"
+      },
+      "settings-lsp-enabled-desc": {
+        "en": "d18a6e57897c92fbaeb7523c344dcf334ffa0e10bb6df41288c16efac7d2943d",
+        "ja": "d18a6e57897c92fbaeb7523c344dcf334ffa0e10bb6df41288c16efac7d2943d",
+        "status": "untranslated"
+      },
       "settings-lsp-extra-unset": {
         "en": "39fdc22a245505e1ac1370beb2d805046d4f0dc032b9ede811ae53eac7bc5f2b",
         "ja": "ca648df02e05ba43c0eae85bac1699dc30896565f5bc0fff3afcb728a6359b62",
@@ -16574,6 +17449,26 @@
         "en": "c7961dc757892c6d71fea904fb77d0b1efc522733ece9df97fe20a6a2fc413fd",
         "ja": "61cce83b0fbb13feee53f9796336d48d8c54e6c34ea04aba9bf365fa20f5da4f",
         "status": "ok"
+      },
+      "settings-markdown-auto-spacing": {
+        "en": "8f775420811cf89d1ed43ea6c204ad2fa6d6f1cd86cbc3301d0f0a270f91e938",
+        "ja": "8f775420811cf89d1ed43ea6c204ad2fa6d6f1cd86cbc3301d0f0a270f91e938",
+        "status": "untranslated"
+      },
+      "settings-markdown-auto-spacing-desc": {
+        "en": "cc77362a018863d82ea79cefb92c96d2140fcf499296a52b13f42d945bb03d27",
+        "ja": "cc77362a018863d82ea79cefb92c96d2140fcf499296a52b13f42d945bb03d27",
+        "status": "untranslated"
+      },
+      "settings-markdown-default-view": {
+        "en": "8ed59b85764afdf4d8a7c216b4df0273580708cc747fbd72426f92cb1483b1d5",
+        "ja": "8ed59b85764afdf4d8a7c216b4df0273580708cc747fbd72426f92cb1483b1d5",
+        "status": "untranslated"
+      },
+      "settings-markdown-default-view-desc": {
+        "en": "ac22aef5cce1057b054a29f0abefcce6c6d7f100ae2150927bc1502c3b361f8d",
+        "ja": "ac22aef5cce1057b054a29f0abefcce6c6d7f100ae2150927bc1502c3b361f8d",
+        "status": "untranslated"
       },
       "settings-markdown-drag": {
         "en": "9d82a6d70442b7ccab292faee5c58bd62d930b22b582002d3452f21625a36c17",
@@ -16731,6 +17626,16 @@
         "ja": "337e59188112111104f1a5e34d5f821a3ef40615a9eb727546c6b30074371f6d",
         "status": "ok"
       },
+      "settings-markdown-view-code": {
+        "en": "08b5fda520973349996ecf19b0eb465bdf27d35c5453a0fe7aed8dea6369a9e3",
+        "ja": "08b5fda520973349996ecf19b0eb465bdf27d35c5453a0fe7aed8dea6369a9e3",
+        "status": "untranslated"
+      },
+      "settings-markdown-view-last": {
+        "en": "d03551e7dda0de45abf12f4dc7554570457ce61b20f2e36da7e28fcff952d055",
+        "ja": "d03551e7dda0de45abf12f4dc7554570457ce61b20f2e36da7e28fcff952d055",
+        "status": "untranslated"
+      },
       "settings-max-tabs": {
         "en": "934d11109f89eaac33cec8fe6b65a6a37e97e1655064694342f01ae5ab1ff684",
         "ja": "eb9fdcb2b62e7372ae9cba1146dd667033053c56e62ebdb3561466ce7b89d2fe",
@@ -16791,6 +17696,26 @@
         "en": "4a51a062b4d710e97444516d3566b24cde6b1fd711e7151be15fcfd3f90c4df8",
         "ja": "0ed53d0db6502acad0906f9cc97305116abb70a3eda41036e46155ea0d53d2dc",
         "status": "ok"
+      },
+      "settings-open-editors": {
+        "en": "8d8ca8227cbfa847bc5f4fd81d6167dc6af5850a3764684c5fde9bce91fa4c0b",
+        "ja": "8d8ca8227cbfa847bc5f4fd81d6167dc6af5850a3764684c5fde9bce91fa4c0b",
+        "status": "untranslated"
+      },
+      "settings-open-editors-desc": {
+        "en": "dd493738c46b3d4f95dc48876f0f77c563424cd3a5c9674ae0a9801f1981ef4a",
+        "ja": "dd493738c46b3d4f95dc48876f0f77c563424cd3a5c9674ae0a9801f1981ef4a",
+        "status": "untranslated"
+      },
+      "settings-open-editors-position": {
+        "en": "0b448a5dadb157e6a5d30201c5cf7359524266e331061e15a81aff1de2543a23",
+        "ja": "0b448a5dadb157e6a5d30201c5cf7359524266e331061e15a81aff1de2543a23",
+        "status": "untranslated"
+      },
+      "settings-open-editors-position-desc": {
+        "en": "76e8791094cca467fb111996bba1afdbbe53e76a63f7d51c71a115bc7d0b6c80",
+        "ja": "76e8791094cca467fb111996bba1afdbbe53e76a63f7d51c71a115bc7d0b6c80",
+        "status": "untranslated"
       },
       "settings-open-files-in-new-window": {
         "en": "786dd35d6c2ad4c859b779c58876e1b9dc48de77f3105d97904686b1705b780b",
@@ -16891,6 +17816,11 @@
         "en": "712aa17051bc628a0aa2f14e6d16615ac97216898c85c2a7aa3eea579be3b611",
         "ja": "fe72cd94b1a0090fd1323720f48328a2785f024d441819fdd063f080a30afddf",
         "status": "ok"
+      },
+      "settings-page-advanced": {
+        "en": "9d49db39ae8aae754180db74eea1b551fa3c5c8cfe1a038cd91384a457f72c08",
+        "ja": "9d49db39ae8aae754180db74eea1b551fa3c5c8cfe1a038cd91384a457f72c08",
+        "status": "untranslated"
       },
       "settings-page-appearance": {
         "en": "4650bf6c543d70f7b4a8eb3695228362facdca8dbd2b898089770b721470ea3d",
@@ -17728,6 +18658,11 @@
         "ja": "2d6d31e12c7d284b1596aba4a27696645a66d1486f6a30b02d18f75ec84a61c1",
         "status": "ok"
       },
+      "settings-plugin-hidden-git-commit": {
+        "en": "797ba7470078a3ab917870f372cc90c01c5e5ce038cafad8b681229adecc437a",
+        "ja": "797ba7470078a3ab917870f372cc90c01c5e5ce038cafad8b681229adecc437a",
+        "status": "untranslated"
+      },
       "settings-plugin-hidden-git-hosts": {
         "en": "bf22f03f941a6d189c9be9576cbac56a7ab56b8920253da8d0a3d1f2e94f4783",
         "ja": "123951faecb4fa2303be529915a62461c0335eb1a7463828d6e282d5bce598b5",
@@ -17787,6 +18722,11 @@
         "en": "82e238afbc4b95e79fb207131fa82f8532f126816cf579403176a41385d30d42",
         "ja": "a8807f60660ec80023eb458e79511d43608891e26fe11160273c7051009fce39",
         "status": "ok"
+      },
+      "settings-plugin-hidden-no-repository": {
+        "en": "0f62777e92090c154a21e46b8a07e7922f90e0f5ea3260b09a667a89254abfb3",
+        "ja": "0f62777e92090c154a21e46b8a07e7922f90e0f5ea3260b09a667a89254abfb3",
+        "status": "untranslated"
       },
       "settings-plugin-hidden-no-room": {
         "en": "d9fb916a3cfb8e988fc69a9574e70b119e3296ee7a39188cbbd25aae6e4466f1",
@@ -18316,9 +19256,9 @@
         "status": "ok"
       },
       "settings-plugin-permission-commands": {
-        "en": "1e916f56acc14f042ac19bdeca51fb53b32e4f6aec7d82e4095a21dae57685c8",
+        "en": "38a5e8ba7d97dd2fa08d19847084f2c243ba42940b1c1e010e42c29d41f8f7fc",
         "ja": "6ce163abf6a76063b7e2ca5e72d0cfdd37a26a1d3c25a7060173207b7f2ba775",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-plugin-permission-detail": {
         "en": "0d004c9ffedb7334d16b4ae33b2c35a4314c707d71da76b8cddf20c3b34dab9e",
@@ -18366,9 +19306,9 @@
         "status": "ok"
       },
       "settings-plugin-permission-workspace": {
-        "en": "be1898a86f5de49b5e2d6b90c71a7fbce62c4b8853b51c791bd2255000624a45",
+        "en": "920f88bf96b7f57dcb0e8dc555f12ccf5596baa8777d2df835206c6f7b80b116",
         "ja": "e01c9596211a1914a341e4b7a1536696bba7d21f8b3e03c9cb48a822b77e7b1f",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-plugin-pick-archive": {
         "en": "735f20c2c21d4db5b5f9551067e02e0d7dbbb54be5016df32192e4f24dfed5f1",
@@ -18425,6 +19365,11 @@
         "ja": "5e96acd2dac4837c2c81f1c371ec2654b6e3b7724565a742fe610f94283b86bd",
         "status": "ok"
       },
+      "settings-plugin-provides-agent-icons": {
+        "en": "7d8a066b3f85f545e2272babc275da89071043b46bd4acf2a58baf608ac014cb",
+        "ja": "7d8a066b3f85f545e2272babc275da89071043b46bd4acf2a58baf608ac014cb",
+        "status": "untranslated"
+      },
       "settings-plugin-provides-all-languages": {
         "en": "5415666125b276066b533834b3dfe451273918784421da2f79e12a837a30c989",
         "ja": "2a85716523c3fd1cb77cfbe27857e8a29a3d2b7873276ab6e13f1d8c87a244dc",
@@ -18455,6 +19400,11 @@
         "en": "d2ea874c64e2f238734e8a7a39b70080c21138f092c4b9fe870c551cb0910f75",
         "ja": "105d26e964f307782156572405d6c8656f4031ab9b6c3cb18e951352440fa350",
         "status": "ok"
+      },
+      "settings-plugin-provides-directory-icons": {
+        "en": "e33026b1d51504fd9560faa824d71a558ffe2b0308b19fa7d80f4939dc5ccf68",
+        "ja": "e33026b1d51504fd9560faa824d71a558ffe2b0308b19fa7d80f4939dc5ccf68",
+        "status": "untranslated"
       },
       "settings-plugin-provides-discover": {
         "en": "05acb834d3c104e519a0b5ff5ab835d305dea5d77787de8ec3520871d06ddae0",
@@ -19076,6 +20026,11 @@
         "ja": "31e808a2d73fd110d04da06db2954e5b137354d1bb7fc2f63acd157afc29a387",
         "status": "ok"
       },
+      "settings-plugin-shown-git-commit": {
+        "en": "09da8f5c4508d8acfceb08c6337f83aa30f370131657935cfea06bdedaba6ab9",
+        "ja": "09da8f5c4508d8acfceb08c6337f83aa30f370131657935cfea06bdedaba6ab9",
+        "status": "untranslated"
+      },
       "settings-plugin-shown-more": {
         "en": "160d9e6dc9b46575158170817ab7c3fa225afe580b08d240d422e67704ca58ae",
         "ja": "fee006c3befb28b1ed7a433b5b407416e4b0145bb80b32efe2aae19076b9f36b",
@@ -19580,6 +20535,26 @@
         "ja": "c00b3bb4085d5e1fc9034983e788ea781c72f60e3e258066243d0e8640ca2c27",
         "status": "ok"
       },
+      "settings-scroll-beyond-last-line": {
+        "en": "38ab080802f360e36d2450d48dd7bc8eb57dc735c1d5a00a7a2fb9726ebd75ce",
+        "ja": "38ab080802f360e36d2450d48dd7bc8eb57dc735c1d5a00a7a2fb9726ebd75ce",
+        "status": "untranslated"
+      },
+      "settings-scroll-beyond-last-line-desc": {
+        "en": "9a0572083973dff9176ece2df082256d74c3c5980801d4786be49e6736c45a3f",
+        "ja": "9a0572083973dff9176ece2df082256d74c3c5980801d4786be49e6736c45a3f",
+        "status": "untranslated"
+      },
+      "settings-scrollbar-width": {
+        "en": "c555d219e345e31aad0addfcfc6069b48789df03db8d1dc966b35d82607ff5b4",
+        "ja": "c555d219e345e31aad0addfcfc6069b48789df03db8d1dc966b35d82607ff5b4",
+        "status": "untranslated"
+      },
+      "settings-scrollbar-width-desc": {
+        "en": "a03aff31994eb1ad045da7eb30eaa0a3fa5647a31ff918194e0b6fdaab21fb6b",
+        "ja": "a03aff31994eb1ad045da7eb30eaa0a3fa5647a31ff918194e0b6fdaab21fb6b",
+        "status": "untranslated"
+      },
       "settings-search-empty": {
         "en": "72d72e83f470f3893a3cfbaa9517074a0b1f28d4f6b5cfb2b00114a7256f14c6",
         "ja": "f3c959264ceab42dff281337396e27d4b60161d501901bc9663bf0ed79579bd4",
@@ -19740,6 +20715,26 @@
         "ja": "110ce34b24552fa1bc484f6194f82bb20fd7be6038f00063768e350a7ad27717",
         "status": "ok"
       },
+      "settings-stepper-integer": {
+        "en": "d4b51c74b2026b6baa730042692143cf6198a5bf9b16b0782ad9d2dc7bb1f7d1",
+        "ja": "d4b51c74b2026b6baa730042692143cf6198a5bf9b16b0782ad9d2dc7bb1f7d1",
+        "status": "untranslated"
+      },
+      "settings-stepper-number": {
+        "en": "4a76e3e402b820d452addf473e3c1d373822e522e1982b087e5133ea21b4d3a2",
+        "ja": "4a76e3e402b820d452addf473e3c1d373822e522e1982b087e5133ea21b4d3a2",
+        "status": "untranslated"
+      },
+      "settings-stepper-precision": {
+        "en": "e776a4c18c9ccdde842f269de4c074e36dd9a30a9263d79c2b662bcdfde801df",
+        "ja": "e776a4c18c9ccdde842f269de4c074e36dd9a30a9263d79c2b662bcdfde801df",
+        "status": "untranslated"
+      },
+      "settings-stepper-range": {
+        "en": "6f3c94756a49e7c8f336fd0d5d3d7b2244e7b24b40f3626394c971cad794c35c",
+        "ja": "6f3c94756a49e7c8f336fd0d5d3d7b2244e7b24b40f3626394c971cad794c35c",
+        "status": "untranslated"
+      },
       "settings-sticky-scroll": {
         "en": "9604058dd97b0afbe02603ff87a251f0e0ec0a6aa6be1c476b3cda2b2ab60774",
         "ja": "23c0d22fdd1969683bb8711e7afc4afe0a1d540b4d0fb38bcdf354ab23145d95",
@@ -19766,9 +20761,9 @@
         "status": "ok"
       },
       "settings-tab-action-close-visibility-desc": {
-        "en": "1d35d4acd1ee2da4076eab1844cb221aa3a7f6fe05f50474d9946a06eefaad12",
+        "en": "2d791f4af73a160f9f19af11cc730bf5c92538b21797b2e077b9120d619d4c4b",
         "ja": "925408add218263e146b45fe3d8d4f5cd3cf94b9442c1622ff458bb2a755d6b2",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-tab-bar-navigation": {
         "en": "33326fa8369f3acbeff692acc01db013add364c913ffbbf2051a4e52bfe46149",
@@ -19804,6 +20799,16 @@
         "en": "54a66ec3a7edbf6f264f375ebaae961f0d446bd7a62ce6782635cd78721476f1",
         "ja": "475f17ef0ba824f06b81a1ac49b40007d1565fdddbab7949d10e8c8057aa1b43",
         "status": "ok"
+      },
+      "settings-terminal-bold-is-bright": {
+        "en": "74055095c7e5ad68f3082518bb23dc588d21011de9ea20c25bacf620dccd049e",
+        "ja": "74055095c7e5ad68f3082518bb23dc588d21011de9ea20c25bacf620dccd049e",
+        "status": "untranslated"
+      },
+      "settings-terminal-bold-is-bright-desc": {
+        "en": "35e3c2974b689de9d107816870fac434fe1eba8e0aa86093e5f5501343edf203",
+        "ja": "35e3c2974b689de9d107816870fac434fe1eba8e0aa86093e5f5501343edf203",
+        "status": "untranslated"
       },
       "settings-terminal-confirm-close": {
         "en": "899a541ea53f706f398e15ec6da4e851d9885e46d4a6631012ceb4277327e790",
@@ -19850,6 +20855,16 @@
         "ja": "a516bfd58e8555e51fab5fed180e02c7911c6f11c0deca7c50185fdc9616b6dd",
         "status": "ok"
       },
+      "settings-terminal-font-features": {
+        "en": "e447c6346352a02ce7e6fa340bf15d508d0576e97e32e2c9dda4c3216771e953",
+        "ja": "e447c6346352a02ce7e6fa340bf15d508d0576e97e32e2c9dda4c3216771e953",
+        "status": "untranslated"
+      },
+      "settings-terminal-font-features-desc": {
+        "en": "82ddc50feb3d0bab53afa20a69b2782e09a54ce500960fb07722e940bc8ae418",
+        "ja": "82ddc50feb3d0bab53afa20a69b2782e09a54ce500960fb07722e940bc8ae418",
+        "status": "untranslated"
+      },
       "settings-terminal-font-size": {
         "en": "88c90f69cd83ee8306f10703ade6d4efaad6614bef731efabc997fb9c365e1e9",
         "ja": "b3abfc4d0796cdaef2bfea92b50a4911fcbd68681ea6c61206707f85d246a70d",
@@ -19889,6 +20904,16 @@
         "en": "a5a049623fd82f1c0630c03565ff9ab89f2382ba6f90165da2ad50085b6ab433",
         "ja": "be2cbb07bc4588fe6bc4c9cc1dd00f9cc50a3695bebb75f63c17bba6178bafda",
         "status": "ok"
+      },
+      "settings-terminal-minimum-contrast": {
+        "en": "698faacd4b3bc4c8f50c3c98a8ee7d7b464c5ea75f488a432dfd969212ba9749",
+        "ja": "698faacd4b3bc4c8f50c3c98a8ee7d7b464c5ea75f488a432dfd969212ba9749",
+        "status": "untranslated"
+      },
+      "settings-terminal-minimum-contrast-desc": {
+        "en": "3234a8dff4d5e05ff5915613b49bffabfba4620199ba9c020dad28360c1f1731",
+        "ja": "3234a8dff4d5e05ff5915613b49bffabfba4620199ba9c020dad28360c1f1731",
+        "status": "untranslated"
       },
       "settings-terminal-module": {
         "en": "9f9800a26d3af1bf5fac37b4c9b633c9e4e06ba7b7108056569d04ac02083ba7",
@@ -19999,6 +21024,16 @@
         "en": "bfba7bb1878bb258012466f93dd125f2ee64b5ebb1ae3450dcda25f05ce889d4",
         "ja": "ee3b139bab3d9cb6f19b18b535a19088e8be22ff8a70ff0cd3cdccc39774bdf0",
         "status": "ok"
+      },
+      "settings-terminal-scrollback": {
+        "en": "94c461f741edd9c302f09754cff997bdd60779c6444f1693960a122632dcf70c",
+        "ja": "94c461f741edd9c302f09754cff997bdd60779c6444f1693960a122632dcf70c",
+        "status": "untranslated"
+      },
+      "settings-terminal-scrollback-desc": {
+        "en": "ef91bbe661b5a9c2307adeb3769e8fde2b1984456acdfe0b6c943aa2999212bb",
+        "ja": "ef91bbe661b5a9c2307adeb3769e8fde2b1984456acdfe0b6c943aa2999212bb",
+        "status": "untranslated"
       },
       "settings-terminal-shell": {
         "en": "aed69ae32ab287d88c5d4c8136ef8ce9a9d3648b1683c963c7ffc52fe4772899",
@@ -20281,10 +21316,25 @@
         "ja": "d1a8de827cbf9cd5032b37ba9de1d1ca9454a70aab33bb281e3928c969cc67a6",
         "status": "ok"
       },
+      "settings-tool-auto": {
+        "en": "686edc37677c199a8d001c7dfaa05e4101b7d9cd90ddb07e9c5eaac255339c5a",
+        "ja": "686edc37677c199a8d001c7dfaa05e4101b7d9cd90ddb07e9c5eaac255339c5a",
+        "status": "untranslated"
+      },
       "settings-tool-from-plugin": {
         "en": "4c1460856c7cf01b89372f985767388ca71b6abaca668beafff927470b15efc6",
         "ja": "ab73d4ca968777c7d447db4d4af19d4cadb7d1ecdfdf219ad4c0dca381ff0159",
         "status": "ok"
+      },
+      "settings-tool-off": {
+        "en": "e4bd1f89266c7b5556aff82940c5ae0f333219f726d6fe3f1117a13c2c0a10f0",
+        "ja": "e4bd1f89266c7b5556aff82940c5ae0f333219f726d6fe3f1117a13c2c0a10f0",
+        "status": "untranslated"
+      },
+      "settings-tool-on": {
+        "en": "21b1a786e7f0248ab38e5f4c53cc306fc9dcebe3c54a4a0fe3bbd10813e22fcd",
+        "ja": "21b1a786e7f0248ab38e5f4c53cc306fc9dcebe3c54a4a0fe3bbd10813e22fcd",
+        "status": "untranslated"
       },
       "settings-tree-details": {
         "en": "cb6b5ad1e6509f3b0c7e4e2ea7d9d6159f8d6312cecc2ae8f857dcec68a6491b",
@@ -20295,6 +21345,16 @@
         "en": "d0891720b4fe53fc65ded450bb43f43f0d3c13ce0b88433d66c77bf7c87b1040",
         "ja": "ea49d9a14d33df2ee99d0ad892dc88e2006d95ca6181cbbd77df38b945e1b9ab",
         "status": "ok"
+      },
+      "settings-tree-git-status": {
+        "en": "5dda4be4c661fb65d92c123970fc4054eae221c196c173f11a5ff324b0629c6b",
+        "ja": "5dda4be4c661fb65d92c123970fc4054eae221c196c173f11a5ff324b0629c6b",
+        "status": "untranslated"
+      },
+      "settings-tree-git-status-desc": {
+        "en": "99c20194ce634c674e2d43a10df7e6eb4841754ec5704efa7ba5fd328e3be681",
+        "ja": "99c20194ce634c674e2d43a10df7e6eb4841754ec5704efa7ba5fd328e3be681",
+        "status": "untranslated"
       },
       "settings-tree-indent-guides": {
         "en": "f57bde835b6925b403d956e20e91e78c0f57d477e387b14de2a69cbc3615df33",
@@ -20522,9 +21582,29 @@
         "status": "ok"
       },
       "settings-vim-find-bar-desc": {
-        "en": "8d424bcf96248ef171fa34434cdb8c66785d67416bb3b8f82cc1357b0e37bc82",
+        "en": "0a212298afd05b12cc83748e9a13a31197fdb12567f8cdf6d08ef2e23f471e72",
         "ja": "675a50ca1a5080fa3384929f15dfff2dda201246dbf0df5cc7ad80ecfc0dfbb5",
-        "status": "ok"
+        "status": "outdated"
+      },
+      "settings-vim-helix": {
+        "en": "4a155f92ae0153e98990c6ab759ee96f2936518bf1a0d57a542bd4631f954946",
+        "ja": "4a155f92ae0153e98990c6ab759ee96f2936518bf1a0d57a542bd4631f954946",
+        "status": "untranslated"
+      },
+      "settings-vim-helix-desc": {
+        "en": "75209cf2c643ae0508f098432f05e01d3f42dc4190df8313dc77136cedf569c6",
+        "ja": "75209cf2c643ae0508f098432f05e01d3f42dc4190df8313dc77136cedf569c6",
+        "status": "untranslated"
+      },
+      "settings-vim-ignore-case": {
+        "en": "bc8d292a124fc75b45104a3aa81b4ca0748372b6c19b3bdb7214e158bb20e80d",
+        "ja": "bc8d292a124fc75b45104a3aa81b4ca0748372b6c19b3bdb7214e158bb20e80d",
+        "status": "untranslated"
+      },
+      "settings-vim-ignore-case-desc": {
+        "en": "c56e8770981f7c0f4d297a84f39da0c6e17ad8906cb4307727dd2d270005dc76",
+        "ja": "c56e8770981f7c0f4d297a84f39da0c6e17ad8906cb4307727dd2d270005dc76",
+        "status": "untranslated"
       },
       "settings-vim-key-desc": {
         "en": "e90192c9d8a803c7ef740fa132cf443c619c875e8c2db4b283aa500c396b4bf2",
@@ -20541,6 +21621,16 @@
         "identical_ok": true,
         "ja": "657c4ebf6f0b2e80462c938adffff049f53284901e752d7b39bfa715d5498448",
         "status": "ok"
+      },
+      "settings-vim-leader": {
+        "en": "2003ac24bd42b133d9186faf54407f4cd01c8bcacc93278cd79ccb207a7ea9bd",
+        "ja": "2003ac24bd42b133d9186faf54407f4cd01c8bcacc93278cd79ccb207a7ea9bd",
+        "status": "untranslated"
+      },
+      "settings-vim-leader-desc": {
+        "en": "18e829fca935879c3bb0b2f17f7dcafca286bd457280ba3e638462ebc0cfb76b",
+        "ja": "18e829fca935879c3bb0b2f17f7dcafca286bd457280ba3e638462ebc0cfb76b",
+        "status": "untranslated"
       },
       "settings-vim-mode": {
         "en": "a0da8aa5b6a8cf05e8d2a0316d1509721cd6e1c943df841151772cd475a4bfbb",
@@ -20562,15 +21652,45 @@
         "ja": "ab90acce25d6c6b0d6a9d051400aefc6c374d2018164c232a1d31fe3d6739260",
         "status": "ok"
       },
+      "settings-vim-scroll-off": {
+        "en": "4fdb97b9f3919adab7dbe12fae10b671daea90c11e5cf44938cc05aa87ba84fc",
+        "ja": "4fdb97b9f3919adab7dbe12fae10b671daea90c11e5cf44938cc05aa87ba84fc",
+        "status": "untranslated"
+      },
+      "settings-vim-scroll-off-desc": {
+        "en": "98c0b6140da97823bbdea866727c93015463432009aeee12c84b4c850e377f27",
+        "ja": "98c0b6140da97823bbdea866727c93015463432009aeee12c84b4c850e377f27",
+        "status": "untranslated"
+      },
+      "settings-vim-smart-case": {
+        "en": "e7554580eb14c2728e7b058d8758099fafb8cec49a4083bdde456aaf018032e7",
+        "ja": "e7554580eb14c2728e7b058d8758099fafb8cec49a4083bdde456aaf018032e7",
+        "status": "untranslated"
+      },
+      "settings-vim-smart-case-desc": {
+        "en": "fcb88f779fec93890d52d2025462ac75cca891875653b1fe9b0fdacb1bbd336d",
+        "ja": "fcb88f779fec93890d52d2025462ac75cca891875653b1fe9b0fdacb1bbd336d",
+        "status": "untranslated"
+      },
+      "settings-vim-timeout-len": {
+        "en": "a49e0e4aebd9a3ee0c5ad2e56beecda877923187930dab0187d20fff4a65a095",
+        "ja": "a49e0e4aebd9a3ee0c5ad2e56beecda877923187930dab0187d20fff4a65a095",
+        "status": "untranslated"
+      },
+      "settings-vim-timeout-len-desc": {
+        "en": "82d66ef3f87ab260ac676baae0a1d8de21c5f3f839d84bdde20f28a1e3de16ff",
+        "ja": "82d66ef3f87ab260ac676baae0a1d8de21c5f3f839d84bdde20f28a1e3de16ff",
+        "status": "untranslated"
+      },
       "settings-vim-yank-highlight": {
-        "en": "a57ecc6e8c9cd7f877f7c1dd590394d22c9e255f9eea4302916d95a8dd46ec1c",
+        "en": "abf9243f8f402f6981ca43649edb2986d8999ffe158b5a747f2afc07f17281db",
         "ja": "a975763d6080568205ebc53826a899c6b38224ac0ad1287e3157809667439888",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-vim-yank-highlight-desc": {
-        "en": "11e460457268782d647bfd847c971e15708d8b81f21768a078f5f480ebebeb6e",
+        "en": "2e79a34012b941c7253e63f8a5b1b00e8b1e0186e90c8a16bcb30d596883c748",
         "ja": "5f878e0a54144a29d177d670f3d116fe23cb7fe6b28d4b9c870de901c719da8e",
-        "status": "ok"
+        "status": "outdated"
       },
       "settings-website": {
         "en": "9f133747c7f3193ae528d7d6363580042f09483952c3a4914bffa61d03545a59",
@@ -20844,6 +21964,16 @@
         "ja": "6b6a7886334cdff7ee89b1574328b6fdded230f6d566060b472efa0e7e31c668",
         "status": "ok"
       },
+      "terminal-keep-failed": {
+        "en": "4ad2b6be5edfdbcc86e9bb5f2172ae7a0d334c008e8c92bd4e827cf8afb97574",
+        "ja": "4ad2b6be5edfdbcc86e9bb5f2172ae7a0d334c008e8c92bd4e827cf8afb97574",
+        "status": "untranslated"
+      },
+      "terminal-keep-running": {
+        "en": "23e2d896844033a58179f9ceadd86e1a4918ccf120fc94d86c2f1b65fdcf0432",
+        "ja": "23e2d896844033a58179f9ceadd86e1a4918ccf120fc94d86c2f1b65fdcf0432",
+        "status": "untranslated"
+      },
       "terminal-link-open-failed": {
         "en": "58f2ae02655f49011a26fed84740caf08cecd455af2fae85fdf76a3a706c08c0",
         "ja": "b6c7efaff0c6e76f8c7a14bf113320f22b4a8aec37ec1f7a87a82d0986ca3875",
@@ -21010,6 +22140,31 @@
         "ja": "3c92c1f63d207e11fe1868eb637c415163c50a41a470a80fb4e6d05f05abdb47",
         "status": "ok"
       },
+      "terminal-recent-dirs-busy": {
+        "en": "a3f8817fd05f33d0649517259d5e3a1b679dbd5f36ce1db697e5fe5b0cee9f18",
+        "ja": "a3f8817fd05f33d0649517259d5e3a1b679dbd5f36ce1db697e5fe5b0cee9f18",
+        "status": "untranslated"
+      },
+      "terminal-recent-dirs-count": {
+        "en": "d3c475e2263b12a78c8508b5099e16c68aaca720ff141fcb16eeaad206e2902d",
+        "ja": "d3c475e2263b12a78c8508b5099e16c68aaca720ff141fcb16eeaad206e2902d",
+        "status": "untranslated"
+      },
+      "terminal-recent-dirs-empty": {
+        "en": "3ebbe57710115287b0cb3f26bebd9c09f36050b876bdeaf64ca62f04140bf005",
+        "ja": "3ebbe57710115287b0cb3f26bebd9c09f36050b876bdeaf64ca62f04140bf005",
+        "status": "untranslated"
+      },
+      "terminal-recent-dirs-placeholder": {
+        "en": "6692ea5dd090ba3192902bdcd6dea8855150ebe7b416f1a9c481a87922067747",
+        "ja": "6692ea5dd090ba3192902bdcd6dea8855150ebe7b416f1a9c481a87922067747",
+        "status": "untranslated"
+      },
+      "terminal-recent-dirs-unavailable": {
+        "en": "8655fa567e495aa4d676afc25936947ad262e19ba5af6d79a15b3ecd24d994a9",
+        "ja": "8655fa567e495aa4d676afc25936947ad262e19ba5af6d79a15b3ecd24d994a9",
+        "status": "untranslated"
+      },
       "terminal-restart": {
         "en": "c68b89a70fbf66cad460ab55cdbccc5dc470bc5f5f6c500aaf3c37df124d0e37",
         "ja": "94bb8713dba729f90eae657daa2217c404ec38b63d609915a0e77e4724c7efec",
@@ -21044,6 +22199,11 @@
         "en": "a97f09b2e9122d1b61b0970b65c852ae5396f9a30031b803d8e63c83e5462d17",
         "ja": "61c7ccdd965861052e9f5ff90491d2bad5a413c4168b391fd469ccbf346987a9",
         "status": "ok"
+      },
+      "terminal-run-config-gone": {
+        "en": "83241a49f9b123e58d61c964b938ef1ec4941de3730f0f29e87dc1ce69b8bd60",
+        "ja": "83241a49f9b123e58d61c964b938ef1ec4941de3730f0f29e87dc1ce69b8bd60",
+        "status": "untranslated"
       },
       "terminal-run-confirm": {
         "en": "9359f7072b9b8f2a0eb0ad5730e8ee84381cd3836aeb173b99ad0cc89674bb9e",
@@ -21080,10 +22240,40 @@
         "ja": "054f9444879945dd50453e93644a82c9d3102eca3b5d45d251cc2481033bd1e5",
         "status": "ok"
       },
+      "terminal-run-confirm-env-file": {
+        "en": "236cbaa6f6698dac68e753876acea0ce9569b792f989ccfe65a6a8c971aeb413",
+        "ja": "236cbaa6f6698dac68e753876acea0ce9569b792f989ccfe65a6a8c971aeb413",
+        "status": "untranslated"
+      },
       "terminal-run-create-failed": {
         "en": "9e8f6047944d46cb31afa37a359a1162fe959eed1fa16f6085666854877e6078",
         "ja": "00186644087db78bb5823dbdfe1a9205bb2cd83ff2973786a1470f91b382e6fd",
         "status": "ok"
+      },
+      "terminal-run-env-file-encoding": {
+        "en": "73ab63a8137c322945e5342f1d0183d50acbaefbb555961df6412aa8574a8ecc",
+        "ja": "73ab63a8137c322945e5342f1d0183d50acbaefbb555961df6412aa8574a8ecc",
+        "status": "untranslated"
+      },
+      "terminal-run-env-file-invalid": {
+        "en": "d29f6447e4032e41384faf383bbcace68dc197b4feebbb71e1f473941da91fc4",
+        "ja": "d29f6447e4032e41384faf383bbcace68dc197b4feebbb71e1f473941da91fc4",
+        "status": "untranslated"
+      },
+      "terminal-run-env-file-outside": {
+        "en": "aacf9c0c62e8d84ad803529bde194f277318e2f13a405c8f8822b20160c3b87e",
+        "ja": "aacf9c0c62e8d84ad803529bde194f277318e2f13a405c8f8822b20160c3b87e",
+        "status": "untranslated"
+      },
+      "terminal-run-env-file-read": {
+        "en": "9842d700317c3ff2622343ee08ecbdbb71111f9095f5b9b6b4e1c7e051cf2c06",
+        "ja": "9842d700317c3ff2622343ee08ecbdbb71111f9095f5b9b6b4e1c7e051cf2c06",
+        "status": "untranslated"
+      },
+      "terminal-run-env-file-remote": {
+        "en": "3aed71f8c4f1f7c0884075b4208180401e10bbcc2cf9b3affb0a479eeb790eee",
+        "ja": "3aed71f8c4f1f7c0884075b4208180401e10bbcc2cf9b3affb0a479eeb790eee",
+        "status": "untranslated"
       },
       "terminal-run-failed": {
         "en": "883ed661fce869ec1a850c7422b0a288dfdf60ac32fb4704b59d7f0c0f3ed451",
@@ -21104,6 +22294,16 @@
         "en": "0d01df775098cf76a7cb3b33886de65dd4cfb6abee68c335feba041bbdd04112",
         "ja": "f32a9ffad3802f77d3e0484a38369caca3694debebafb0de9efa20be63a6fb1a",
         "status": "ok"
+      },
+      "terminal-run-init": {
+        "en": "8f4cf18a5341aa427e93cddc328e513363b144b77d44f7505fed582b30f8a2f4",
+        "ja": "8f4cf18a5341aa427e93cddc328e513363b144b77d44f7505fed582b30f8a2f4",
+        "status": "untranslated"
+      },
+      "terminal-run-menu": {
+        "en": "c28cfceb69cf3593f75aa21fa9ae2607983197e9e5af5d8eaa25aa552178ec28",
+        "ja": "c28cfceb69cf3593f75aa21fa9ae2607983197e9e5af5d8eaa25aa552178ec28",
+        "status": "untranslated"
       },
       "terminal-run-menu-running": {
         "en": "5b260921a12ac36ba5f85cf81a55da08869cf321452ce121e2f1e615efa06532",
@@ -21175,6 +22375,11 @@
         "ja": "08f9fee354c2ccc19888011f25b3f302159d09c0589ca16af9fac894d5bcfb70",
         "status": "ok"
       },
+      "terminal-stop-keeping": {
+        "en": "8d0f2db8ca1dd5437b0a18c3f07c5cdfa7646f1322c342d2daf54a978b87ca68",
+        "ja": "8d0f2db8ca1dd5437b0a18c3f07c5cdfa7646f1322c342d2daf54a978b87ca68",
+        "status": "untranslated"
+      },
       "terminal-switch": {
         "en": "b435cec1708c114c23fdf72ecd6c4bf9a0ca70b2ed2b631bc0f56d7a579219aa",
         "ja": "59a886d109b1cb5c264aab7f2f992034ec069896a1d35589b6dad38d2b2b294b",
@@ -21227,9 +22432,9 @@
         "status": "ok"
       },
       "terminal-upload-failed": {
-        "en": "1ef7caf8661739b94ae9a437d2c7085846df532a9c34bb2cb06da452957cfb75",
+        "en": "9832ba5f528268d4de322d062ccf8a266c916ad1c24299342a0fa0d1c627c66b",
         "ja": "cc4e09bf87a5f1de72504dafb4304676944ec2a8f9f49ea27e9c5604e36c5718",
-        "status": "ok"
+        "status": "outdated"
       },
       "terminal-upload-folder": {
         "en": "ff75a765cb44b10b35032568a5b2947b1d495b5001273a0a5b105f75ec87edf5",
@@ -21246,10 +22451,15 @@
         "ja": "eed63228d1d9d4ad68448512ff742e1d27696f6545e215d8fcda9aee37dfbf03",
         "status": "ok"
       },
+      "terminal-upload-other-host": {
+        "en": "f87844e939fdc55e2b42bf97bc192ba1a1eb616b26c3e43a05fb8e4c56746511",
+        "ja": "f87844e939fdc55e2b42bf97bc192ba1a1eb616b26c3e43a05fb8e4c56746511",
+        "status": "untranslated"
+      },
       "terminal-upload-started": {
-        "en": "2cc27adef90d4360ebe8276b477fcc83b1b788643fcd6839cb24353b7a257962",
+        "en": "a58b5cf6b03f9c4023ac57d6341b167b5578199db3ebedbb0ad304b33afd7bc4",
         "ja": "cbf708dd3a4a5d9a88b9fce1d2ede1b8f2b7b8e84cd2f814bc77f545bcec198d",
-        "status": "ok"
+        "status": "outdated"
       },
       "terminal-upload-too-large": {
         "en": "76aef18fc2cd1a87a8f9810f484b3f3155425b598b783af2349b9b32ff0c5838",
@@ -21313,10 +22523,20 @@
         "ja": "941d8fc80f03998fa803fad09a2cf8d0dcaf4450ca69b56d7086b0f39ffd2551",
         "status": "ok"
       },
+      "workspace-backup-incremental-unavailable": {
+        "en": "a2eb9184c60d5c28d119eafa100dd1b065f77de89fd6f5e136853342f625dcc8",
+        "ja": "a2eb9184c60d5c28d119eafa100dd1b065f77de89fd6f5e136853342f625dcc8",
+        "status": "untranslated"
+      },
       "workspace-backup-locked": {
         "en": "705ef7009014a1000dde1e83b013136f9fba6e0a00292432ac84930c6ff5dea4",
         "ja": "ef84883620a59de3d9c37eabcd36e3650eba3021beca0cf7b0601f5aa8656ec8",
         "status": "ok"
+      },
+      "workspace-backup-recovery-failed": {
+        "en": "e506680a55e0fa4efdc8fb947c311ba63590591f9b58352ce5fc303736325216",
+        "ja": "e506680a55e0fa4efdc8fb947c311ba63590591f9b58352ce5fc303736325216",
+        "status": "untranslated"
       },
       "workspace-breadcrumb-empty": {
         "en": "b3a93e688c584cf97a54217d0368bae65b9eb924420252aa87ce31da114c3032",
@@ -21399,9 +22619,9 @@
         "status": "ok"
       },
       "workspace-conflict-modified": {
-        "en": "a347f0cb295a268651b5eb07a25cbebb457982d94747ff35f1c187d94ff437b6",
+        "en": "21e06a982019cb416cf4df516c8a01cf5f9ed54fa5770dd46a86f180c4ad9db0",
         "ja": "0e11aeb45c1635c12f4ba09def8ce267f82439dcabc7267d5c19efcafe3ca7df",
-        "status": "ok"
+        "status": "outdated"
       },
       "workspace-deleted-on-disk": {
         "en": "c1c831e31fceca4220402b18334d8c7caa007605082fc69dc690e79444fee14a",
@@ -21725,6 +22945,11 @@
         "ja": "5af4230a13500c2da21ebf05ddb63e029b3bf128468bcc802ebdbd1df4d6ba8c",
         "status": "ok"
       },
+      "workspace-move-save-large-first": {
+        "en": "9cfab03dfd07f0cf100a1be53d3c0a2134db2dd564fa63b61ca5ee1357b06e18",
+        "ja": "9cfab03dfd07f0cf100a1be53d3c0a2134db2dd564fa63b61ca5ee1357b06e18",
+        "status": "untranslated"
+      },
       "workspace-move-saving-many": {
         "en": "329ca59fb6a7d2ce494c4f8e002cc942a6745851da976884731d72d39c0412b7",
         "ja": "250bb7eec7af1361ab97866e1730d3ea1acd80686af9f5a2ffa51ce9d3949bce",
@@ -21974,6 +23199,11 @@
         "en": "bbe79001a484b5bfcb31d2f8c3a09374c7dc366719e40daf0bb64a3586012560",
         "ja": "b795a76ad7441e9e55faa4c03fb0a3fc7e1f9e0dacc78bae274cd74714e5aa26",
         "status": "ok"
+      },
+      "workspace-picker-format-languages-placeholder": {
+        "en": "ba0ab8ed85e3863df6989028bafef07b8fa371fa2bed419ef89d5c1cc55593ed",
+        "ja": "ba0ab8ed85e3863df6989028bafef07b8fa371fa2bed419ef89d5c1cc55593ed",
+        "status": "untranslated"
       },
       "workspace-picker-goto-hint": {
         "en": "7d75a31ca5828bcbeb4b3c287d695e893ad4f598c770b0bbcb2249b279a39cf8",
@@ -22231,9 +23461,9 @@
         "status": "ok"
       },
       "workspace-picker-remote-local": {
-        "en": "f474f82b0f08a28c83495215098ee22407ef44b9ec439c5617489339ea3a4f88",
+        "en": "f88b8a52bfd36dd6c849f9b3f9532edf9afcd32a7bae4163f8011996856196f7",
         "ja": "c1f6dd11dc5943b5c52486f29d5049ff23c8cc9a82b08531c5d0b34261afd695",
-        "status": "ok"
+        "status": "outdated"
       },
       "workspace-picker-remote-new": {
         "en": "85c4e918e0de77a0779b925658af080281e1cf71581787254d94aad440a18681",
@@ -22331,9 +23561,9 @@
         "status": "ok"
       },
       "workspace-picker-watch-disabled": {
-        "en": "1587359bfbfd08c188bbe0668b88da6536f7f8d2dec8f25135a86a51278525c5",
+        "en": "5d4c86fb4bf099b8465f451a8633d61f5f13211c0da9b1fb2cc6e93eb3d9888f",
         "ja": "7050b933881ae11f6e42f8ab702b7be83b4e06f4f93ef2218771774ae3b3d0c4",
-        "status": "ok"
+        "status": "outdated"
       },
       "workspace-picker-wsl": {
         "en": "ba7ded98117ff2921358bab9e3f29ad61522981fe7ef07965468f438f914628c",
@@ -22591,6 +23821,11 @@
         "ja": "b68acb2986923346fec815300441a0342608a041206da7f95c1c92f39499d4f7",
         "status": "ok"
       },
+      "workspace-remote-checking": {
+        "en": "f503aa0bbe55571a5221d04713aa1177603026b1c6d02c50a7192a2a756b9133",
+        "ja": "f503aa0bbe55571a5221d04713aa1177603026b1c6d02c50a7192a2a756b9133",
+        "status": "untranslated"
+      },
       "workspace-remote-config-failed": {
         "en": "1e2ac46e4f95a16081b4bcfa7a6057cf5a373de82a64a7d41dc9d1703e281ca9",
         "ja": "afe92e9caa4da98a932676b6f5719ab4db246170326b17ed2947e3cbdf8f7885",
@@ -22622,20 +23857,30 @@
         "ja": "0aab6aae384478286b937f6a8c835b40cc34d1add1e1c71ec33865898434c675",
         "status": "ok"
       },
+      "workspace-remote-dialog-checking": {
+        "en": "8ae23f65ababb2866a3babbe37529dd5d72e2c64bfa348935ae1058a465e1e4f",
+        "ja": "8ae23f65ababb2866a3babbe37529dd5d72e2c64bfa348935ae1058a465e1e4f",
+        "status": "untranslated"
+      },
       "workspace-remote-dialog-connect": {
         "en": "62ca8e4add9be480cac310f9b0f5c70de2b1c88bba8d58d1aff15579b9568c08",
         "ja": "32f8729fae88ae3c01357b1ab40763f8335d8f1b7ca25633cdcf42acc908993e",
         "status": "ok"
       },
       "workspace-remote-dialog-connecting": {
-        "en": "d06c98a6624e15bd1bbd090f1db99cd87aaf76f65e6cc413aa4f5320d95923eb",
+        "en": "6c87cd64f7c3da58452611adc3c9b06ab277f41f0a00f72e2759b2d2bd7368e6",
         "ja": "0537c9964d5c1f118c950a70b158f91c1bc35bac67d3fcdc16ebf99ef8023530",
-        "status": "ok"
+        "status": "outdated"
       },
       "workspace-remote-dialog-downloading": {
         "en": "5d913d0c1d4f61c8219a55d3f9399d95d6991bb91343f4ddf9147abc3530c24d",
         "ja": "717d75b865eb1b191ffc7f044f8cb78a6605a8cada8fcad6665cfdf5720d80b8",
         "status": "ok"
+      },
+      "workspace-remote-dialog-hint": {
+        "en": "23ecb70abbffe7034f32e513c2e18e72f27604478186872fcebb83ce6c6dbba5",
+        "ja": "23ecb70abbffe7034f32e513c2e18e72f27604478186872fcebb83ce6c6dbba5",
+        "status": "untranslated"
       },
       "workspace-remote-dialog-host": {
         "en": "2c46c9d749df8f978a2f834e93cd34c14e3f974231898b25845e4478e95a30a7",
@@ -22782,6 +24027,11 @@
         "en": "92836c614ee4342351a7dc535f345b6869fd6a054f37087f378e3ed33df73809",
         "ja": "581fd0e0f6f2a63db0a7411e214e0eaf1ecafe41f978787a344f217f22bd60af",
         "status": "ok"
+      },
+      "workspace-remote-host-characters": {
+        "en": "559ea2bccaec32374dbbc010ae98f06dcd57e073a99f070cb5ffe7ad1abb87ad",
+        "ja": "559ea2bccaec32374dbbc010ae98f06dcd57e073a99f070cb5ffe7ad1abb87ad",
+        "status": "untranslated"
       },
       "workspace-remote-host-key-changed": {
         "en": "ae67d7bccc934e610dc9f95cb972777b8015c9004a56ca29239f4b9be5903530",
@@ -23044,6 +24294,11 @@
         "en": "ee1723fcba63f48586470166477f7bc817824d3674ccb650ab08d480eeb7dba6",
         "ja": "986617d6026589317b69c9bdd119cbe3236c7576551ccc13170b608305a2ca4e",
         "status": "ok"
+      },
+      "workspace-replace-all-skipped-files": {
+        "en": "8899a952591a8e97d734d8b879e11fee97fd3a2dc5daecd5f713da5892eb2603",
+        "ja": "8899a952591a8e97d734d8b879e11fee97fd3a2dc5daecd5f713da5892eb2603",
+        "status": "untranslated"
       },
       "workspace-replace-all-stale": {
         "en": "f861cb62d1fbc013849dd2992038a2d24420540e5e3ea34d9dae0679fe37c096",
@@ -23351,6 +24606,11 @@
         "ja": "a3e1103adb5714afda58b18534dc5c9e1b435749b0c1d70a1811beee1e48d1ef",
         "status": "ok"
       },
+      "workspace-search-skipped-files": {
+        "en": "c1da7ee6e545fb0495d161895627f03faf1fc51cace831adb18f658557910890",
+        "ja": "c1da7ee6e545fb0495d161895627f03faf1fc51cace831adb18f658557910890",
+        "status": "untranslated"
+      },
       "workspace-search-stopped": {
         "en": "e4261525cc2c22e4778877aeed44053a2489ccc2862f8c909fbd8bf26a97d4d5",
         "ja": "2a8e6059369869524096d4d17000a2b24f5a58bb46b7a0831330d1cb07dc49c2",
@@ -23365,6 +24625,11 @@
         "en": "16e1d65d0fd0af018c33175a501ea5b4a3bff7993220e00bb168ff9fb9cb14fd",
         "ja": "4ebc13f2b9f61f4a4d32cfab4d4ef05c8b5e37b3112ef24ad063a0921b1b456d",
         "status": "ok"
+      },
+      "workspace-search-text-matches": {
+        "en": "42546f9d821021ead8badfeacb9b6544de534a33886a15bb4f15df544111eaee",
+        "ja": "42546f9d821021ead8badfeacb9b6544de534a33886a15bb4f15df544111eaee",
+        "status": "untranslated"
       },
       "workspace-search-tool-clear": {
         "en": "cc7907c29bb9dd3460e0f6d0be7ed265b6124d1d6d12f1c316ec5be5d8800add",
@@ -23405,6 +24670,11 @@
         "en": "03a849b14f51d681d788af02f1d73ac8376fe6ab046b04676335eaec602c8db8",
         "ja": "db85b8c814dd9ca1286b0aba179c17ac2768e58a29da4bc28ece1f221cfcecb3",
         "status": "ok"
+      },
+      "workspace-show-hidden-files": {
+        "en": "9ed1b52793f64e51ff5a6417254aea7d3a31d92d8afb6d6c40b565da3d751151",
+        "ja": "9ed1b52793f64e51ff5a6417254aea7d3a31d92d8afb6d6c40b565da3d751151",
+        "status": "untranslated"
       },
       "workspace-sidebar-commit": {
         "en": "795476da0a9c876d1a40cd7d2fc3637d0b44356fffb34d87ac6ba13ad5134313",
@@ -23637,6 +24907,26 @@
         "ja": "0feafbd96f2644d9c4b95374cd3229ac58a77e3a4985a2f838111af6ded0716b",
         "status": "ok"
       },
+      "workspace-status-vim-filter-keep": {
+        "en": "f3af34117b60388fbbc69ff9db4cc0c66afffc3d3a928c0076d5094a11148c27",
+        "ja": "f3af34117b60388fbbc69ff9db4cc0c66afffc3d3a928c0076d5094a11148c27",
+        "status": "untranslated"
+      },
+      "workspace-status-vim-filter-remove": {
+        "en": "7e7dec755cd5bbbd204c193061229fb1e08ef24308ff2fae1f4eb12820ae5b50",
+        "ja": "7e7dec755cd5bbbd204c193061229fb1e08ef24308ff2fae1f4eb12820ae5b50",
+        "status": "untranslated"
+      },
+      "workspace-status-vim-filter-select": {
+        "en": "05eadeaf59967faa6b3dc54c8db8275470d30f6dfe5b721355e9b56aa568fe31",
+        "ja": "05eadeaf59967faa6b3dc54c8db8275470d30f6dfe5b721355e9b56aa568fe31",
+        "status": "untranslated"
+      },
+      "workspace-status-vim-filter-split": {
+        "en": "80723e3d7d8958730057d57a2b1ef685db824a8931f3dc0949261ab701b88e25",
+        "ja": "80723e3d7d8958730057d57a2b1ef685db824a8931f3dc0949261ab701b88e25",
+        "status": "untranslated"
+      },
       "workspace-status-vim-insert": {
         "en": "e1cd1e7b53926d0d77b99118864f629b8d55f7a36420a73095e335009df55e1c",
         "ja": "418348aaec3487b15fb715211fc7b959cf0f4baf1bce7ca1e8b54b87ea9a2d1c",
@@ -23651,6 +24941,11 @@
         "en": "c065ee75f0d91a1b04e3976aac7a71dd1f65fe45a5a8fe235f6a48e722e54175",
         "ja": "d4bb81f0d65cf1158fd5444f6ff04374eb7c7cd52295e5705d8c45ef7e0b43e1",
         "status": "ok"
+      },
+      "workspace-status-vim-select": {
+        "en": "39345268aa6f814d3412433e42c8acb1fde5a5cc1f45084927fd77210a5dd8c1",
+        "ja": "39345268aa6f814d3412433e42c8acb1fde5a5cc1f45084927fd77210a5dd8c1",
+        "status": "untranslated"
       },
       "workspace-status-vim-visual": {
         "en": "0dab9ca3c87ed2cf219abb25a91dc7c340f17819c144594c514d723880d36a44",
@@ -23706,6 +25001,11 @@
         "en": "ceb7ccd96117783ca50359edd6307f5638b5c90266f70c2edde98396e3ae6ef1",
         "ja": "3b600c9516b9eb98352e740494b4b96342125c97f263d0dcfd14d78d78e67b56",
         "status": "ok"
+      },
+      "workspace-tip-changed-files": {
+        "en": "7237e65a66cac7031eccfc808fc2bb6442f7488445c397fbe6df90150f3d6015",
+        "ja": "7237e65a66cac7031eccfc808fc2bb6442f7488445c397fbe6df90150f3d6015",
+        "status": "untranslated"
       },
       "workspace-tip-close-esc": {
         "en": "602dd310b551602791536753b50c8192249b6c9461107fad4b17f458d0dad137",
@@ -23973,9 +25273,9 @@
         "status": "ok"
       },
       "workspace-tree-expand-limit": {
-        "en": "72f14e5a371680cf739807fa29d936bad14daac7658614a42d42783972bd3f95",
-        "ja": "f0e0ed0200fcc7a53777959c2248fb2d6bca2c07dbff9aa181faa0a20c6a4fe4",
-        "status": "ok"
+        "en": "647acc257586acd230def71ba6bcc0ba9de38be8b2cb190ef3319b26ce544f8b",
+        "ja": "647acc257586acd230def71ba6bcc0ba9de38be8b2cb190ef3319b26ce544f8b",
+        "status": "needs-fix"
       },
       "workspace-tree-filter": {
         "en": "f786a659cca4db44804850869bd898ef317f3f60140219a23dd4003705732c0d",
@@ -24086,6 +25386,11 @@
         "en": "d9e48a7e20fe5142c3ce074f455e287f9e7402669e5feef17ff6cf07c8b9272d",
         "ja": "585894b0aeb3837fa2ef36dfa475f449c2c8ceb5a16f15a86c752054732dcafd",
         "status": "ok"
+      },
+      "workspace-tree-tool-expand-all": {
+        "en": "c473660635d4556e8280dabeb7475deed7344c08992c517deb4987eafd322f01",
+        "ja": "c473660635d4556e8280dabeb7475deed7344c08992c517deb4987eafd322f01",
+        "status": "untranslated"
       },
       "workspace-tree-tool-locate": {
         "en": "ce775ae71194be20d688f5597c08bf9899515a59f0ff0995171bd083a4fc49c7",

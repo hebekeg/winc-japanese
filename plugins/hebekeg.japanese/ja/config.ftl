@@ -20,6 +20,7 @@ config-custom-theme-built-in-id = ファイル名が組み込みテーマの ID 
 config-custom-theme-root-not-object = テーマファイルの最上位はオブジェクトである必要があります。無視します。
 config-custom-theme-unknown-base = base に指定された組み込みテーマ「{ $value }」はありません。無視します。
 config-custom-theme-invalid-color = { $name } は #RRGGBB または #RGB の色である必要があります。無視します。
+config-custom-theme-invalid-style = { $name } should be italic, bold, bold italic, or plain; ignored
 
 ## 运行配置（.winc/run.json）。
 
@@ -29,6 +30,7 @@ config-run-duplicate-name = 構成名「{ $name }」が重複しています。�
 config-run-depends-order-invalid = dependsOrder は parallel または sequence である必要があります。無視します。
 config-run-unknown-dependency = dependsOn に不明な構成「{ $name }」があります。
 config-run-dependency-cycle = dependsOn に循環依存があります: { $cycle }
+config-run-env-file-command = envFile requires a run configuration with a command
 config-run-template-note = 各エントリには name と command (または dependsOn) が必要です。args、cwd、env、dependsOrder は省略できます。
 config-debug-template-note = デバッグエントリには name と type が必要です。この例を使用するにはスラッシュを削除してください。
 config-debug-draft-build = <デバッグ情報付きでプログラムをビルドするコマンド>
@@ -67,9 +69,13 @@ config-vim-handle-keys-invalid = { $name } は、vim または app を値とす�
 config-vim-leader-invalid = { $name } は 1 つのキーの表記である必要があります。無視します。
 config-vim-keys-invalid = { $name } はマッピングの配列である必要があります。各マッピングには mode (normal、visual、insert、operator)、keys、to が必要です。無視します。
 config-background-fit-invalid = { $name } は fill、fit、stretch、tile のいずれかである必要があります。無視します。
+config-markdown-default-view-invalid = { $name } must be code, split, or preview. This value was ignored
 config-text-width-invalid = { $name } は standard、wide、full のいずれかである必要があります。無視します。
 config-split-preview-position-invalid = { $name } は right、left、bottom、top のいずれかである必要があります。無視します。
 config-outline-position-invalid = { $name } は sidebar、bottom、right のいずれかである必要があります。無視します。
+config-encoding-invalid = { $name } isn’t a supported character encoding and was ignored
+config-fallback-encoding-invalid = { $name } contains an unsupported fallback encoding (UTF-8/UTF-16 are detected automatically) and was ignored
+config-code-action-on-save-invalid = { $name } must be explicit, always, or never and was ignored
 config-language-invalid = { $name } は auto、zh-CN、en-US、その他の言語タグのいずれかである必要があります。無視します。
 config-not-integer = { $name } は整数である必要があります (現在の値: { $value })。無視します。
 config-not-string = { $name } は文字列である必要があります。無視します。
@@ -313,6 +319,7 @@ config-json-too-deep = 入れ子が深すぎます。
 config-found-value = { $message }。見つかった値: { $value }
 config-value-hidden = (値は非表示)
 config-language-suggest = 言語モード「{ $language }」は不明です。「{ $suggestion }」の間違いですか？
+config-debug-language-type = { $name } must be a debug adapter type name or false
 config-format-command-type = { $name } はコマンド文字列または false である必要があります。
 config-run-required = { $name } は NUL 文字を含まない空でない文字列である必要があります。
 config-run-string = { $name } には NUL 文字を含まない文字列のみ指定できます。

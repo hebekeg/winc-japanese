@@ -5,6 +5,10 @@ editor-show-source = ソースを表示
 editor-no-comment = { $language } にはコメント構文がありません。
 editor-reading = 「{ $name }」を読み込み中…
 editor-reading-progress = 「{ $name }」を読み込み中… { $percent }%
+editor-reading-prefix = Start of file · Read-only preview · Loading { $percent }%
+editor-reading-prefix-editable = Edit the start of the file now · Save after loading · { $percent }%
+editor-reading-draft-recovered = Couldn’t apply your edits to the full file. Your draft is in an untitled tab.
+editor-reading-draft-limit = Wait for indexing to finish before using this action.
 editor-reading-failed = 「{ $name }」を読み込めませんでした。
 editor-open-in-browser = ブラウザーで表示
 editor-open-anyway = テキストとして開く
@@ -47,6 +51,12 @@ editor-find-large-multiline = 大きなファイルでは複数行の正規表�
 editor-replace-all-pending = 検索がまだ終わっていません。少し待ってから、もう一度すべて置換してください。
 editor-replace-all-too-many = 一致が 1,000,000件を超えています。すべて置換できません。
 editor-replace-all-gave-up = 正規表現が一部の行でバックトラックしすぎたため、結果が不完全です。すべて置換できません。
+editor-replace-all-incomplete = Couldn’t verify all matches. Search again before replacing.
+editor-replace-all-changed = The document or search settings changed. Nothing was replaced.
+editor-replace-all-running = Preparing replacements. Close the Find bar to cancel.
+editor-replace-all-cancelled = Replace All cancelled
+editor-replace-all-confirm-size = This replacement will insert about { $size } of text in total. Continue?
+editor-replace-all-confirm-required = Large replacements require confirmation. The original text and undo history use additional memory. If memory is limited, cancel and narrow the search.
 editor-replace-too-long = 一致したテキストが長すぎるため置換できません。
 editor-large-no-multi-cursor = ファイルが大きすぎるため、マルチカーソル検索は使用できません。
 
@@ -67,6 +77,14 @@ editor-bookmark-added = ブックマークを追加しました。
 editor-bookmark-removed = ブックマークを削除しました。
 editor-bookmark-none = このファイルにブックマークはありません。
 editor-bookmark-none-workspace = このワークスペースにブックマークはありません。
+editor-bookmark-filter = Filter bookmarks by path or text
+editor-bookmark-no-match = No matching bookmarks
+editor-bookmark-clear-all = Clear All
+editor-bookmark-clear-confirm = Clear all bookmarks?
+editor-bookmark-clear-detail = { $count ->
+        [one] This removes the only bookmark in the list, even if hidden by the filter.
+       *[other] This removes all { $count } bookmarks in the list, including those hidden by the filter.
+    }
 editor-bookmark-cleared = { $count ->
         [one] { $count }件のブックマークをクリアしました。
        *[other] { $count }件のブックマークをクリアしました。
@@ -81,6 +99,21 @@ editor-symbol-heading = 見出し
 editor-symbol-section = セクション
 editor-definition-no-name = カーソル位置に参照できる名前がありません。
 editor-no-link = カーソル位置にリンクがありません。
+editor-call-hierarchy = Call Hierarchy
+editor-call-incoming = Callers
+editor-call-outgoing = Callees
+editor-call-loading = Loading…
+editor-call-none = No callable symbol at the cursor
+editor-call-failed = Could not load the call hierarchy
+editor-call-expired = Out of date, run again
+editor-call-retry = Expand to retry
+editor-call-recursive = Recursive
+editor-call-no-callers = No callers
+editor-call-no-callees = No callees
+editor-references-waiting = Finding references… · Esc Cancel
+editor-references-timeout = Finding references timed out
+editor-references-disconnected = Language server disconnected
+editor-references-failed = Could not find references
 editor-usages-not-found = 「{ $name }」のほかの使用箇所は見つかりませんでした。
 editor-header-source-not-found = 一致するヘッダーまたはソースファイルが見つかりませんでした。
 editor-related-file-not-found = このフォルダーに関連ファイルがありません。
@@ -123,9 +156,9 @@ editor-places-bookmarks-count = { $count ->
         [one] { $count }件のブックマーク
        *[other] { $count }件のブックマーク
     }
-editor-places-jump-history-count = { $count ->
-        [one] { $count }件の場所
-       *[other] { $count }件の場所
+editor-places-location-count = { $count ->
+        [one] { $count } location
+       *[other] { $count } locations
     }
 editor-places-search-count = { $count ->
         [one] { $count }件の結果
@@ -187,12 +220,16 @@ editor-encoding-unencodable = 「{ $char }」は { $encoding } で保存でき�
 
 editor-file-no-path = ファイルにはまだパスがありません。
 editor-original-changed = 開いた後に、ディスク上のファイルが別のプログラムによって変更されました。
+editor-remote-save-unconfirmed = Couldn’t confirm whether “{ $name }” was saved remotely. Your local edits are intact. Auto save is paused until you check the remote file. { $error }
+editor-remote-save-mirror = “{ $name }” was saved remotely, but the local copy couldn’t be refreshed. Your local edits are intact. Auto save is paused until you check the remote file. { $error }
 editor-large-identity = ファイルに複数のハードリンクがあるか別のユーザーに属している場合、大きなファイルを保存するとファイルが置き換えられ、リンクが壊れたり所有者が変わったりします。
 editor-large-handed-save = 大きなファイルは管理者として保存できません。
 editor-remote-path-unavailable = リモートホストで $PATH を展開できませんでした。
 editor-moved-while-saving = 保存中にファイルが移動されました。
 editor-large-cannot-compare = ファイルが大きすぎるため比較できません。
 editor-compare-no-text = このタブには比較できるテキストがありません。
+editor-compare-no-other-tab = No other text tab is available to compare
+editor-compare-invalid-tabs = Select two text tabs to compare
 editor-compare-clipboard-empty = クリップボードにテキストがありません。
 editor-compare-changed = 比較後にファイルが変更されました。比較を更新しました。
 editor-compare-copy-edited = コピー後にファイルが編集されました。ファイルのタブで変更を元に戻す必要があります。
@@ -266,6 +303,7 @@ editor-vim-register-empty = レジスター { $name } は空です。
 editor-vim-register-read-only = レジスター { $name } には書き込めません。
 editor-vim-not-found = パターンが見つかりません。
 editor-vim-bad-pattern = パターンの { $column } 文字目に未対応の項目があります。
+editor-vim-no-symbols = The language server hasn’t provided functions or types for this file yet
 editor-vim-no-search = 前回の検索はありません。
 editor-vim-no-mark = マーク { $name } は設定されていません。
 editor-vim-bad-command = エディターのコマンドではありません。
@@ -358,9 +396,20 @@ editor-paste-copy-name = { $stem } のコピー{ $ext }
 editor-paste-copy-name-numbered = { $stem } のコピー { $number }{ $ext }
 
 editor-show-hex = 16 進数で開く
+editor-browse-hex = Browse Hex (Read-Only)
+hex-session-changed = The remote connection was lost or replaced. Reopen the file to continue.
+hex-version-unknown = Reading paused because the remote file’s modification time is unavailable
 editor-search-marketplace = プラグインを検索
 editor-encoding-hex = 16 進数
 hex-offset = オフセット
+hex-page-open = Browse UTF-8 Pages
+hex-page-label = Paged UTF-8
+hex-page-previous = Previous
+hex-page-next = Next
+hex-page-range = Read-only UTF-8 · Bytes { $start }–{ $end } / { $size }
+hex-page-loading = Loading page…
+hex-page-selected = Current page selected. Copy includes only this page.
+hex-page-invalid = This page contains invalid UTF-8 or null bytes. Switch to hex to view it.
 hex-status-offset = オフセット { $offset }
 hex-status-selected = オフセット { $offset }・{ $count } バイトを選択中
 hex-copy-too-large = 選択範囲が { $limit } を超えているため、コピーされませんでした。
@@ -395,6 +444,10 @@ editor-http-too-large = レスポンスが大きすぎます。
 ## Pretty-printing and minifying JSON.
 
 editor-json-not-found = JSON が見つかりません。
+editor-json-confirm-size = This will produce about { $size } of JSON text. Continue?
+editor-json-output-too-large = The formatted JSON exceeds the maximum text length on this platform. Select a smaller range and try again.
+editor-json-confirm-detail = The formatted text and undo history may use substantial memory. If memory is limited, cancel and select a smaller range.
+editor-json-confirm-changed = The document, selection, or formatting settings changed. JSON formatting was cancelled.
 editor-json-invalid = JSON を{ $action ->
         [compact] 圧縮
        *[pretty] 整形
@@ -410,3 +463,4 @@ editor-json-too-deep = JSON を{ $action ->
 editor-readonly-preview-locked = プレビューでの編集はロックされています。
 editor-lock-preview = 編集をロック
 editor-unlock-preview = 編集を有効化
+edit-suggestion-away = Press Tab to go to the suggested edit on line { $line }

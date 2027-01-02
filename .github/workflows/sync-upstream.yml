@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: main-write
@@ -87,6 +88,7 @@ jobs:
         run: uv run python scripts/main.py check --channel stable
 
       - name: Commit and push
+        id: commit
         if: steps.upstream.outputs.changed == 'true'
         env:
           REF_NAME: ${{ steps.upstream.outputs.ref }}
@@ -97,10 +99,12 @@ jobs:
           git add plugins/hebekeg.japanese/ja upstream/stable
           if git diff --cached --quiet; then
             echo "コミットする変更はありません"
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m "上流 Winc ${REF_NAME} (${COMMIT:0:12}) の翻訳を同期"
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
 
       - name: Write summary
         if: steps.upstream.outputs.changed == 'true'
@@ -136,3 +140,56 @@ jobs:
                   "リリースワークフローで版を上げてください。"
               )
           EOF
+
+      - name: Notify sync update
+        if: steps.upstream.outputs.changed == 'true' && steps.commit.outputs.pushed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REF_NAME: ${{ steps.upstream.outputs.ref }}
+          COMMIT: ${{ steps.upstream.outputs.commit }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          ASSIGNEE: ${{ github.repository_owner }}
+        run: |
+          uv run python - <<'EOF'
+          import json
+          import os
+          from collections import Counter
+          from pathlib import Path
+
+          ref_name = os.environ["REF_NAME"]
+          commit = os.environ["COMMIT"]
+          run_url = os.environ["RUN_URL"]
+          assignee = os.environ["ASSIGNEE"]
+          state = json.loads(Path("upstream/stable/state.json").read_text(encoding="utf-8"))
+          counts = Counter(
+              entry.get("status")
+              for entries in state.get("entries", {}).values()
+              for entry in entries.values()
+          )
+          pending = counts.get("outdated", 0) + counts.get("needs-fix", 0) + counts.get("untranslated", 0)
+          lines = [
+              "上流 Winc の同期で更新がありました。",
+              "",
+              f"- タグ: `{ref_name}`",
+              f"- コミット: `{commit}`",
+              f"- Actions: {run_url}",
+              f"- 状態: ok={counts.get('ok', 0)} "
+              f"outdated={counts.get('outdated', 0)} "
+              f"needs-fix={counts.get('needs-fix', 0)} "
+              f"untranslated={counts.get('untranslated', 0)}",
+          ]
+          if pending:
+              lines.extend([
+                  "",
+                  "翻訳または確認が必要なエントリがあります。"
+                  "`ja/*.ftl` を確認・修正して `sync` と `check` を実行し、"
+                  "リリースワークフローで版を上げてください。",
+              ])
+          lines.extend(["", f"@{assignee}"])
+          Path("notify-body.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+          EOF
+          gh issue create \
+            --repo "$GITHUB_REPOSITORY" \
+            --assignee "$ASSIGNEE" \
+            --title "上流 Winc ${REF_NAME} の同期更新" \
+            --body-file notify-body.md

@@ -123,7 +123,7 @@ ZIP からインストールした場合は、新しいバージョンの ZIP �
 
 #### 上流の自動同期（自動）
 
-`.github/workflows/sync-upstream.yml` が毎日 00:00 UTC（09:00 JST）に上流 `DEEIX-AI/Winc` の最新 stable を確認します。新しいタグ（または未同期のコミット）がある場合だけ `sync` と `check` を実行し、`plugins/hebekeg.japanese/ja` と `upstream/stable` をコミット・push します。手動実行（`workflow_dispatch`）では `ref` にタグやブランチを指定できます。同期結果と未対応の状態件数は Actions の Summary に表示されます。
+`.github/workflows/sync-upstream.yml` が毎日 00:00 UTC（09:00 JST）に上流 `DEEIX-AI/Winc` の最新 stable を確認します。新しいタグ（または未同期のコミット）がある場合だけ `sync` と `check` を実行し、`plugins/hebekeg.japanese/ja` と `upstream/stable` をコミット・push します。手動実行（`workflow_dispatch`）では `ref` にタグやブランチを指定できます。同期結果と未対応の状態件数は Actions の Summary に表示されます。更新をコミット・push した場合は、上流タグ・コミット・Actions の URL・状態件数を記載した GitHub Issue をリポジトリオーナー宛てに作成して通知します。
 
 #### リリース（手動）
 
